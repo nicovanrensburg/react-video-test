@@ -1,22 +1,23 @@
-import logo from './logo.svg';
 import './App.css';
 
 function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
+        <h1>Bengaluru City Video</h1>
+        <video
+          width="800"
+          height="450"
+          controls
+          autoPlay
+          muted
         >
-          Learn React
-        </a>
+          <source 
+            src="https://opex.cdn.web.vanguard.com/Bangalore/2K/Bengaluru City Intro(1).mp4" 
+            type="video/mp4" 
+          />
+          Your browser does not support the video tag.
+        </video>
       </header>
     </div>
   );
