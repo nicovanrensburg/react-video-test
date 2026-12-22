@@ -79,7 +79,7 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   const errs = p.errors.filter(e => !/ERR_INTERNET_DISCONNECTED|Failed to fetch/.test(e)); assert.deepEqual(errs, []);
 
   // Every question must fit on small phones without scrolling
-  const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), PARTS = 4;
+  const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), PARTS = 2;
   const check = async (w, h, part) => {
     const page = await open(w, h), qs = bank.questions.filter((_, i) => i % PARTS === part), tight = [];
     // Shortest answers up and down, longest side by side in the narrow tiles, is the worst case.

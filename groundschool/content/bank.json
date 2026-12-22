@@ -522,6 +522,37 @@
    ]
   },
   {
+   "id": "13715e7dfd",
+   "area": "certification",
+   "acs": "PA.I.A.K1",
+   "acs_text": "Certification requirements, recent flight experience, and recordkeeping.",
+   "title": "Logbook entries",
+   "body": "You must log the training and experience used to meet the requirements for a certificate, rating or flight review, and the recent experience the rules require.",
+   "sources": [
+    {
+     "ref": "14 CFR 61.51",
+     "title": "§ 61.51 Pilot logbooks.",
+     "url": "https://www.ecfr.gov/current/title-14/section-61.51",
+     "src": "FAR",
+     "text": "Each person must document and record the following time in a manner acceptable to the Administrator"
+    },
+    {
+     "ref": "14 CFR 61.51",
+     "title": "§ 61.51 Pilot logbooks.",
+     "url": "https://www.ecfr.gov/current/title-14/section-61.51",
+     "src": "FAR",
+     "text": "Training and aeronautical experience used to meet the requirements for a certificate, rating, or flight review of this part."
+    },
+    {
+     "ref": "14 CFR 61.51",
+     "title": "§ 61.51 Pilot logbooks.",
+     "url": "https://www.ecfr.gov/current/title-14/section-61.51",
+     "src": "FAR",
+     "text": "The aeronautical experience required for meeting the recent flight experience requirements of this part."
+    }
+   ]
+  },
+  {
    "id": "ea6cc2aa61",
    "area": "airworthiness",
    "acs": "PA.I.B.K1e",
@@ -1614,6 +1645,109 @@
    ]
   },
   {
+   "id": "8a054c73a8",
+   "area": "rules",
+   "acs": "PA.I.B.K1a",
+   "acs_text": "Location and expiration dates of required aircraft certificates",
+   "title": "Careless or reckless operation",
+   "body": "No one may operate an aircraft in a careless or reckless manner that endangers another person's life or property.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.13",
+     "title": "§ 91.13 Careless or reckless operation.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.13",
+     "src": "FAR",
+     "text": "No person may operate an aircraft in a careless or reckless manner so as to endanger the life or property of another."
+    }
+   ]
+  },
+  {
+   "id": "3d5ff258e5",
+   "area": "rules",
+   "acs": "PA.I.D.K5",
+   "acs_text": "Procedures for filing, activating, and closing a VFR flight plan.",
+   "title": "What a VFR flight plan contains",
+   "body": "A VFR flight plan includes the aircraft identification and type, the pilot in command's full name and address, and the point and proposed time of departure.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.153",
+     "title": "§ 91.153 VFR flight plan: Information required.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.153",
+     "src": "FAR",
+     "text": "each person filing a VFR flight plan shall include in it the following information"
+    },
+    {
+     "ref": "14 CFR 91.153",
+     "title": "§ 91.153 VFR flight plan: Information required.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.153",
+     "src": "FAR",
+     "text": "The aircraft identification number and, if necessary, its radio call sign."
+    },
+    {
+     "ref": "14 CFR 91.153",
+     "title": "§ 91.153 VFR flight plan: Information required.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.153",
+     "src": "FAR",
+     "text": "The full name and address of the pilot in command"
+    },
+    {
+     "ref": "14 CFR 91.153",
+     "title": "§ 91.153 VFR flight plan: Information required.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.153",
+     "src": "FAR",
+     "text": "The point and proposed time of departure."
+    }
+   ]
+  },
+  {
+   "id": "4d424d0565",
+   "area": "rules",
+   "acs": "PA.VI.D.K2",
+   "acs_text": "Assistance available if lost (e.g., radar services, communication procedures).",
+   "title": "Unsure of a clearance",
+   "body": "If you are uncertain of an ATC clearance, ask ATC to clarify it immediately.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.123",
+     "title": "§ 91.123 Compliance with ATC clearances and instructions.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.123",
+     "src": "FAR",
+     "text": "When a pilot is uncertain of an ATC clearance, that pilot shall immediately request clarification from ATC."
+    }
+   ]
+  },
+  {
+   "id": "af477ffd3d",
+   "area": "rules",
+   "acs": "PA.I.D.K5",
+   "acs_text": "Procedures for filing, activating, and closing a VFR flight plan.",
+   "title": "Safety reporting program",
+   "body": "The FAA's voluntary Aviation Safety Reporting Program can waive certain disciplinary actions for people who file timely reports of potentially unsafe incidents. Timely means delivered or postmarked within 10 days.",
+   "sources": [
+    {
+     "ref": "AIM 7-7-1",
+     "title": "Aviation Safety Reporting Program",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+     "src": "AIM",
+     "text": "The FAA has established a voluntary Aviation Safety Reporting Program"
+    },
+    {
+     "ref": "AIM 7-7-1",
+     "title": "Aviation Safety Reporting Program",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+     "src": "AIM",
+     "text": "the program provides for the waiver of certain disciplinary actions against persons, including pilots and air traffic controllers, who file timely written reports concerning potentially unsafe incidents."
+    },
+    {
+     "ref": "AIM 7-7-1",
+     "title": "Aviation Safety Reporting Program",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_7.html",
+     "src": "AIM",
+     "text": "To be considered timely, reports must be delivered or postmarked within 10 days of the incident unless that period is extended for good cause."
+    }
+   ]
+  },
+  {
    "id": "68312eb269",
    "area": "airspace",
    "acs": "PA.I.E.K1",
@@ -2166,6 +2300,75 @@
    ]
   },
   {
+   "id": "6046fa584e",
+   "area": "airspace",
+   "acs": "PA.I.E.K3",
+   "acs_text": "Special use airspace (SUA), special flight rules areas (SFRA), temporary flight restrictions (TFR), and other airspace areas.",
+   "title": "Special VFR clearance",
+   "body": "With a clearance, you may operate in special VFR conditions in most Class D and E surface areas and some Class B and C surface areas, traffic permitting. You must stay clear of clouds.",
+   "sources": [
+    {
+     "ref": "AIM 4-4-6",
+     "title": "Special VFR Clearances",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+     "src": "AIM",
+     "text": "A VFR pilot may request and be given a clearance to enter, leave, or operate within most Class D and Class E surface areas and some Class B and Class C surface areas in special VFR conditions, traffic permitting"
+    },
+    {
+     "ref": "AIM 4-4-6",
+     "title": "Special VFR Clearances",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_4.html",
+     "src": "AIM",
+     "text": "All special VFR flights must remain clear of clouds."
+    }
+   ]
+  },
+  {
+   "id": "d9f0a836db",
+   "area": "airspace",
+   "acs": "PA.I.D.K6",
+   "acs_text": "Inflight intercept procedures.",
+   "title": "If you are intercepted",
+   "body": "An interceptor rocks its wings from slightly above and ahead, normally on your left, then turns slowly to the desired heading. It means follow me. By day an airplane answers by rocking its wings and following. Try to contact ATC on the local frequency or on guard, 121.5 MHz.",
+   "sources": [
+    {
+     "ref": "AIM 5-6-14",
+     "title": "Interception Signals",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html",
+     "src": "AIM",
+     "text": "DAY-Rocking wings from a position slightly above and ahead of, and normally to the left of, the intercepted aircraft and, after acknowledgement, a slow level turn, normally to the left, on to the desired heading."
+    },
+    {
+     "ref": "AIM 5-6-14",
+     "title": "Interception Signals",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html",
+     "src": "AIM",
+     "text": "You have been intercepted. Follow me."
+    },
+    {
+     "ref": "AIM 5-6-14",
+     "title": "Interception Signals",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html",
+     "src": "AIM",
+     "text": "DAY-Rocking wings and following."
+    },
+    {
+     "ref": "AIM 5-6-13",
+     "title": "Interception Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html",
+     "src": "AIM",
+     "text": "aviators are expected to contact air traffic control without delay (if able) on the local operating frequency or on VHF/UHF guard."
+    },
+    {
+     "ref": "AIM 5-6-13",
+     "title": "Interception Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_6.html",
+     "src": "AIM",
+     "text": "VHF/UHF guard frequencies (121.5 or 243.0 MHz)."
+    }
+   ]
+  },
+  {
    "id": "51f4b8c693",
    "area": "airports",
    "acs": "PA.II.D.K3",
@@ -2704,6 +2907,129 @@
    ]
   },
   {
+   "id": "e5de84459f",
+   "area": "airports",
+   "acs": "PA.II.D.K1",
+   "acs_text": "Current airport aeronautical references and information resources such as the Chart Supplement, airport diagram, and Notices to Air Missions (NOTAMs).",
+   "title": "Chart Supplement",
+   "body": "Besides airport information, the Chart Supplement U.S. contains special notices, FAA and National Weather Service telephone numbers, VFR waypoints and a list of VOR receiver checkpoints.",
+   "sources": [
+    {
+     "ref": "PHAK p. 14-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=338",
+     "src": "PHAK",
+     "text": "In addition to airport information, each Chart Supplement U.S. contains information such as special notices, Federal Aviation Administration (FAA) and National Weather Service (NWS) telephone numbers"
+    },
+    {
+     "ref": "PHAK p. 14-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=338",
+     "src": "PHAK",
+     "text": "visual flight rules (VFR) waypoints, a listing of very high frequency (VHF) omnidirectional range (VOR) receiver checkpoints"
+    }
+   ]
+  },
+  {
+   "id": "681187bd00",
+   "area": "airports",
+   "acs": "PA.III.A.K9",
+   "acs_text": "Runway Status Lighting Systems.",
+   "title": "Runway entrance lights",
+   "body": "Red in-pavement runway entrance lights face you at the hold line. When lit, there is high speed traffic on the runway or an aircraft on final approach within the activation area.",
+   "sources": [
+    {
+     "ref": "AIM 2-1-6",
+     "title": "Runway Status Light (RWSL) System",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+     "src": "AIM",
+     "text": "unidirectional light fixtures that are parallel to and focused along the taxiway centerline and directed toward the pilot at the hold line."
+    },
+    {
+     "ref": "AIM 2-1-6",
+     "title": "Runway Status Light (RWSL) System",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+     "src": "AIM",
+     "text": "When activated, the red lights indicate that there is high speed traffic on the runway or there is an aircraft on final approach within the activation area."
+    }
+   ]
+  },
+  {
+   "id": "7c934b88b1",
+   "area": "airports",
+   "acs": "PA.III.A.K9",
+   "acs_text": "Runway Status Lighting Systems.",
+   "title": "Takeoff hold lights",
+   "body": "Lit red takeoff hold lights tell an aircraft in position for takeoff, or already rolling, that takeoff is unsafe because the runway is occupied or about to be.",
+   "sources": [
+    {
+     "ref": "AIM 2-1-6",
+     "title": "Runway Status Light (RWSL) System",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+     "src": "AIM",
+     "text": "Illuminated red lights provide a signal, to an aircraft in position for takeoff or rolling, that it is unsafe to takeoff because the runway is occupied or about to be occupied by another aircraft or ground vehicle."
+    }
+   ]
+  },
+  {
+   "id": "7ed0fc3635",
+   "area": "airports",
+   "acs": "PA.II.E.K4",
+   "acs_text": "Visual indicators for wind.",
+   "title": "Wind cone, wind sock and wind tee",
+   "body": "The large end of a wind cone or wind sock points into the wind. So does the large end, or cross bar, of a wind tee.",
+   "sources": [
+    {
+     "ref": "AIM 4-3-4",
+     "title": "Visual Indicators at Airports Without an Operating Control Tower",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+     "src": "AIM",
+     "text": "The large end of the wind cone/wind sock points into the wind as does the large end (cross bar) of the wind tee."
+    }
+   ]
+  },
+  {
+   "id": "8b46eec346",
+   "area": "airports",
+   "acs": "PA.II.E.K4",
+   "acs_text": "Visual indicators for wind.",
+   "title": "Tetrahedron",
+   "body": "A tetrahedron shows landing direction. Its small end points in the direction of landing. Do not use it as a wind indicator.",
+   "sources": [
+    {
+     "ref": "AIM 4-3-4",
+     "title": "Visual Indicators at Airports Without an Operating Control Tower",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_3.html",
+     "src": "AIM",
+     "text": "The small end of the tetrahedron points in the direction of landing. Pilots are cautioned against using a tetrahedron for any purpose other than as an indicator of landing direction."
+    }
+   ]
+  },
+  {
+   "id": "754e8cf171",
+   "area": "airports",
+   "acs": "PA.II.D.K6a",
+   "acs_text": "Appropriate flight deck activities prior to taxi, including route planning and identifying the location of Hot Spots",
+   "title": "Airport hot spots",
+   "body": "Airport diagrams can mark a runway or taxiway intersection as a \"hot spot\", outlined in red and labeled, for example, HS1.",
+   "sources": [
+    {
+     "ref": "PHAK p. 14-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=342",
+     "src": "PHAK",
+     "text": "taxiway, runway/runway intersection and is also designated as a “hot spot” on the airport diagram."
+    },
+    {
+     "ref": "PHAK p. 14-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=343",
+     "src": "PHAK",
+     "text": "The area outlined in red is a designated “hot spot” (HS1)."
+    }
+   ]
+  },
+  {
    "id": "ab3f2c24c1",
    "area": "communications",
    "acs": "PA.III.B.K4",
@@ -2999,6 +3325,47 @@
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html",
      "src": "AIM",
      "text": "The NOTAM system provides pilots with time critical aeronautical information that is temporary, or information to be published on aeronautical charts at a later date, or information from another operational publication."
+    }
+   ]
+  },
+  {
+   "id": "d7750c5a88",
+   "area": "communications",
+   "acs": "PA.III.A.K1",
+   "acs_text": "How to obtain appropriate radio frequencies.",
+   "title": "CTAF",
+   "body": "The Common Traffic Advisory Frequency is for airport advisory practices at an airport without an operating control tower. It may be a UNICOM, MULTICOM, FSS or tower frequency.",
+   "sources": [
+    {
+     "ref": "AIM 4-1-9",
+     "title": "Traffic Advisory Practices at Airports Without Operating Control Towers",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+     "src": "AIM",
+     "text": "A CTAF is a frequency designated for the purpose of carrying out airport advisory practices while operating to or from an airport without an operating control tower."
+    },
+    {
+     "ref": "AIM 4-1-9",
+     "title": "Traffic Advisory Practices at Airports Without Operating Control Towers",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+     "src": "AIM",
+     "text": "The CTAF may be a UNICOM, MULTICOM, FSS, or tower frequency and is identified in appropriate aeronautical publications."
+    }
+   ]
+  },
+  {
+   "id": "d927910326",
+   "area": "communications",
+   "acs": "PA.III.A.K1",
+   "acs_text": "How to obtain appropriate radio frequencies.",
+   "title": "MULTICOM 122.9",
+   "body": "Where an airport has no tower, FSS or UNICOM, self-announce on the MULTICOM frequency, 122.9.",
+   "sources": [
+    {
+     "ref": "AIM 4-1-9",
+     "title": "Traffic Advisory Practices at Airports Without Operating Control Towers",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+     "src": "AIM",
+     "text": "Where there is no tower, FSS, or UNICOM station on the airport, use MULTICOM frequency 122.9 for self-announce procedures."
     }
    ]
   },
@@ -3618,6 +3985,116 @@
    ]
   },
   {
+   "id": "7e911e86b6",
+   "area": "weather",
+   "acs": "PA.I.C.K3h",
+   "acs_text": "Thunderstorms and microbursts",
+   "title": "Steam fog and ice fog",
+   "body": "Steam fog, or sea smoke, forms when cold, dry air moves over warm water. Low-level turbulence and icing are commonly associated with it. Ice fog occurs when it is much below freezing and water vapor forms directly into ice crystals.",
+   "sources": [
+    {
+     "ref": "PHAK p. 12-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=299",
+     "src": "PHAK",
+     "text": "Steam fog, or sea smoke, forms when cold, dry air moves over warm water."
+    },
+    {
+     "ref": "PHAK p. 12-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=299",
+     "src": "PHAK",
+     "text": "Low-level turbulence and icing are commonly associated with steam fog."
+    },
+    {
+     "ref": "PHAK p. 12-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=299",
+     "src": "PHAK",
+     "text": "Ice fog occurs in cold weather when the temperature is much below freezing and water vapor forms directly into ice crystals."
+    }
+   ]
+  },
+  {
+   "id": "8306b922ed",
+   "area": "weather",
+   "acs": "PA.I.C.K3f",
+   "acs_text": "Clouds",
+   "title": "Occluded fronts",
+   "body": "An occluded front occurs when a fast-moving cold front catches up with a slow-moving warm front. Warm front weather prevails as it approaches, followed immediately by cold front weather.",
+   "sources": [
+    {
+     "ref": "PHAK p. 12-21",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=305",
+     "src": "PHAK",
+     "text": "An occluded front occurs when a fast-moving cold front catches up with a slow-moving warm front."
+    },
+    {
+     "ref": "PHAK p. 12-21",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=305",
+     "src": "PHAK",
+     "text": "As the occluded front approaches, warm front weather prevails but is immediately followed by cold front weather."
+    }
+   ]
+  },
+  {
+   "id": "75b1090433",
+   "area": "weather",
+   "acs": "PA.I.C.K3g",
+   "acs_text": "Turbulence",
+   "title": "Squall lines",
+   "body": "A squall line is a continuous line of thunderstorms that may form along or ahead of a cold front. These storms are intense and move quickly. Trying to fly below one is hazardous.",
+   "sources": [
+    {
+     "ref": "PHAK p. 12-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=304",
+     "src": "PHAK",
+     "text": "A continuous line of thunderstorms, or squall line, may form along or ahead of the front."
+    },
+    {
+     "ref": "PHAK p. 12-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=304",
+     "src": "PHAK",
+     "text": "Squall lines present a serious hazard to pilots as squall-type thunderstorms are intense and move quickly."
+    },
+    {
+     "ref": "PHAK p. 12-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=304",
+     "src": "PHAK",
+     "text": "Trying to fly below a line of thunderstorms or a squall line is hazardous"
+    }
+   ]
+  },
+  {
+   "id": "781db36406",
+   "area": "weather",
+   "acs": "PA.I.C.K3a",
+   "acs_text": "Atmospheric composition and stability",
+   "title": "Relative humidity",
+   "body": "Relative humidity is the water vapor in the air as a percentage of the maximum the air can hold. Saturated air, at 100 percent, cannot hold any more.",
+   "sources": [
+    {
+     "ref": "PHAK p. 4-5",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=92",
+     "src": "PHAK",
+     "text": "refers to the amount of water vapor contained in the atmosphere and is expressed as a percentage of the maximum amount of water vapor the air can hold."
+    },
+    {
+     "ref": "PHAK p. 4-5",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=92",
+     "src": "PHAK",
+     "text": "saturated air, which cannot hold any more water vapor, has a relative humidity of 100 percent."
+    }
+   ]
+  },
+  {
    "id": "5ff0a97d41",
    "area": "wxservices",
    "acs": "PA.I.C.K2a",
@@ -3899,6 +4376,47 @@
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
      "src": "AIM",
      "text": "Don’t use data-linked weather next generation weather radar (NEXRAD) mosaic imagery as the sole means for negotiating a path through a thunderstorm area (tactical maneuvering)."
+    }
+   ]
+  },
+  {
+   "id": "fff27953f7",
+   "area": "wxservices",
+   "acs": "PA.I.C.K2d",
+   "acs_text": "Graphical Forecasts for Aviation (GFA)",
+   "title": "Graphical Forecasts for Aviation (GFA)",
+   "body": "The GFA website gives a complete picture of weather that may affect flight in the continental United States. It shows observations, forecasts and warnings from 14 hours in the past to 15 hours in the future.",
+   "sources": [
+    {
+     "ref": "AIM 7-1-4",
+     "title": "Graphical Forecasts for Aviation (GFA)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+     "src": "AIM",
+     "text": "The GFA website is intended to provide the necessary aviation weather information to give users a complete picture of the weather that may affect flight in the continental United States (CONUS)."
+    },
+    {
+     "ref": "AIM 7-1-4",
+     "title": "Graphical Forecasts for Aviation (GFA)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap7_section_1.html",
+     "src": "AIM",
+     "text": "The website includes observational data, forecasts, and warnings that can be viewed from 14 hours in the past to 15 hours in the future"
+    }
+   ]
+  },
+  {
+   "id": "45b0b221c3",
+   "area": "wxservices",
+   "acs": "PA.I.C.K2b",
+   "acs_text": "Surface Analysis Chart, Ceiling and Visibility Chart (CVA)",
+   "title": "Front symbols on a surface analysis chart",
+   "body": "On a surface analysis chart, a warm front is red, a cold front blue, a stationary front red and blue, and an occluded front purple.",
+   "sources": [
+    {
+     "ref": "PHAK p. 12-19",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=303",
+     "src": "PHAK",
+     "text": "Symbols for surface fronts and other significant lines shown on the surface analysis chart Warm front (red)* Cold front (blue)* Stationary front (red/blue)* Occluded front (purple)"
     }
    ]
   },
@@ -4249,6 +4767,109 @@
    ]
   },
   {
+   "id": "0eac2410a3",
+   "area": "navigation",
+   "acs": "PA.VI.A.K1",
+   "acs_text": "Pilotage and dead reckoning.",
+   "title": "Sectional chart scale",
+   "body": "Sectional charts are the most common charts used by pilots today. The scale is 1:500,000, so 1 inch is 6.86 nautical miles, or about 8 statute miles.",
+   "sources": [
+    {
+     "ref": "PHAK p. 16-2",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=389",
+     "src": "PHAK",
+     "text": "Sectional charts are the most common charts used by pilots today."
+    },
+    {
+     "ref": "PHAK p. 16-2",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=389",
+     "src": "PHAK",
+     "text": "The charts have a scale of 1:500,000 (1 inch = 6.86 nautical miles (NM) or approximately 8 statute miles (SM))"
+    }
+   ]
+  },
+  {
+   "id": "12392a54b5",
+   "area": "navigation",
+   "acs": "PA.VI.A.K1",
+   "acs_text": "Pilotage and dead reckoning.",
+   "title": "Latitude and longitude",
+   "body": "Parallels of latitude run east and west and measure degrees north or south of the equator. Meridians of longitude run from the North Pole to the South Pole and are measured east and west from the Prime Meridian.",
+   "sources": [
+    {
+     "ref": "PHAK p. 16-3",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=390",
+     "src": "PHAK",
+     "text": "Circles parallel to the equator (lines running east and west) are parallels of latitude. They are used to measure degrees of latitude north (N) or south (S) of the equator."
+    },
+    {
+     "ref": "PHAK p. 16-3",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=390",
+     "src": "PHAK",
+     "text": "Meridians of longitude are drawn from the North Pole to the South Pole and are at right angles to the Equator."
+    },
+    {
+     "ref": "PHAK p. 16-3",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=390",
+     "src": "PHAK",
+     "text": "is used as the zero line from which measurements are made in degrees east (E) and west (W) to 180°."
+    }
+   ]
+  },
+  {
+   "id": "a9b3d58b4e",
+   "area": "navigation",
+   "acs": "PA.VI.A.K5b",
+   "acs_text": "Wind correction angle",
+   "title": "Wind correction angle",
+   "body": "The wind correction angle counteracts wind drift to hold the desired course. It is given in degrees right or left of the true course.",
+   "sources": [
+    {
+     "ref": "PHAK p. 16-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=396",
+     "src": "PHAK",
+     "text": "This is the wind correction angle (WCA) and is expressed in terms of degrees right or left of the TC."
+    },
+    {
+     "ref": "PHAK p. 16-11",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=398",
+     "src": "PHAK",
+     "text": "Establishing a wind correction angle that counteracts wind drift and maintains the desired course."
+    }
+   ]
+  },
+  {
+   "id": "fbd89056d1",
+   "area": "navigation",
+   "acs": "PA.VI.B.K2",
+   "acs_text": "Satellite-based navigation (e.g., equipment, regulations, authorized use of databases, and Receiver Autonomous Integrity Monitoring (RAIM)).",
+   "title": "VFR waypoints",
+   "body": "VFR waypoints supplement visual navigation in aircraft with area navigation receivers. They do not relieve you of any part 91 responsibility.",
+   "sources": [
+    {
+     "ref": "AIM 1-1-17",
+     "title": "Global Positioning System (GPS)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+     "src": "AIM",
+     "text": "VFR waypoints provide VFR pilots with a supplementary tool to assist with position awareness while navigating visually in aircraft equipped with area navigation receivers."
+    },
+    {
+     "ref": "AIM 1-1-17",
+     "title": "Global Positioning System (GPS)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap1_section_1.html",
+     "src": "AIM",
+     "text": "The use of VFR waypoints does not relieve the pilot of any responsibility to comply with the operational requirements of 14 CFR part 91."
+    }
+   ]
+  },
+  {
    "id": "bb74cfeb7c",
    "area": "aerodynamics",
    "acs": "PA.I.F.K3",
@@ -4591,6 +5212,54 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=131",
      "src": "PHAK",
      "text": "CATEGORY Normal1 Utility (mild acrobatics, including spins) Acrobatic LIMIT LOAD FACTOR 3.8 to –1.52 4.4 to –1.76 6.0 to –3.00"
+    }
+   ]
+  },
+  {
+   "id": "233357cd44",
+   "area": "aerodynamics",
+   "acs": "PA.V.A.K2e",
+   "acs_text": "Rate and radius of turn",
+   "title": "Rate and radius of turn",
+   "body": "At a given airspeed, a steeper bank increases the rate of turn. At a given bank, a higher airspeed makes the radius larger because the airplane turns at a slower rate.",
+   "sources": [
+    {
+     "ref": "AFH p. 3-14",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=75",
+     "src": "AFH",
+     "text": "the rate of turn at a given airspeed increases as the angle of bank is increased."
+    },
+    {
+     "ref": "AFH p. 3-14",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=75",
+     "src": "AFH",
+     "text": "at a given angle of bank, a higher airspeed makes the radius of turn larger because the airplane turns at a slower rate."
+    }
+   ]
+  },
+  {
+   "id": "3a0f025a56",
+   "area": "aerodynamics",
+   "acs": "PA.VII.A.K1",
+   "acs_text": "Aerodynamics associated with slow flight in various airplane configurations, including the relationship between angle of attack, airspeed, load factor, power setting, airplane weight and center of gravity, airplane attitude, and yaw effects.",
+   "title": "Slow flight warnings",
+   "body": "In slow flight, any further increase in angle of attack or load factor, or reduction in power, results in a stall warning. Controls are less effective, and larger elevator movements are needed.",
+   "sources": [
+    {
+     "ref": "AFH p. 5-9",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=114",
+     "src": "AFH",
+     "text": "During slow flight, any further increase in angle of attack, increase in load factor, or reduction in power, will result in a stall warning"
+    },
+    {
+     "ref": "AFH p. 5-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=116",
+     "src": "AFH",
+     "text": "The elevator control is less responsive and larger control movements are necessary to retain control of the airplane."
     }
    ]
   },
@@ -5000,6 +5669,164 @@
    ]
   },
   {
+   "id": "31151f2196",
+   "area": "systems",
+   "acs": "PA.I.G.K1f",
+   "acs_text": "Electrical",
+   "title": "Fuses and circuit breakers",
+   "body": "Both protect circuits and equipment from electrical overload. A circuit breaker can be manually reset. A fuse has to be replaced.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-31",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=191",
+     "src": "PHAK",
+     "text": "Fuses or circuit breakers are used in the electrical system to protect the circuits and equipment from electrical overload."
+    },
+    {
+     "ref": "PHAK p. 7-31",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=191",
+     "src": "PHAK",
+     "text": "Circuit breakers have the same function as a fuse but can be manually reset, rather than replaced"
+    }
+   ]
+  },
+  {
+   "id": "dac8c3e4cc",
+   "area": "systems",
+   "acs": "PA.I.G.K1f",
+   "acs_text": "Electrical",
+   "title": "Master switch",
+   "body": "The master switch turns the electrical system on or off. It supplies every electrical equipment circuit except the ignition system.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-30",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=190",
+     "src": "PHAK",
+     "text": "The electrical system is turned on or off with a master switch."
+    },
+    {
+     "ref": "PHAK p. 7-30",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=190",
+     "src": "PHAK",
+     "text": "Turning the master switch to the ON position provides electrical energy to all the electrical equipment circuits except the ignition system."
+    }
+   ]
+  },
+  {
+   "id": "e7b5c51885",
+   "area": "systems",
+   "acs": "PA.I.G.K1f",
+   "acs_text": "Electrical",
+   "title": "Alternator or generator failure",
+   "body": "The battery provides power for starting and a limited supply if the alternator or generator fails. On an ammeter, a full-scale minus deflection indicates a malfunction of the alternator or generator.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-30",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=190",
+     "src": "PHAK",
+     "text": "Electrical energy stored in a battery provides a source of electrical power for starting the engine and a limited supply of electrical power for use in the event the alternator or generator fails."
+    },
+    {
+     "ref": "PHAK p. 7-31",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=191",
+     "src": "PHAK",
+     "text": "A full-scale minus deflection indicates a malfunction of the alternator/generator."
+    }
+   ]
+  },
+  {
+   "id": "185b396c74",
+   "area": "systems",
+   "acs": "PA.I.G.K1d",
+   "acs_text": "Landing gear",
+   "title": "Why tricycle gear?",
+   "body": "Tricycle gear allows more forceful braking without nosing over, gives better forward visibility on the ground and tends to prevent ground looping. The center of gravity is ahead of the main wheels.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-33",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=193",
+     "src": "PHAK",
+     "text": "It allows more forceful application of the brakes during landings at high speeds without causing the aircraft to nose over."
+    },
+    {
+     "ref": "PHAK p. 7-33",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=193",
+     "src": "PHAK",
+     "text": "It permits better forward visibility for the pilot during takeoff, landing, and taxiing."
+    },
+    {
+     "ref": "PHAK p. 7-33",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=193",
+     "src": "PHAK",
+     "text": "It tends to prevent ground looping (swerving) by providing more directional stability during ground operation since the aircraft’s center of gravity (CG) is forward of the main wheels."
+    }
+   ]
+  },
+  {
+   "id": "03b4c7504d",
+   "area": "systems",
+   "acs": "PA.I.G.K1i",
+   "acs_text": "Environmental",
+   "title": "Cabin heat",
+   "body": "In the system the Pilot's Handbook describes, outside air is ducted through a shroud around the muffler, where exhaust heat warms it for the cabin. Exhaust contains large amounts of carbon monoxide, so the exhaust system must be free of cracks.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=178",
+     "src": "PHAK",
+     "text": "For cabin heat, outside air is drawn into the air inlet and is ducted through a shroud around the muffler."
+    },
+    {
+     "ref": "PHAK p. 7-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=178",
+     "src": "PHAK",
+     "text": "Exhaust gases contain large amounts of carbon monoxide, which is odorless and colorless."
+    },
+    {
+     "ref": "PHAK p. 7-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=178",
+     "src": "PHAK",
+     "text": "the exhaust system must be in good condition and free of cracks."
+    }
+   ]
+  },
+  {
+   "id": "cf7c3cc424",
+   "area": "systems",
+   "acs": "PA.I.G.K1j",
+   "acs_text": "Deicing and anti-icing",
+   "title": "Deicing boots and weeping wings",
+   "body": "Inflatable deicing boots are rubber sheets bonded to the leading edge. A weeping wing pumps antifreeze solution out through small holes in the leading edge.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-40",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=200",
+     "src": "PHAK",
+     "text": "Inflatable deicing boots consist of a rubber sheet bonded to the leading edge of the airfoil."
+    },
+    {
+     "ref": "PHAK p. 7-41",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=201",
+     "src": "PHAK",
+     "text": "An antifreeze solution is pumped to the leading edge and weeps out through the holes."
+    }
+   ]
+  },
+  {
    "id": "0468611ca9",
    "area": "instruments",
    "acs": "PA.I.G.K1h",
@@ -5364,6 +6191,54 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
      "src": "PHAK",
      "text": "When decelerating on either of these headings, the compass indicates a turn toward south."
+    }
+   ]
+  },
+  {
+   "id": "00010084b7",
+   "area": "instruments",
+   "acs": "PA.I.F.K1",
+   "acs_text": "Elements related to performance and limitations by explaining the use of charts, tables, and data to determine performance.",
+   "title": "Vacuum system",
+   "body": "A typical vacuum system has an engine-driven pump, relief valve, air filter, gauge and tubing. The Airplane Flying Handbook gives a typical reading of 4.8 to 5.2 inches of mercury at 2,000 rpm.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=218",
+     "src": "PHAK",
+     "text": "A typical vacuum system consists of an engine-driven vacuum pump, relief valve, air filter, gauge, and tubing necessary to complete the connections."
+    },
+    {
+     "ref": "AFH p. 2-22",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=59",
+     "src": "AFH",
+     "text": "shows an acceptable level of vacuum, which is typically between 4.8 and 5.2 inches of mercury (\"Hg) at 2,000 rpm."
+    }
+   ]
+  },
+  {
+   "id": "fe23d1e331",
+   "area": "instruments",
+   "acs": "PA.VIII.A.K1b",
+   "acs_text": "Indication of the aircraft attitude",
+   "title": "Attitude indicator",
+   "body": "The horizon bar represents the true horizon. It is fixed to the gyro and stays in a horizontal plane while the aircraft pitches and banks around it. The gyro relies on rigidity in space.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=220",
+     "src": "PHAK",
+     "text": "The horizon bar represents the true horizon. This bar is fixed to the gyro and remains in a horizontal plane as the aircraft is pitched or banked"
+    },
+    {
+     "ref": "PHAK p. 8-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=220",
+     "src": "PHAK",
+     "text": "depends upon rigidity in space for its operation."
     }
    ]
   },
@@ -5779,6 +6654,13 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=427",
      "src": "PHAK",
      "text": "It may not be possible to equalize the pressure in the ears if a pilot has a cold, an ear infection, or sore throat."
+    },
+    {
+     "ref": "PHAK p. 17-5",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=427",
+     "src": "PHAK",
+     "text": "pressure differences between the middle ear and the outside world are equalized by a tube leading from inside each ear to the back of the throat on each side called the Eustachian tube."
     }
    ]
   },
@@ -5844,6 +6726,13 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=429",
      "src": "PHAK",
      "text": "The disoriented pilot may push the aircraft into a nose-low or dive attitude."
+    },
+    {
+     "ref": "PHAK p. 17-7",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=429",
+     "src": "PHAK",
+     "text": "somatogravic illusion” of being in a nose-up attitude"
     }
    ]
   },
@@ -5971,6 +6860,13 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=435",
      "src": "PHAK",
      "text": "Rest after exertion and 8 hours of sound sleep ordinarily cures this condition."
+    },
+    {
+     "ref": "PHAK p. 17-13",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=435",
+     "src": "PHAK",
+     "text": "Acute fatigue is short term and is a normal occurrence in everyday living."
     }
    ]
   },
@@ -6132,6 +7028,37 @@
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
      "src": "AIM",
      "text": "if a target shows no lateral or vertical motion, but increases in size, take evasive action."
+    }
+   ]
+  },
+  {
+   "id": "b1f3e27aa2",
+   "area": "aeromedical",
+   "acs": "PA.I.H.K1g",
+   "acs_text": "Stress",
+   "title": "Stress",
+   "body": "Stress is the body's response to the demands placed on it. Acute stress is short term and chronic stress is long term. Performance generally rises with the onset of stress, peaks, then falls off rapidly once stress exceeds your ability to cope.",
+   "sources": [
+    {
+     "ref": "PHAK p. 17-12",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=434",
+     "src": "PHAK",
+     "text": "Stress is the body’s response to physical and psychological demands placed upon it."
+    },
+    {
+     "ref": "PHAK p. 17-12",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=434",
+     "src": "PHAK",
+     "text": "Stress falls into two broad categories: acute (short term) and chronic (long term)."
+    },
+    {
+     "ref": "PHAK p. 2-21",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=60",
+     "src": "PHAK",
+     "text": "Performance generally increases with the onset of stress, peaks, and then begins to fall off rapidly as stress levels exceed a person’s ability to cope."
     }
    ]
   },
@@ -6499,6 +7426,30 @@
    ]
   },
   {
+   "id": "98f66ea55f",
+   "area": "adm",
+   "acs": "PA.II.B.K2",
+   "acs_text": "Use of appropriate checklists.",
+   "title": "Using checklists",
+   "body": "A checklist is a memory aid that helps ensure critical items are not overlooked. It need not be a \"do list\": you can take the actions first, then use the checklist to confirm they are done.",
+   "sources": [
+    {
+     "ref": "AFH p. 1-15",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=36",
+     "src": "AFH",
+     "text": "The checklist is a memory aid and helps to ensure that critical items necessary for the safe operation of aircraft are not overlooked or forgotten."
+    },
+    {
+     "ref": "AFH p. 1-15",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=36",
+     "src": "AFH",
+     "text": "the proper actions can be accomplished, and then the checklist used to quickly ensure all necessary tasks or actions have been completed"
+    }
+   ]
+  },
+  {
    "id": "90f0885662",
    "area": "maneuvers",
    "acs": "PA.II.D.K4",
@@ -6639,6 +7590,13 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=145",
      "src": "AFH",
      "text": "stopping on a soft surface, such as mud or snow, might bog the airplane down."
+    },
+    {
+     "ref": "AFH p. 6-13",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=145",
+     "src": "AFH",
+     "text": "establishing and maintaining a relatively high AOA or nose-high pitch attitude as early as possible."
     }
    ]
   },
@@ -6663,6 +7621,20 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=143",
      "src": "AFH",
      "text": "the airplane may be able to lift off but will be unable to climb out of ground effect."
+    },
+    {
+     "ref": "AFH p. 6-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=143",
+     "src": "AFH",
+     "text": "as the airplane climbs out of ground effect below the recommended climb speed, initial climb performance will be much less than at VY or even VX."
+    },
+    {
+     "ref": "AFH p. 6-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=143",
+     "src": "AFH",
+     "text": "Under conditions of high density altitude, high temperature, and/or maximum gross weight, the airplane may be able to lift off but will be unable to climb out of ground effect."
     }
    ]
   },
@@ -6831,6 +7803,13 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=182",
      "src": "AFH",
      "text": "full or maximum allowable takeoff power should be applied smoothly, without hesitation"
+    },
+    {
+     "ref": "AFH p. 9-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=182",
+     "src": "AFH",
+     "text": "1. Power 2. Attitude 3. Configuration"
     }
    ]
   },
@@ -7041,6 +8020,202 @@
    ]
   },
   {
+   "id": "5934cf907f",
+   "area": "maneuvers",
+   "acs": "PA.II.A.K3b",
+   "acs_text": "The reasons for checking each item",
+   "title": "Draining the fuel sumps",
+   "body": "Drain each fuel tank sump during preflight and after refueling. Check the sample for grade and color, water, dirt and odor.",
+   "sources": [
+    {
+     "ref": "AFH p. 2-10",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=47",
+     "src": "AFH",
+     "text": "Each fuel tank sump should be drained during preflight and after refueling."
+    },
+    {
+     "ref": "AFH p. 2-10",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=47",
+     "src": "AFH",
+     "text": "Sufficient fuel should be drained from the fuel strainer quick drain and from each fuel tank sump to check for fuel grade/color, water, dirt, and odor."
+    }
+   ]
+  },
+  {
+   "id": "ff2b0abf6c",
+   "area": "maneuvers",
+   "acs": "PA.IV.E.K2",
+   "acs_text": "Best angle of climb speed (VX) and best rate of climb speed (VY).",
+   "title": "Short-field takeoff",
+   "body": "Start from the very beginning of the takeoff area. VX gives the greatest gain in altitude for a given distance over the ground.",
+   "sources": [
+    {
+     "ref": "AFH p. 6-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=143",
+     "src": "AFH",
+     "text": "Taking off from a short field requires the takeoff to be started from the very beginning of the takeoff area."
+    },
+    {
+     "ref": "AFH p. 6-10",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=142",
+     "src": "AFH",
+     "text": "VX is the speed at which the airplane achieves the greatest gain in altitude for a given distance over the ground."
+    }
+   ]
+  },
+  {
+   "id": "30a65292b7",
+   "area": "maneuvers",
+   "acs": "PA.IV.B.K2",
+   "acs_text": "Effects of atmospheric conditions, including wind, on approach and landing performance.",
+   "title": "Approach in gusts",
+   "body": "In turbulent conditions, use a power-on approach slightly above normal approach speed. Pilots often add one-half of the gust factor. With a normal speed of 70 knots and wind gusts of 15 knots, 77 knots is appropriate.",
+   "sources": [
+    {
+     "ref": "AFH p. 9-20",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=191",
+     "src": "AFH",
+     "text": "For landing in turbulent conditions, the pilot should use a power-on approach at an airspeed slightly above the normal approach speed."
+    },
+    {
+     "ref": "AFH p. 9-20",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=191",
+     "src": "AFH",
+     "text": "Pilots often use the normal approach speed plus one-half of the wind gust factors in turbulent conditions. If the normal speed is 70 knots, and the wind gusts are 15 knots, an increase of airspeed to 77 knots is appropriate."
+    }
+   ]
+  },
+  {
+   "id": "4d99e0c69f",
+   "area": "maneuvers",
+   "acs": "PA.V.B.K4",
+   "acs_text": "Relationship of rectangular course to airport traffic pattern.",
+   "title": "Rectangular course",
+   "body": "The rectangular course replicates the airport traffic pattern. Hold a constant altitude, airspeed and distance from the ground references.",
+   "sources": [
+    {
+     "ref": "AFH p. 7-5",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=151",
+     "src": "AFH",
+     "text": "The maneuver is accomplished to replicate the airport traffic pattern that an airplane typically maneuvers while landing."
+    },
+    {
+     "ref": "AFH p. 7-5",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=151",
+     "src": "AFH",
+     "text": "While performing the rectangular course maneuver, the pilot should maintain a constant altitude, airspeed, and distance from the ground references."
+    }
+   ]
+  },
+  {
+   "id": "41970593c1",
+   "area": "maneuvers",
+   "acs": "PA.VIII.E.K2",
+   "acs_text": "Procedures for recovery from unusual attitudes in flight.",
+   "title": "Spiral dive recovery",
+   "body": "In a spiral dive, airspeed and G-load can rise rapidly. First reduce power to idle, then apply some forward elevator to unload the wing before rolling the wings level. Pulling back while rolling can damage the airframe.",
+   "sources": [
+    {
+     "ref": "AFH p. 5-26",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=131",
+     "src": "AFH",
+     "text": "is a descending turn during which airspeed and G-load can increase rapidly"
+    },
+    {
+     "ref": "AFH p. 5-26",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=131",
+     "src": "AFH",
+     "text": "Reduce power (throttle) to idle. Immediately reduce power to idle to slow the rate of acceleration."
+    },
+    {
+     "ref": "AFH p. 5-26",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=131",
+     "src": "AFH",
+     "text": "Prior to rolling the wings level, it is important to unload the G-load on the airplane"
+    },
+    {
+     "ref": "AFH p. 5-26",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=131",
+     "src": "AFH",
+     "text": "This response can create aerodynamic loads capable of causing airframe structural damage and/or failure."
+    }
+   ]
+  },
+  {
+   "id": "6e67ccfe19",
+   "area": "maneuvers",
+   "acs": "PA.XII.A.K1",
+   "acs_text": "Airplane shutdown, securing, and postflight inspection.",
+   "title": "After landing: shut down and secure",
+   "body": "Always use the airplane's own shutdown checklist. A flight is not complete until the engine is shut down and the airplane is secured. Then do a walk around, looking for oil, fuel and hydraulic leaks and damage.",
+   "sources": [
+    {
+     "ref": "AFH p. 2-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=60",
+     "src": "AFH",
+     "text": "The pilot should always use the procedures in the airplane’s AFM/POH shutdown checklist for shutting down the engine and securing the airplane."
+    },
+    {
+     "ref": "AFH p. 2-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=60",
+     "src": "AFH",
+     "text": "A flight is not complete until the engine is shut down and the airplane is secured."
+    },
+    {
+     "ref": "AFH p. 2-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=60",
+     "src": "AFH",
+     "text": "This includes a walk around to inspect the general condition of the aircraft."
+    },
+    {
+     "ref": "AFH p. 2-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=60",
+     "src": "AFH",
+     "text": "Inspect near and around the cowling for signs of oil or fuel streaks"
+    },
+    {
+     "ref": "AFH p. 2-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=60",
+     "src": "AFH",
+     "text": "Inspect landing gear and tires for damage and brakes for any leaking hydraulic fluid."
+    }
+   ]
+  },
+  {
+   "id": "7f9c911ff6",
+   "area": "maneuvers",
+   "acs": "PA.XII.A.K1",
+   "acs_text": "Airplane shutdown, securing, and postflight inspection.",
+   "title": "Filling the tanks before storage",
+   "body": "If the airplane is going to be inactive, fill the fuel tanks. This keeps water condensation from forming inside.",
+   "sources": [
+    {
+     "ref": "AFH p. 2-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=60",
+     "src": "AFH",
+     "text": "If the airplane is going to be inactive, it is a good operating practice to fill the fuel tanks to prevent water condensation from forming inside the tank."
+    }
+   ]
+  },
+  {
    "id": "3a388dbfb1",
    "area": "night",
    "acs": "PA.XI.A.K1",
@@ -7061,6 +8236,13 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=220",
      "src": "AFH",
      "text": "If an object is viewed directly at night, it may go undetected or it may fade away after initial detection."
+    },
+    {
+     "ref": "AFH p. 11-3",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=220",
+     "src": "AFH",
+     "text": "appears under conditions of low ambient illumination due to the absence of rods in the fovea."
     }
    ]
   },
@@ -7085,6 +8267,13 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=220",
      "src": "AFH",
      "text": "pilots may close one eye when bright exposure begins in order to preserve dark adaptation for that eye."
+    },
+    {
+     "ref": "AFH p. 11-3",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=220",
+     "src": "AFH",
+     "text": "exposed to a bright light source (searchlights, landing lights, flares, etc.) for a period of 1 second or more, night vision is temporarily impaired."
     }
    ]
   },
@@ -7157,6 +8346,13 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=430",
      "src": "PHAK",
      "text": "When flying in the dark, a stationary light may appear to move if it is stared at for a prolonged period of time."
+    },
+    {
+     "ref": "PHAK p. 17-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=430",
+     "src": "PHAK",
+     "text": "a pilot may attempt to align the aircraft with the perceived moving light potentially causing him/her to lose control of the aircraft."
     }
    ]
   },
@@ -7277,6 +8473,37 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=227",
      "src": "AFH",
      "text": "A low, shallow approach is definitely inappropriate during a night operation."
+    }
+   ]
+  },
+  {
+   "id": "d45f3152e8",
+   "area": "night",
+   "acs": "PA.XI.A.K4",
+   "acs_text": "Personal equipment essential for night flight.",
+   "title": "Equipment for night flight",
+   "body": "Carry at least one reliable flashlight on every night flight, with spare batteries readily available. White light is used for the preflight visual inspection.",
+   "sources": [
+    {
+     "ref": "AFH p. 11-5",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=222",
+     "src": "AFH",
+     "text": "At least one reliable flashlight is recommended as standard equipment on all night flights."
+    },
+    {
+     "ref": "AFH p. 11-5",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=222",
+     "src": "AFH",
+     "text": "It is also recommended to have a spare set of batteries for the flashlight readily available."
+    },
+    {
+     "ref": "AFH p. 11-5",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=222",
+     "src": "AFH",
+     "text": "The white light is used while performing the preflight visual inspection"
     }
    ]
   },
@@ -7514,6 +8741,20 @@
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=366",
      "src": "AFH",
      "text": "Leave the door alone. Land as soon as practicable, and close the door once safely on the ground."
+    },
+    {
+     "ref": "AFH p. 13-33",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=282",
+     "src": "AFH",
+     "text": "concentrate on flying the airplane"
+    },
+    {
+     "ref": "AFH p. 18-17",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=366",
+     "src": "AFH",
+     "text": "Climb to normal traffic pattern altitude, fly a normal traffic pattern, and make a normal landing."
     }
    ]
   },
@@ -7562,6 +8803,27 @@
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
      "src": "AIM",
      "text": "requires 406 MHz ELTs be registered with the National Oceanic and Atmospheric Administration (NOAA)"
+    },
+    {
+     "ref": "AIM 6-2-4",
+     "title": "Emergency Locator Transmitter (ELT)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
+     "src": "AIM",
+     "text": "satellite distress alerting system designed to detect activated 406 MHz ELTs and other distress alerting devices."
+    },
+    {
+     "ref": "AIM 6-2-4",
+     "title": "Emergency Locator Transmitter (ELT)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
+     "src": "AIM",
+     "text": "the Cospas-Sarsat satellite system can decode the owner’s information"
+    },
+    {
+     "ref": "AIM 6-2-4",
+     "title": "Emergency Locator Transmitter (ELT)",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
+     "src": "AIM",
+     "text": "406 MHz ELTs permit the Cospas-Sarsat satellite system to narrow the search area"
     }
    ]
   },
@@ -7586,6 +8848,154 @@
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
      "src": "AIM",
      "text": "Airborne tests are not authorized."
+    }
+   ]
+  },
+  {
+   "id": "7747605918",
+   "area": "emergencies",
+   "acs": "PA.IX.B.K2b",
+   "acs_text": "Difference between best glide speed and minimum sink speed",
+   "title": "Minimum sink speed",
+   "body": "Minimum sink speed keeps the airplane in the air the longest. It is slower than best glide speed, and it covers less distance.",
+   "sources": [
+    {
+     "ref": "AFH p. 3-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=84",
+     "src": "AFH",
+     "text": "Minimum sink speed is used to maximize the time that the airplane remains in flight."
+    },
+    {
+     "ref": "AFH p. 3-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=84",
+     "src": "AFH",
+     "text": "Minimum sink speed occurs at a lower airspeed than the best glide speed."
+    },
+    {
+     "ref": "AFH p. 3-23",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=84",
+     "src": "AFH",
+     "text": "Flight at the minimum sink airspeed results in less distance traveled."
+    }
+   ]
+  },
+  {
+   "id": "19b643ea12",
+   "area": "emergencies",
+   "acs": "PA.IX.B.K3",
+   "acs_text": "Effects of atmospheric conditions on emergency approach and landing.",
+   "title": "Touchdown speed in an emergency landing",
+   "body": "Touch down at the lowest possible controllable airspeed. Doubling the groundspeed quadruples the destructive energy.",
+   "sources": [
+    {
+     "ref": "AFH p. 18-3",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=352",
+     "src": "AFH",
+     "text": "doubling the groundspeed means quadrupling the total destructive energy and vice versa."
+    },
+    {
+     "ref": "AFH p. 18-3",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=352",
+     "src": "AFH",
+     "text": "the actual touchdown during an emergency landing be made at the lowest possible controllable airspeed, using all available aerodynamic devices."
+    }
+   ]
+  },
+  {
+   "id": "348d081393",
+   "area": "emergencies",
+   "acs": "PA.IX.C.K2e",
+   "acs_text": "Landing gear or flap malfunction",
+   "title": "Split flaps",
+   "body": "In a split flap condition one flap moves and the other does not. It shows as a pronounced roll toward the wing with the least flap deflection. Counter it with opposite aileron, and fly the approach faster than normal.",
+   "sources": [
+    {
+     "ref": "AFH p. 18-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=360",
+     "src": "AFH",
+     "text": "is one in which one flap deploys or retracts while the other remains in position."
+    },
+    {
+     "ref": "AFH p. 18-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=360",
+     "src": "AFH",
+     "text": "The problem is indicated by a pronounced roll toward the wing with the least flap deflection when wing flaps are extended/retracted."
+    },
+    {
+     "ref": "AFH p. 18-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=360",
+     "src": "AFH",
+     "text": "The roll encountered in a split flap situation is countered with opposite aileron."
+    },
+    {
+     "ref": "AFH p. 18-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=360",
+     "src": "AFH",
+     "text": "The approach to landing with a split flap condition should be flown at a higher than normal airspeed."
+    }
+   ]
+  },
+  {
+   "id": "f8a391af94",
+   "area": "emergencies",
+   "acs": "PA.IX.C.K2a",
+   "acs_text": "Electrical malfunction",
+   "title": "Losing electrical power",
+   "body": "If you expect a complete loss of electrical power, shed all but the most necessary equipment, tell ATC immediately and ask for radar vectors to the nearest suitable airport. If the flaps are electric, expect a no-flap landing.",
+   "sources": [
+    {
+     "ref": "AFH p. 18-14",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=363",
+     "src": "AFH",
+     "text": "Shed all but the most necessary electrically-driven equipment."
+    },
+    {
+     "ref": "AFH p. 18-14",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=363",
+     "src": "AFH",
+     "text": "notify ATC of the situation immediately. Request radar vectors for a landing at the nearest suitable airport."
+    },
+    {
+     "ref": "AFH p. 18-14",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=363",
+     "src": "AFH",
+     "text": "Expect to make a no-flap landing and anticipate a manual landing gear extension."
+    }
+   ]
+  },
+  {
+   "id": "971c45fe09",
+   "area": "emergencies",
+   "acs": "PA.IX.D.K3a",
+   "acs_text": "Climate extremes (hot/cold)",
+   "title": "Survival equipment",
+   "body": "For flight over uninhabited land, take survival equipment suited to the climate and terrain, and know how to use it. For a forced landing at sea, survival depends on crew proficiency and effective water survival equipment.",
+   "sources": [
+    {
+     "ref": "AIM 6-2-6",
+     "title": "Search and Rescue",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
+     "src": "AIM",
+     "text": "For flight over uninhabited land areas, it is wise to take and know how to use survival equipment for the type of climate and terrain."
+    },
+    {
+     "ref": "AIM 6-2-6",
+     "title": "Search and Rescue",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_2.html",
+     "src": "AIM",
+     "text": "chances for survival are governed by the degree of crew proficiency in emergency procedures and by the availability and effectiveness of water survival equipment."
     }
    ]
   }
@@ -7864,6 +9274,18 @@
     "Airplane and rotorcraft",
     "Normal and utility",
     "Glider and lighter-than-air"
+   ],
+   "why": ""
+  },
+  {
+   "id": "b91b33b707",
+   "card": "13715e7dfd",
+   "stem": "What flight time must a pilot document and record?",
+   "correct": "Time used to meet the requirements for a certificate, rating, flight review or recent flight experience",
+   "wrong": [
+    "All flight time, including time as a passenger",
+    "Only time flown with an instructor",
+    "Only cross-country and night time"
    ],
    "why": ""
   },
@@ -8516,6 +9938,54 @@
    "why": ""
   },
   {
+   "id": "55d1e542b1",
+   "card": "8a054c73a8",
+   "stem": "Operating an aircraft in a way that endangers the life or property of another is",
+   "correct": "careless or reckless operation, which the regulations prohibit",
+   "wrong": [
+    "allowed when the pilot is alone in the aircraft",
+    "allowed below 1,200 feet AGL",
+    "prohibited only in controlled airspace"
+   ],
+   "why": ""
+  },
+  {
+   "id": "f3962f7a7a",
+   "card": "3d5ff258e5",
+   "stem": "Whose full name and address goes on a VFR flight plan for a single aircraft?",
+   "correct": "The pilot in command",
+   "wrong": [
+    "The registered owner of the aircraft",
+    "The oldest passenger",
+    "The flight instructor of record"
+   ],
+   "why": ""
+  },
+  {
+   "id": "64dbfc39a0",
+   "card": "4d424d0565",
+   "stem": "A pilot who is uncertain of an ATC clearance must",
+   "correct": "immediately request clarification from ATC",
+   "wrong": [
+    "follow what seems most likely and report it later",
+    "squawk 7600 and continue",
+    "return to the departure airport"
+   ],
+   "why": ""
+  },
+  {
+   "id": "0c06cb350d",
+   "card": "af477ffd3d",
+   "stem": "To be timely, an Aviation Safety Reporting Program report must normally be delivered or postmarked within",
+   "correct": "10 days of the incident",
+   "wrong": [
+    "24 hours of the incident",
+    "30 days of the incident",
+    "90 days of the incident"
+   ],
+   "why": ""
+  },
+  {
    "id": "749ffebcce",
    "card": "68312eb269",
    "stem": "Class A airspace in the contiguous United States begins at",
@@ -8828,6 +10298,42 @@
    "why": ""
   },
   {
+   "id": "019ad1d2fd",
+   "card": "6046fa584e",
+   "stem": "What cloud clearance applies to a special VFR flight?",
+   "correct": "Remain clear of clouds",
+   "wrong": [
+    "500 feet below, 1,000 feet above and 2,000 feet horizontal",
+    "1,000 feet in all directions",
+    "1 statute mile horizontal"
+   ],
+   "why": ""
+  },
+  {
+   "id": "80e2aa569d",
+   "card": "d9f0a836db",
+   "stem": "By day, an intercepting aircraft ahead and to your left rocks its wings, then makes a slow level turn. This means",
+   "correct": "you have been intercepted, follow me",
+   "wrong": [
+    "you may proceed on course",
+    "land immediately straight ahead",
+    "your radio has failed"
+   ],
+   "why": ""
+  },
+  {
+   "id": "ba68221853",
+   "card": "d9f0a836db",
+   "stem": "By day, how should the pilot of an intercepted airplane show that the follow signal is understood?",
+   "correct": "Rock the wings and follow",
+   "wrong": [
+    "Turn 180 degrees and descend",
+    "Flash the landing light three times and hold course",
+    "Lower the flaps and slow down"
+   ],
+   "why": ""
+  },
+  {
    "id": "6ecf26adcc",
    "card": "51f4b8c693",
    "stem": "The numbers 9 and 27 on a runway indicate that it is oriented approximately",
@@ -9116,6 +10622,78 @@
    "why": ""
   },
   {
+   "id": "c832613519",
+   "card": "e5de84459f",
+   "stem": "Where can a pilot find airport information, special notices and a listing of VOR receiver checkpoints?",
+   "correct": "The Chart Supplement U.S.",
+   "wrong": [
+    "The airplane flight manual",
+    "The Airman Certification Standards",
+    "The Terminal Aerodrome Forecast"
+   ],
+   "why": ""
+  },
+  {
+   "id": "de8fd251c1",
+   "card": "681187bd00",
+   "stem": "Illuminated red runway entrance lights indicate",
+   "correct": "high speed traffic on the runway or an aircraft on final approach",
+   "wrong": [
+    "that the taxiway is closed for construction",
+    "the location of the runway holding bay",
+    "that you are cleared to cross without delay"
+   ],
+   "why": ""
+  },
+  {
+   "id": "bfd94197ff",
+   "card": "7c934b88b1",
+   "stem": "You are lined up for takeoff and red in-pavement lights ahead of you illuminate. They signal that",
+   "correct": "it is unsafe to take off because the runway is occupied or about to be",
+   "wrong": [
+    "you have been cleared for an immediate takeoff",
+    "fewer than 1,000 feet of runway remain",
+    "the runway edge lights have failed"
+   ],
+   "why": ""
+  },
+  {
+   "id": "8667ad50bf",
+   "card": "7ed0fc3635",
+   "stem": "Which end of a wind sock points into the wind?",
+   "correct": "The large end",
+   "wrong": [
+    "The small end",
+    "Either end, depending on wind speed",
+    "Neither, because it lies across the wind"
+   ],
+   "why": ""
+  },
+  {
+   "id": "126d0800c6",
+   "card": "8b46eec346",
+   "stem": "The small end of a tetrahedron points",
+   "correct": "in the direction of landing",
+   "wrong": [
+    "toward the nearest taxiway",
+    "toward the wind sock",
+    "to magnetic north"
+   ],
+   "why": ""
+  },
+  {
+   "id": "2fa49a3274",
+   "card": "754e8cf171",
+   "stem": "On the airport diagram shown in the Pilot's Handbook, an area outlined in red and labeled HS1 is a",
+   "correct": "hot spot",
+   "wrong": [
+    "helicopter landing site",
+    "hazardous storage area",
+    "high speed taxiway"
+   ],
+   "why": ""
+  },
+  {
    "id": "876a6dcc83",
    "card": "ab3f2c24c1",
    "stem": "Automatic Terminal Information Service (ATIS) is the continuous broadcast of recorded information concerning",
@@ -9304,6 +10882,30 @@
     "The sectional chart legend",
     "Advisory circulars",
     "The Pilot's Operating Handbook"
+   ],
+   "why": ""
+  },
+  {
+   "id": "46c4e8e376",
+   "card": "d7750c5a88",
+   "stem": "What is the CTAF used for?",
+   "correct": "Airport advisory practices at an airport without an operating control tower",
+   "wrong": [
+    "Obtaining IFR clearances at tower-controlled airports",
+    "Emergency calls only",
+    "Receiving recorded ATIS information"
+   ],
+   "why": ""
+  },
+  {
+   "id": "1744b9044c",
+   "card": "d927910326",
+   "stem": "An airport has no tower, FSS or UNICOM. On which frequency should you self-announce?",
+   "correct": "122.9",
+   "wrong": [
+    "121.5",
+    "122.2",
+    "123.45"
    ],
    "why": ""
   },
@@ -9632,6 +11234,66 @@
    "why": ""
   },
   {
+   "id": "4fd49a2d0c",
+   "card": "7e911e86b6",
+   "stem": "What commonly comes with steam fog?",
+   "correct": "Low-level turbulence and icing",
+   "wrong": [
+    "Hail and tornadoes",
+    "Smooth air and rising temperatures",
+    "Mountain waves"
+   ],
+   "why": ""
+  },
+  {
+   "id": "43da767fb2",
+   "card": "7e911e86b6",
+   "stem": "Fog that forms when cold, dry air moves over warm water is",
+   "correct": "steam fog",
+   "wrong": [
+    "upslope fog",
+    "radiation fog",
+    "ice fog"
+   ],
+   "why": ""
+  },
+  {
+   "id": "852f4672d5",
+   "card": "8306b922ed",
+   "stem": "A fast-moving cold front that catches up with a slow-moving warm front creates",
+   "correct": "an occluded front",
+   "wrong": [
+    "a stationary front",
+    "a temperature inversion",
+    "a sea breeze"
+   ],
+   "why": ""
+  },
+  {
+   "id": "427c55c2f3",
+   "card": "75b1090433",
+   "stem": "Where may a squall line form in relation to a cold front?",
+   "correct": "Along or ahead of the front",
+   "wrong": [
+    "Only well behind the front",
+    "Only above 18,000 feet",
+    "Only over warm ocean water"
+   ],
+   "why": ""
+  },
+  {
+   "id": "1e41121fcc",
+   "card": "781db36406",
+   "stem": "Air that cannot hold any more water vapor has a relative humidity of",
+   "correct": "100 percent",
+   "wrong": [
+    "0 percent",
+    "50 percent",
+    "80 percent"
+   ],
+   "why": ""
+  },
+  {
    "id": "ca80a036d4",
    "card": "5ff0a97d41",
    "stem": "A METAR is",
@@ -9808,6 +11470,54 @@
     "To thread between individual thunderstorm cells",
     "As a real-time replacement for visual avoidance",
     "Only when the display shows no echoes"
+   ],
+   "why": ""
+  },
+  {
+   "id": "9b2e04b122",
+   "card": "fff27953f7",
+   "stem": "The GFA website shows observations, forecasts and warnings from",
+   "correct": "14 hours in the past to 15 hours in the future",
+   "wrong": [
+    "the present to 6 hours in the future",
+    "24 hours in the past to the present",
+    "2 days in the past to 7 days in the future"
+   ],
+   "why": ""
+  },
+  {
+   "id": "04e471df8d",
+   "card": "fff27953f7",
+   "stem": "Which area do the Graphical Forecasts for Aviation cover?",
+   "correct": "The continental United States",
+   "wrong": [
+    "Within 5 miles of a single airport",
+    "Only the airspace above 18,000 feet",
+    "Only the North Atlantic"
+   ],
+   "why": ""
+  },
+  {
+   "id": "46c69cc25a",
+   "card": "45b0b221c3",
+   "stem": "On a surface analysis chart, a cold front is shown in",
+   "correct": "blue",
+   "wrong": [
+    "red",
+    "purple",
+    "alternating red and blue"
+   ],
+   "why": ""
+  },
+  {
+   "id": "46793fdee4",
+   "card": "45b0b221c3",
+   "stem": "On a surface analysis chart, what does a purple front line represent?",
+   "correct": "An occluded front",
+   "wrong": [
+    "A stationary front",
+    "A warm front",
+    "A cold front"
    ],
    "why": ""
   },
@@ -10028,6 +11738,66 @@
    "why": ""
   },
   {
+   "id": "90988d309e",
+   "card": "0eac2410a3",
+   "stem": "On a sectional chart, 1 inch represents about",
+   "correct": "6.86 nautical miles",
+   "wrong": [
+    "13.7 nautical miles",
+    "3.4 nautical miles",
+    "50 nautical miles"
+   ],
+   "why": ""
+  },
+  {
+   "id": "990f33a259",
+   "card": "12392a54b5",
+   "stem": "Lines of latitude are used to measure degrees",
+   "correct": "north or south of the equator",
+   "wrong": [
+    "east or west of the Prime Meridian",
+    "of magnetic variation",
+    "above or below sea level"
+   ],
+   "why": ""
+  },
+  {
+   "id": "c595c2f41a",
+   "card": "12392a54b5",
+   "stem": "Meridians of longitude run",
+   "correct": "from the North Pole to the South Pole",
+   "wrong": [
+    "east and west, parallel to the equator",
+    "along lines of equal magnetic variation",
+    "along lines of equal pressure"
+   ],
+   "why": ""
+  },
+  {
+   "id": "945c519fd4",
+   "card": "a9b3d58b4e",
+   "stem": "The purpose of a wind correction angle is to",
+   "correct": "counteract wind drift and maintain the desired course",
+   "wrong": [
+    "correct for magnetic variation",
+    "correct for compass deviation",
+    "increase groundspeed"
+   ],
+   "why": ""
+  },
+  {
+   "id": "2042809a58",
+   "card": "fbd89056d1",
+   "stem": "VFR waypoints should be used",
+   "correct": "as a supplementary tool while navigating visually",
+   "wrong": [
+    "in place of looking outside",
+    "only on IFR flight plans",
+    "only when the VOR receiver has failed"
+   ],
+   "why": ""
+  },
+  {
    "id": "681c047fe6",
    "card": "bb74cfeb7c",
    "stem": "When are the four forces acting on an airplane in equilibrium?",
@@ -10240,6 +12010,30 @@
     "2.0 Gs",
     "4.4 Gs",
     "6.0 Gs"
+   ],
+   "why": ""
+  },
+  {
+   "id": "96fae96b84",
+   "card": "233357cd44",
+   "stem": "With the bank angle held constant, flying faster makes the turn",
+   "correct": "larger in radius and slower in rate",
+   "wrong": [
+    "smaller in radius and faster in rate",
+    "larger in radius and faster in rate",
+    "the same in radius and rate"
+   ],
+   "why": ""
+  },
+  {
+   "id": "7c70a37f06",
+   "card": "3a0f025a56",
+   "stem": "In slow flight, reducing power or increasing load factor will result in",
+   "correct": "a stall warning",
+   "wrong": [
+    "a higher airspeed",
+    "a more responsive elevator",
+    "a shorter radius of turn only"
    ],
    "why": ""
   },
@@ -10484,6 +12278,78 @@
    "why": ""
   },
   {
+   "id": "727d6f1901",
+   "card": "31151f2196",
+   "stem": "How does a circuit breaker differ from a fuse?",
+   "correct": "It can be manually reset rather than replaced",
+   "wrong": [
+    "It stores electricity for engine starting",
+    "It converts alternating current to direct current",
+    "It protects only the ignition system"
+   ],
+   "why": ""
+  },
+  {
+   "id": "5515a3249d",
+   "card": "dac8c3e4cc",
+   "stem": "Which system does NOT get its electrical energy through the master switch?",
+   "correct": "The ignition system",
+   "wrong": [
+    "The position lights",
+    "The radio equipment",
+    "The stall warning system"
+   ],
+   "why": ""
+  },
+  {
+   "id": "ab28c213be",
+   "card": "e7b5c51885",
+   "stem": "A full-scale minus deflection of the ammeter indicates",
+   "correct": "a malfunction of the alternator or generator",
+   "wrong": [
+    "a fully charged battery",
+    "a malfunction of the regulator",
+    "normal operation after engine start"
+   ],
+   "why": ""
+  },
+  {
+   "id": "7573c7751e",
+   "card": "185b396c74",
+   "stem": "Tricycle landing gear tends to prevent ground looping because",
+   "correct": "the center of gravity is forward of the main wheels",
+   "wrong": [
+    "the nosewheel carries most of the weight",
+    "the main wheels cannot brake independently",
+    "the propeller is farther from the ground"
+   ],
+   "why": ""
+  },
+  {
+   "id": "126b49de33",
+   "card": "03b4c7504d",
+   "stem": "Cabin heat that comes from a shroud around the muffler makes which condition especially important?",
+   "correct": "An exhaust system in good condition and free of cracks",
+   "wrong": [
+    "A fully charged battery",
+    "A rich fuel-air mixture",
+    "A clean pitot tube"
+   ],
+   "why": ""
+  },
+  {
+   "id": "40632912b8",
+   "card": "cf7c3cc424",
+   "stem": "Inflatable deicing boots are located on",
+   "correct": "the leading edge of the airfoil",
+   "wrong": [
+    "the trailing edge of the flaps",
+    "the propeller spinner",
+    "the main wheels"
+   ],
+   "why": ""
+  },
+  {
    "id": "c3ebea5d85",
    "card": "0468611ca9",
    "stem": "If the pitot tube becomes clogged, which instrument is affected?",
@@ -10708,6 +12574,42 @@
     "south",
     "east",
     "west"
+   ],
+   "why": ""
+  },
+  {
+   "id": "d5716aad42",
+   "card": "00010084b7",
+   "stem": "What drives the vacuum pump in a typical vacuum system?",
+   "correct": "The engine",
+   "wrong": [
+    "The aircraft battery",
+    "Ram air from the pitot tube",
+    "The static port"
+   ],
+   "why": ""
+  },
+  {
+   "id": "702a9ff415",
+   "card": "fe23d1e331",
+   "stem": "The gyro in the attitude indicator depends on which property?",
+   "correct": "Rigidity in space",
+   "wrong": [
+    "Magnetic attraction",
+    "Impact pressure",
+    "Static pressure"
+   ],
+   "why": ""
+  },
+  {
+   "id": "d33507ed5f",
+   "card": "fe23d1e331",
+   "stem": "On an attitude indicator, the horizon bar represents",
+   "correct": "the true horizon",
+   "wrong": [
+    "the aircraft's wings",
+    "the desired course",
+    "the runway centerline"
    ],
    "why": ""
   },
@@ -11168,6 +13070,18 @@
    "why": ""
   },
   {
+   "id": "effa1b74e8",
+   "card": "b1f3e27aa2",
+   "stem": "How does increasing stress generally affect performance?",
+   "correct": "Performance increases, peaks, then falls off rapidly",
+   "wrong": [
+    "Performance falls steadily from the start",
+    "Performance increases without limit",
+    "Performance does not change"
+   ],
+   "why": ""
+  },
+  {
    "id": "e7b1b2f261",
    "card": "1412fcc342",
    "stem": "Approximately what percentage of all aviation accidents are estimated to be related to human factors?",
@@ -11380,6 +13294,18 @@
     "the minimums in 14 CFR part 91 only",
     "the aircraft's maximum performance",
     "the wishes of the passengers"
+   ],
+   "why": ""
+  },
+  {
+   "id": "81a8e5035d",
+   "card": "98f66ea55f",
+   "stem": "The Airplane Flying Handbook describes a checklist as",
+   "correct": "a memory aid that helps ensure critical items are not overlooked",
+   "wrong": [
+    "a substitute for knowing the airplane",
+    "a document needed only for practical tests",
+    "a list to be used only after an emergency"
    ],
    "why": ""
   },
@@ -11672,6 +13598,90 @@
    "why": ""
   },
   {
+   "id": "342bb0574b",
+   "card": "5934cf907f",
+   "stem": "When should each fuel tank sump be drained?",
+   "correct": "During preflight and after refueling",
+   "wrong": [
+    "Only at the annual inspection",
+    "Only when the engine runs rough",
+    "Once a week"
+   ],
+   "why": ""
+  },
+  {
+   "id": "7d70e3cc90",
+   "card": "ff2b0abf6c",
+   "stem": "Where should a short-field takeoff roll begin?",
+   "correct": "At the very beginning of the takeoff area",
+   "wrong": [
+    "At the runway midpoint",
+    "At the first taxiway intersection",
+    "Beyond the displaced threshold"
+   ],
+   "why": ""
+  },
+  {
+   "id": "91445a12fb",
+   "card": "30a65292b7",
+   "stem": "Normal approach speed is 70 knots and the wind gusts are 15 knots. By the one-half gust factor method, about what approach speed is appropriate?",
+   "correct": "77 knots",
+   "wrong": [
+    "63 knots",
+    "70 knots",
+    "85 knots"
+   ],
+   "why": "15 ÷ 2 = 7.5 and 70 + 7.5 = 77.5. The Airplane Flying Handbook gives 77 knots."
+  },
+  {
+   "id": "c119f88966",
+   "card": "4d99e0c69f",
+   "stem": "The rectangular course maneuver replicates",
+   "correct": "the airport traffic pattern",
+   "wrong": [
+    "a holding pattern",
+    "an instrument approach",
+    "a spin entry"
+   ],
+   "why": ""
+  },
+  {
+   "id": "98f73e8a7a",
+   "card": "41970593c1",
+   "stem": "What is the first step in recovering from a spiral dive?",
+   "correct": "Reduce power to idle",
+   "wrong": [
+    "Pull back rapidly on the yoke",
+    "Add full power",
+    "Extend the flaps"
+   ],
+   "why": ""
+  },
+  {
+   "id": "0b25772a0f",
+   "card": "6e67ccfe19",
+   "stem": "According to the Airplane Flying Handbook, a flight is not complete until",
+   "correct": "the engine is shut down and the airplane is secured",
+   "wrong": [
+    "the airplane clears the runway",
+    "the tower closes the flight plan",
+    "the passengers have left the airport"
+   ],
+   "why": ""
+  },
+  {
+   "id": "73ae955595",
+   "card": "7f9c911ff6",
+   "stem": "Why fill the fuel tanks of an airplane that is going to be inactive?",
+   "correct": "To prevent water condensation from forming inside the tanks",
+   "wrong": [
+    "To keep the tires from going flat",
+    "To raise the octane of the fuel",
+    "To keep the center of gravity forward"
+   ],
+   "why": ""
+  },
+  {
    "id": "2490e5d30a",
    "card": "3a388dbfb1",
    "stem": "What is the most effective way to look for dim objects at night?",
@@ -11800,6 +13810,18 @@
     "the brightest city lights",
     "the nearest highway",
     "the red obstruction lights"
+   ],
+   "why": ""
+  },
+  {
+   "id": "7b306f4e30",
+   "card": "d45f3152e8",
+   "stem": "Which flashlight color is used for the preflight visual inspection at night?",
+   "correct": "White",
+   "wrong": [
+    "Red",
+    "Green",
+    "Blue"
    ],
    "why": ""
   },
@@ -11956,6 +13978,66 @@
     "during the first 30 minutes after sunrise",
     "while airborne above 3,000 feet AGL",
     "at the last 5 minutes of any hour"
+   ],
+   "why": ""
+  },
+  {
+   "id": "bf6279082b",
+   "card": "7747605918",
+   "stem": "Compared with best glide speed, minimum sink speed gives",
+   "correct": "more time in flight but less distance",
+   "wrong": [
+    "more distance but less time in flight",
+    "more time and more distance",
+    "less time and less distance"
+   ],
+   "why": ""
+  },
+  {
+   "id": "9c5569a2ae",
+   "card": "19b643ea12",
+   "stem": "If groundspeed at touchdown doubles, the total destructive energy",
+   "correct": "quadruples",
+   "wrong": [
+    "doubles",
+    "stays the same",
+    "triples"
+   ],
+   "why": ""
+  },
+  {
+   "id": "8a560e8a50",
+   "card": "348d081393",
+   "stem": "You extend the flaps and the airplane rolls sharply to the left. If this is a split flap condition, which wing has less flap deflection?",
+   "correct": "The left wing",
+   "wrong": [
+    "The right wing",
+    "Both have the same deflection",
+    "Neither has any deflection"
+   ],
+   "why": ""
+  },
+  {
+   "id": "95b87db4cd",
+   "card": "f8a391af94",
+   "stem": "You expect a complete in-flight loss of electrical power soon. You should",
+   "correct": "shed nonessential electrical equipment and notify ATC immediately",
+   "wrong": [
+    "turn on all equipment to test the battery",
+    "wait until power is lost, then call ATC",
+    "extend full flaps and continue to the destination"
+   ],
+   "why": ""
+  },
+  {
+   "id": "1ad02fa160",
+   "card": "971c45fe09",
+   "stem": "Survival equipment for flight over uninhabited land should be chosen for",
+   "correct": "the type of climate and terrain",
+   "wrong": [
+    "the lowest possible weight only",
+    "the airplane's cruising speed",
+    "the class of airspace"
    ],
    "why": ""
   }

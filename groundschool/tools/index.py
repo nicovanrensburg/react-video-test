@@ -60,6 +60,9 @@ kt=cl(open('build/src/kt.lay').read()); idx.append(dict(s='ACS',ref='ACS Knowled
 for i,p in enumerate(open('build/src/acs.lay').read().split('\f')):
     m=re.findall(r'\(FAA-S-ACS-6C\)\s+(\w+)\s*$',p)
     if m: idx.append(dict(s='ACS',ref=f'FAA-S-ACS-6C p. {m[-1]}',url=B+f'/training_testing/testing/acs/private_airplane_acs_6.pdf#page={i+1}',t=cl(p)))
+# The AFH PDF has invisible layout numbers in its text layer, such as "1. Power 21586 2. Attitude". Readers never see them.
+for d in idx:
+    if d['s']=='AFH': d['t']=re.sub(r' \d{4,5}(?= \d\. [A-Z])','',d['t'])
 json.dump(idx,open('build/idx.json','w'))
 # ACS codes
 codes={};L=open('build/src/acs.lay').read()

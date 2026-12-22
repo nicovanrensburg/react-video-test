@@ -145,11 +145,11 @@ function home() {
   <div class="home"><div class="wrap">
    <p>Private pilot airplane knowledge test. ${known ? `You understand ${known} of ${B.cards.length} cards.` : `${B.cards.length} cards and ${B.questions.length} questions, each quoted from the FAA source.`}</p>
    <div class="modes">
-    ${run ? `<button class="btn mag wide" id="resume"><b>Resume your ${run.mode === 'test' ? 'test' : 'practice'}</b><span>${run.answers.filter(a => a != null).length} of ${run.items.length} answered</span></button>` : ''}
+    ${run ? `<button class="btn mag wide" id="resume"><b>Resume your ${run.mode === 'test' ? 'test' : 'practice'}</b><span>${run.answers.filter(a => a != null).length} of ${run.items.length} answered${run.mode === 'test' ? `, ${clock(remaining()).slice(0, 4)} left on the clock` : ''}</span></button>` : ''}
     <button class="btn blue" id="learn"><b>Learn</b><span>${left ? `${left} new` : 'All seen'}${more ? `, ${more} to review` : ''}</span></button>
     <button class="btn" id="test"><b>Take the test</b><span>${TEST.size} questions, 2 hours, pass at ${TEST.pass}%</span></button>
-    ${more ? `<button class="btn" id="review">Review ${plural(more, 'card')}</button>` : ''}
-    <button class="btn${more ? '' : ' wide'}" id="practice" >Practice 10 questions</button>
+    ${more ? `<button class="btn short" id="review">Review ${plural(more, 'card')}</button>` : ''}
+    <button class="btn short${more ? '' : ' wide'}" id="practice">Practice 10 questions</button>
    </div>
    <h2>Subjects</h2>
    <ul class="subjects">${B.areas.map(a => { const c = inArea(a.key), k = count(c, 'known'), m = count(c, 'more');
@@ -254,7 +254,7 @@ function testIntro() {
   show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button></div><h1 style="margin-top:20px">Practice knowledge test</h1>
    <p style="margin-top:14px">${TEST.size} multiple choice questions in 2 hours. You need ${TEST.pass}% to pass. Those are the FAA's numbers for the private pilot airplane test.</p>
    <h2 style="margin-top:28px">Answer by swiping</h2>
-   <p style="margin:8px 0 14px">Each answer sits next to an arrow. Swipe anywhere in that direction to choose it, or tap it. You can go back and change an answer until you finish.</p>
+   <p style="margin:8px 0 14px">Each answer sits next to an arrow. Swipe anywhere in that direction to choose it, or tap it. You can go back and change an answer until you finish. If you leave, your answers are kept but the clock keeps running.</p>
    <div class="rose">${DIRS.map(d => `<div class="ans" data-d="${d}">${arrow(d)}<span>Swipe ${d}</span></div>`).join('')}</div>
    <p class="small soft" style="margin-top:14px">Every question has four choices, one for each direction. The mix of subjects follows this app's question bank, not a published FAA formula. Test facts: ACS Knowledge Test Table, October 2024.</p>
    <button class="btn blue" id="go">Start the test</button></div></div>`);
@@ -268,14 +268,14 @@ function ask() {
   if (run.mode === 'test' && !remaining()) { toast('Time is up'); return finish(); }
   const test = run.mode === 'test', chosen = run.answers[i], opt = Object.fromEntries(DIRS.map((d, k) => [d, it.opts[k]]));
   let busy = false;
-  show(`<div class="stage"><div class="top"><button id="quit">${test ? 'Pause' : 'Close'}</button><span>Question ${i + 1} of ${run.items.length}</span>${test ? '<span id="clock" class="code"></span>' : '<span style="width:48px"></span>'}</div>
+  show(`<div class="stage"><div class="top"><button id="quit">${test ? 'Exit' : 'Close'}</button><span>Question ${i + 1} of ${run.items.length}</span>${test ? '<span id="clock" class="code"></span>' : '<span style="width:48px"></span>'}</div>
    <div class="track"><i style="width:${100 * i / run.items.length}%"></i></div>
    <div class="ask"><div class="stem" id="stem"><span>${esc(q.stem)}</span></div>
     <div class="rose">${DIRS.map(d => `<button class="ans${opt[d] === chosen ? ' picked' : ''}" data-d="${d}" aria-label="Swipe ${d}: ${esc(opt[d])}">${arrow(d)}<span>${esc(opt[d])}</span></button>`).join('')}</div></div>
    ${test ? `<div class="pair" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled style="opacity:.35"'}>Previous</button><button class="btn" id="over">Overview</button></div>` : ''}</div>`);
   const box = $('.ask'), stem = $('#stem'), tiles = $$('.ans');
   // Long questions step the type down until everything fits: this view must not scroll, because up and down are answers.
-  const fit = () => { for (const s of ['', 's1', 's2', 's3']) { box.className = `ask ${s}`; if (stem.scrollHeight <= stem.clientHeight + 1 && box.scrollHeight <= box.clientHeight + 1) break; } };
+  const fit = () => { for (const s of ['', 's1', 's2', 's3', 's4']) { box.className = `ask ${s}`; if (stem.scrollHeight <= stem.clientHeight + 1 && box.scrollHeight <= box.clientHeight + 1) break; } };
   fit(); document.fonts?.ready.then(() => box.isConnected && fit()); addEventListener('resize', fit);
 
   const dir = (dx, dy) => Math.abs(dx) > Math.abs(dy) ? dx > 0 ? 'right' : 'left' : dy > 0 ? 'down' : 'up';

@@ -72,6 +72,7 @@ The Eustachian tube equalizes pressure in the middle ear. During descent the out
 > PHAK | pinch the nostrils shut, close the mouth and lips, and blow slowly and gently into the mouth and nose
 > PHAK | This results in the higher outside pressure causing the eardrum to bulge inward
 > PHAK | It may not be possible to equalize the pressure in the ears if a pilot has a cold, an ear infection, or sore throat
+> PHAK | pressure differences between the middle ear and the outside world are equalized by a tube leading from inside each ear to the back of the throat on each side called the Eustachian tube.
 ? To relieve ear pressure during a descent, the Pilot's Handbook describes
 = pinching the nostrils, closing the mouth, and blowing slowly and gently
 - breathing rapidly through the mouth
@@ -98,6 +99,7 @@ The leans is the most common illusion during flight. A gradual, prolonged turn g
 A rapid acceleration, such as during takeoff, can create the illusion of being nose-up. The danger is that the pilot pushes the aircraft into a nose-low or dive attitude.
 > PHAK | A rapid acceleration, such as experienced during takeoff, stimulates the otolith organs in the same way as tilting the head backwards
 > PHAK | The disoriented pilot may push the aircraft into a nose-low or dive attitude
+> PHAK | “somatogravic illusion” of being in a nose-up attitude
 ? A rapid acceleration during takeoff can create the illusion of being in a
 = nose-up attitude
 - nose-low attitude
@@ -149,6 +151,7 @@ Turn off the heater, open fresh air vents and windows, and use supplemental oxyg
 Fatigue degrades attention and concentration, impairs coordination and reduces the ability to communicate. Acute fatigue is short term. Rest and 8 hours of sound sleep ordinarily cure it.
 > PHAK | Some of the effects of fatigue include degradation of attention and concentration, impaired coordination, and decreased ability to communicate
 > PHAK | Rest after exertion and 8 hours of sound sleep ordinarily cures this condition
+> PHAK | Acute fatigue is short term and is a normal occurrence in everyday living.
 ? What ordinarily cures acute fatigue?
 = Rest and 8 hours of sound sleep
 - Coffee and a light meal
@@ -430,6 +433,7 @@ Start the takeoff roll with full aileron pressure into the wind, and keep some a
 Transfer the airplane's weight from the wheels to the wings as rapidly as possible, with a relatively high angle of attack. Do not stop on the soft surface while lining up.
 > AFH | the pilot should transfer the support of the airplane’s weight as rapidly as possible from the wheels to the wings
 > AFH | stopping on a soft surface, such as mud or snow, might bog the airplane down
+> AFH | establishing and maintaining a relatively high AOA or nose-high pitch attitude as early as possible.
 ? The goal of soft-field takeoff technique is to
 = transfer the airplane's weight from the wheels to the wings as rapidly as possible
 - reach maximum speed on the ground before rotating
@@ -439,6 +443,8 @@ Transfer the airplane's weight from the wheels to the wings as rapidly as possib
 In ground effect the airplane may seem able to take off below the recommended airspeed. As it climbs out of ground effect, initial climb performance will be much less, and it may be unable to climb out at all when heavy, hot or high.
 > AFH | Due to the reduced drag in ground effect, the airplane may seem to be able to take off below the recommended airspeed
 > AFH | the airplane may be able to lift off but will be unable to climb out of ground effect
+> AFH | as the airplane climbs out of ground effect below the recommended climb speed, initial climb performance will be much less than at VY or even VX.
+> AFH | Under conditions of high density altitude, high temperature, and/or maximum gross weight, the airplane may be able to lift off but will be unable to climb out of ground effect.
 ? Because of ground effect, an airplane may
 = lift off below the recommended airspeed but be unable to climb out of ground effect
 - need more runway than calculated in every case
@@ -502,6 +508,7 @@ Three cardinal principles, in order: power, attitude, configuration. Power is th
 > AFH | The proper execution of a go-around maneuver includes three cardinal principles
 > AFH | Power is the pilot’s first concern
 > AFH | full or maximum allowable takeoff power should be applied smoothly, without hesitation
+> AFH | 1. Power 2. Attitude 3. Configuration
 ? What is the pilot's first concern in a go-around?
 = Power
 - Retracting the flaps
@@ -592,6 +599,7 @@ Without a manufacturer's procedure: ailerons neutral, full opposite rudder, then
 At night an object viewed directly may go undetected or fade, because there are no rods in the fovea. Peripheral vision (off-center scanning) is the only means of seeing very dim objects in the dark.
 > AFH | Peripheral vision (off center scanning) provides the only means of seeing very dim objects in the dark
 > AFH | If an object is viewed directly at night, it may go undetected or it may fade away after initial detection
+> AFH | appears under conditions of low ambient illumination due to the absence of rods in the fovea.
 ? What is the most effective way to look for dim objects at night?
 = Off-center scanning, using peripheral vision
 - Looking directly at the object
@@ -601,6 +609,7 @@ At night an object viewed directly may go undetected or fade, because there are 
 Maximum dark adaptation can take up to 30 minutes. A bright light for 1 second or more temporarily impairs it, so close one eye if it is safe to do so.
 > AFH | Maximum dark adaptation can take up to 30 minutes
 > AFH | pilots may close one eye when bright exposure begins in order to preserve dark adaptation for that eye
+> AFH | exposed to a bright light source (searchlights, landing lights, flares, etc.) for a period of 1 second or more, night vision is temporarily impaired.
 ? Maximum adaptation of the eyes to darkness can take up to
 = 30 minutes
 - 5 minutes
@@ -633,6 +642,7 @@ Red is on the left wingtip, green on the right, white on the tail. If you see re
 * PA.XI.A.K8 | Autokinesis
 In the dark, a stationary light may appear to move if stared at for a prolonged period. A pilot may try to align the aircraft with it and lose control.
 > PHAK | When flying in the dark, a stationary light may appear to move if it is stared at for a prolonged period of time
+> PHAK | a pilot may attempt to align the aircraft with the perceived moving light potentially causing him/her to lose control of the aircraft.
 ? At night, a stationary light that is stared at for a prolonged period may appear to
 = move
 - change from white to red
@@ -769,6 +779,8 @@ Concentrate on flying the airplane. An open cabin door seldom if ever compromise
 > AFH | a cabin door that opens in flight seldom if ever compromises the airplane’s ability to fly
 > AFH | If the door opens after lift-off, do not rush to land
 > AFH | Leave the door alone. Land as soon as practicable, and close the door once safely on the ground
+> AFH | Concentrate on flying the airplane.
+> AFH | Climb to normal traffic pattern altitude, fly a normal traffic pattern, and make a normal landing.
 ? A cabin door pops open just after lift-off. The pilot should
 = concentrate on flying the airplane and make a normal pattern and landing
 - release the seat belt and close the door at once
@@ -787,6 +799,9 @@ Recognize and accept the situation, then control the airplane only by using and 
 Cospas-Sarsat satellites stopped monitoring 121.5 MHz and 243.0 MHz as of 2009. A registered 406 MHz ELT identifies its owner and narrows the search area.
 > AIM 6-2-4 | As of 2009, the Cospas-Sarsat system terminated monitoring and reception of the 121.5 MHz and 243.0 MHz frequencies
 > AIM 6-2-4 | requires 406 MHz ELTs be registered with the National Oceanic and Atmospheric Administration (NOAA)
+> AIM 6-2-4 | satellite distress alerting system designed to detect activated 406 MHz ELTs and other distress alerting devices.
+> AIM 6-2-4 | the Cospas-Sarsat satellite system can decode the owner’s information
+> AIM 6-2-4 | 406 MHz ELTs permit the Cospas-Sarsat satellite system to narrow the search area
 ? Satellites of the Cospas-Sarsat system monitor ELT signals on
 = 406 MHz
 - 121.5 MHz

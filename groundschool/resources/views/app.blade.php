@@ -4,7 +4,6 @@
 <head>
 <meta charset="utf-8">
 <title>Ground school</title>
-<meta name="claude:search" content="A phone study app for the FAA private pilot airplane knowledge test. Swipe flashcards left or right to sort what you understand from what you need to learn, then take a timed 60-question multiple choice test by swiping in four directions. Every card and answer quotes and links the FAA handbook, AIM or regulation it comes from. Styled like an aviation sectional chart.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#dfe9c4" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a2418" media="(prefers-color-scheme: dark)">

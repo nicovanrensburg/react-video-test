@@ -48,11 +48,13 @@ for f in sorted(glob.glob('areas/*.txt')):
         if not l.strip(): continue
         t,r=l[:2],l[2:].strip()
         if l.startswith('## '):
-            k,n,s=[x.strip() for x in l[3:].split('|')]; areas.append(dict(key=k,name=n,blurb=s)); 
+            h=[x.strip() for x in l[3:].split('|')]; area=h[0]   # "## key" alone adds to a subject named earlier
+            if len(h)==3: areas.append(dict(key=h[0],name=h[1],blurb=h[2]))
+            elif area not in [a['key'] for a in areas]: err+=1; print(w,'UNKNOWN SUBJECT',area)
         elif t=='* ':
             c,ti=[x.strip() for x in r.split(' | ',1)]
             if c not in codes: err+=1; print(w,'BAD CODE',c)
-            card=dict(area=areas[-1]['key'],acs=c,title=ti,body='',quotes=[],w=w); cards.append(card); q=None
+            card=dict(area=area,acs=c,title=ti,body='',quotes=[],w=w); cards.append(card); q=None
         elif t=='> ':
             h,qt=r.split(' | ',1)
             if len(norm(qt)[0])<(12 if h[0].isdigit() else 18): err+=1; print(w,'THIN',qt)
@@ -80,6 +82,8 @@ for c in cards:
             m=nums(q['right'])-nums(Q)-nums(q['stem'])
             if m and not q.get('why'): warn+=1; print(q['w'],'num answer?',q['right'],m)
             if len(q['wrong'])!=3 or len({q['right'],*q['wrong']})!=4: err+=1; print(q['w'],'OPTS')
+rank={a['key']:i for i,a in enumerate(areas)}
+cards.sort(key=lambda c:rank[c['area']]); qs.sort(key=lambda q:rank[q['card']['area']])
 def sid(*a): return hashlib.sha1('|'.join(a).encode()).hexdigest()[:10]
 out=dict(areas=areas,cards=[dict(id=sid(c['area'],c['title']),area=c['area'],acs=c['acs'],acs_text=codes[c['acs']] if c['acs'] in codes else '',title=c['title'],body=c['body'],sources=c['quotes']) for c in cards],
  questions=[dict(id=sid(q['stem'],q['right']),card=sid(q['card']['area'],q['card']['title']),stem=q['stem'],correct=q['right'],wrong=q['wrong'],why=q.get('why','')) for q in qs])
