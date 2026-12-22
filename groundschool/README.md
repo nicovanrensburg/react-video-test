@@ -20,11 +20,16 @@ composer dev     # serves on port 8000 on all interfaces
 On the same Wi-Fi, open `http://<computer's address>:8000` on the phone. Installing to the home screen and offline use need HTTPS.
 When hosting it, set `APP_ENV=production`, `APP_DEBUG=false` and `SESSION_SECURE_COOKIE=true`, and keep the SQLite file on storage that survives a deploy.
 
+## Host it without a server
+
+`python3 tools/static.py web` builds `build/web`: plain files with no PHP or database, progress kept only in the browser. The first visit stores every file, after which it opens without a connection. `vercel.json` makes Vercel run this build when the project's root directory is `groundschool`.
+
 ## Test it
 
 ```sh
 composer test
 php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:8123   # needs Playwright
+python3 tools/static.py web && node tests/Browser/offline.cjs     # the serverless build, offline
 ```
 
 The browser test uses real touch events and checks that every question fits small phones without scrolling.

@@ -75,6 +75,7 @@ const count = (cards, st) => cards.filter(c => status(c.id) === st).length;
 // ---------- shared pieces ----------
 let leave = null; // cleanup for the current view
 function show(html) { leave?.(); leave = null; app.innerHTML = html; scrollTo(0, 0); }
+let offline = false; // true once the worker has stored every file
 let toastTimer;
 function toast(t) { toastEl.textContent = t; toastEl.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove('on'), 1800); }
 
@@ -128,7 +129,7 @@ function home() {
   const tests = S.attempts.filter(a => a.mode === 'test').slice(-5).reverse(), score = a => Math.floor(100 * a.correct / a.total);
   const flag = p => `<span class="flag${p >= TEST.pass ? '' : ' bad'}">${p >= TEST.pass ? 'Pass' : 'Below 70'}</span>`;
   show(`<div class="home"><div class="wrap">
-   <header><h1>Ground school</h1><p class="micro">Private pilot knowledge test</p></header>
+   <header><h1>Ground school</h1><p class="micro">Private pilot knowledge test</p><p class="micro" id="offline" style="color:var(--accent)">${offline ? 'Saved, works offline' : ''}</p></header>
    <div class="panel status"><p class="micro">Cards understood</p>
     <p class="big">${known}<small>of ${B.cards.length}</small></p>
     <div class="reads"><div><span class="micro">New</span><b>${left}</b></div><div><span class="micro">To review</span><b${more ? ' style="color:var(--warn)"' : ''}>${more}</b></div><div><span class="micro">Last test</span><b>${tests[0] ? score(tests[0]) + '%' : 'None'}</b></div></div></div>
@@ -342,6 +343,13 @@ function finish() {
   qBy = Object.fromEntries(B.questions.map(q => [q.id, q])); qByCard = {}; B.questions.forEach(q => (qByCard[q.card] ??= []).push(q));
   home();
   if (CFG.api) { await sync(); if ($('.home') && !sheet.open) home(); }
-  if (CFG.worker && 'serviceWorker' in navigator) navigator.serviceWorker.register(CFG.worker).catch(() => {});
+  if (CFG.worker && 'serviceWorker' in navigator) {
+    navigator.serviceWorker.register(CFG.worker).catch(() => {});
+    if (CFG.offline) {
+      navigator.storage?.persist?.().catch(() => {});
+      await navigator.serviceWorker.ready; offline = true;
+      const el = $('#offline'); if (el) el.textContent = 'Saved, works offline';
+    }
+  }
 })();
 }
