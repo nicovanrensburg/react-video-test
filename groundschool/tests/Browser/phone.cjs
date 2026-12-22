@@ -1,8 +1,9 @@
 /* Drives the running app the way a thumb does, using real touch events, at phone sizes.
-   php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:8123 [screenshot dir] */
+   php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:8123 [screenshot dir]
+   PART=flow or PART=fit runs one half, so the two can run side by side. */
 const { chromium } = require('playwright');
 const assert = require('node:assert');
-const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3];
+const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3], part = process.env.PART;
 
 (async () => {
   const browser = await chromium.launch();
@@ -24,6 +25,7 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   const step = m => console.log('ok', m);
 
   let p = await open(390, 844);
+  if (part !== 'fit') {
   await p.shot('home');
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); step('home fits the width');
 
@@ -78,6 +80,9 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   await p.context().setOffline(false); await p.waitForTimeout(2500); assert.equal((await p.state()).outbox.reviews.length, 0); step('offline swipes sync afterwards');
   const errs = p.errors.filter(e => !/ERR_INTERNET_DISCONNECTED|Failed to fetch/.test(e)); assert.deepEqual(errs, []);
 
+  }
+  if (part === 'flow') return browser.close();
+
   // Every question must fit on small phones without scrolling
   const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), PARTS = 2;
   const check = async (w, h, part) => {
@@ -97,7 +102,6 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
     const tight = (await Promise.all([...Array(PARTS).keys()].map(k => check(w, h, k)))).flat();
     console.log(tight.length ? 'NOT OK' : 'ok', `${w}x${h}: ${bank.questions.length - tight.length} of ${bank.questions.length} questions fit`, tight); if (tight.length) process.exitCode = 1;
   }));
-  p = await open(390, 844, 'dark'); await p.shot('dark-home'); await p.tap('#learn'); await p.shot('dark-learn');
   p = await open(1280, 800); await p.shot('desktop');
   await browser.close();
 })().catch(e => { console.error(e); process.exit(1); });

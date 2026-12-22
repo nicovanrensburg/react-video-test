@@ -85,7 +85,7 @@ const sources = c => c.sources.map(s => `<div class="src"><b>${esc(s.ref)}</b>
   <blockquote>“${esc(s.text)}”</blockquote>
   <a href="${esc(s.url)}" target="_blank" rel="noopener">${LINK[s.src] || 'Open source'}</a></div>`).join('');
 const refs = c => [...new Set(c.sources.map(s => s.ref))].join(', ');
-const acs = c => `<p class="small soft"><span class="code">${esc(c.acs)}</span> ${esc(c.acs_text)}</p>`;
+const acs = c => `<p class="small soft"><span class="num">${esc(c.acs)}</span> ${esc(c.acs_text)}</p>`;
 
 let onClose = null;
 function openSheet(html, foot, closed) { sheet.innerHTML = `<div class="in">${html}</div><div class="foot">${foot}</div>`; onClose = closed; if (!sheet.open) sheet.showModal(); $('.in', sheet).scrollTop = 0; }
@@ -105,7 +105,7 @@ function draggable(el, { axis, target = el, move, end }) {
       if (axis === 'x' && Math.abs(dy) > Math.abs(dx)) { p = null; return; }
       p.on = true; target.classList.remove('back'); try { el.setPointerCapture(p.id); } catch {}
     }
-    target.style.transform = axis === 'x' ? `translateX(${dx}px) rotate(${dx / 28}deg)` : `translate(${dx}px,${dy}px)`;
+    target.style.transform = axis === 'x' ? `translateX(${dx}px)` : `translate(${dx}px,${dy}px)`;
     move(dx, dy);
   };
   const onUp = e => {
@@ -123,43 +123,30 @@ function draggable(el, { axis, target = el, move, end }) {
 }
 
 // ---------- home ----------
-const chart = `<svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
- <rect width="800" height="400" fill="var(--land)"/>
- <path d="M0 0h330c30 60-40 90-90 130S120 250 0 230z" fill="var(--hill)"/><path d="M800 250c-90-20-140 40-210 60s-90 60-80 90h290z" fill="var(--hill)"/>
- <path d="M620-10c-30 70 40 110 0 170s-120 60-140 130 20 80 0 120h70c10-50-20-70 10-120s110-60 140-130-20-90 10-170z" fill="var(--water)"/>
- <g fill="none" stroke="var(--soft)" stroke-width="2" opacity=".6"><path d="M-10 330 250 300 420 180 810 90"/><path d="M200-10 260 410"/></g>
- <g fill="none" stroke="var(--mag)"><circle cx="235" cy="190" r="70" stroke-width="5"/><circle cx="235" cy="190" r="138" stroke-width="5"/></g>
- <circle cx="235" cy="190" r="13" fill="var(--blue)"/><path d="m228 197 14-14" stroke="var(--card)" stroke-width="4"/>
- <path d="M438 208 810 400M438 208-10 40M438 208 640-10" stroke="var(--blue)" stroke-width="3" opacity=".75"/>
- <g transform="rotate(-9 438 208)" fill="none" stroke="var(--blue)"><circle cx="438" cy="208" r="112" stroke-width="2"/>
-  <circle cx="438" cy="208" r="105" stroke-width="12" pathLength="360" stroke-dasharray="1 9" stroke-dashoffset=".5"/><circle cx="438" cy="208" r="108" stroke-width="6" pathLength="360" stroke-dasharray=".8 4.2" stroke-dashoffset=".4"/>
-  <path d="M438 78v36" stroke-width="4"/><path d="m428 94 10-18 10 18z" fill="var(--blue)"/></g>
- <path d="m428 191h20l10 17-10 17h-20l-10-17z" fill="var(--card)" stroke="var(--blue)" stroke-width="4"/><circle cx="438" cy="208" r="3.5" fill="var(--blue)"/>
- <circle cx="655" cy="270" r="62" fill="none" stroke="var(--blue)" stroke-width="4" stroke-dasharray="14 8"/><circle cx="655" cy="270" r="12" fill="var(--blue)"/><path d="m646 270h18" stroke="var(--card)" stroke-width="4"/>
-</svg>`;
-
 function home() {
   const known = count(B.cards, 'known'), more = count(B.cards, 'more'), left = B.cards.length - known - more, run = S.run;
-  const tests = S.attempts.filter(a => a.mode === 'test').slice(-5).reverse();
-  show(`<header class="hero">${chart}<div class="wrap"><h1>Ground school</h1></div></header>
-  <div class="home"><div class="wrap">
-   <p>Private pilot airplane knowledge test. ${known ? `You understand ${known} of ${B.cards.length} cards.` : `${B.cards.length} cards and ${B.questions.length} questions, each quoted from the FAA source.`}</p>
+  const tests = S.attempts.filter(a => a.mode === 'test').slice(-5).reverse(), score = a => Math.floor(100 * a.correct / a.total);
+  const flag = p => `<span class="flag${p >= TEST.pass ? '' : ' bad'}">${p >= TEST.pass ? 'Pass' : 'Below 70'}</span>`;
+  show(`<div class="home"><div class="wrap">
+   <header><h1>Ground school</h1><p class="micro">Private pilot knowledge test</p></header>
+   <div class="panel status"><p class="micro">Cards understood</p>
+    <p class="big">${known}<small>of ${B.cards.length}</small></p>
+    <div class="reads"><div><span class="micro">New</span><b>${left}</b></div><div><span class="micro">To review</span><b${more ? ' style="color:var(--warn)"' : ''}>${more}</b></div><div><span class="micro">Last test</span><b>${tests[0] ? score(tests[0]) + '%' : 'None'}</b></div></div></div>
+   ${run ? `<button class="resume" id="resume"><span class="micro">${run.mode === 'test' ? 'Test' : 'Practice'} in progress</span><b>Resume at question ${run.at + 1} of ${run.items.length}</b>${run.mode === 'test' ? `<span class="num">, ${clock(remaining()).slice(0, 4)} left</span>` : ''}</button>` : ''}
    <div class="modes">
-    ${run ? `<button class="btn mag wide" id="resume"><b>Resume your ${run.mode === 'test' ? 'test' : 'practice'}</b><span>${run.answers.filter(a => a != null).length} of ${run.items.length} answered${run.mode === 'test' ? `, ${clock(remaining()).slice(0, 4)} left on the clock` : ''}</span></button>` : ''}
-    <button class="btn blue" id="learn"><b>Learn</b><span>${left ? `${left} new` : 'All seen'}${more ? `, ${more} to review` : ''}</span></button>
-    <button class="btn" id="test"><b>Take the test</b><span>${TEST.size} questions, 2 hours, pass at ${TEST.pass}%</span></button>
-    ${more ? `<button class="btn short" id="review">Review ${plural(more, 'card')}</button>` : ''}
-    <button class="btn short${more ? '' : ' wide'}" id="practice">Practice 10 questions</button>
+    <button class="btn main" id="learn">Learn</button><button class="btn go" id="test">Take the test</button>
+    ${more ? `<button class="btn more" id="review">Review ${plural(more, 'card')}</button>` : ''}
+    <button class="btn${more ? '' : ' wide'}" id="practice">Practice 10</button>
    </div>
-   <h2>Subjects</h2>
-   <ul class="subjects">${B.areas.map(a => { const c = inArea(a.key), k = count(c, 'known'), m = count(c, 'more');
-     return `<li><button data-area="${esc(a.key)}"><b>${esc(a.name)}</b><span class="small">${k}/${c.length}</span><span class="small soft" style="grid-column:1/-1">${esc(a.blurb)}</span>
-     <span class="bar" aria-hidden="true"><i style="width:${100 * k / c.length}%"></i><i style="width:${100 * m / c.length}%"></i></span></button></li>`; }).join('')}</ul>
-   ${tests.length ? `<section><h2>Your tests</h2><ul class="tests">${tests.map(a => { const p = Math.round(100 * a.correct / a.total);
-     return `<li><span>${new Date(a.at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}, ${a.correct} of ${a.total}</span><b>${p}% ${p >= TEST.pass ? 'pass' : 'below 70'}</b></li>`; }).join('')}</ul></section>` : ''}
-   <section><h2>Where this comes from</h2>
+   <section><h2>Subjects</h2>
+   <ul class="panel rows">${B.areas.map(a => { const c = inArea(a.key), k = count(c, 'known'), m = count(c, 'more');
+     return `<li><button data-area="${esc(a.key)}"><b>${esc(a.name)}</b><span class="val">${k}<small>/${c.length}</small></span><span class="small soft" style="grid-column:1/-1">${esc(a.blurb)}</span>
+     <span class="bar" aria-hidden="true"><i style="width:${100 * k / c.length}%"></i><i style="width:${100 * m / c.length}%"></i></span></button></li>`; }).join('')}</ul></section>
+   ${tests.length ? `<section><h2>Your tests</h2><ul class="panel rows">${tests.map(a =>
+     `<li class="row"><span>${new Date(a.at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })} <span class="soft">${a.correct} of ${a.total}</span></span><span class="val">${score(a)}% ${flag(score(a))}</span></li>`).join('')}</ul></section>` : ''}
+   <section class="about"><h2>Sources</h2>
     <p style="margin-top:8px">Every card and answer carries word-for-word quotes from the Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C), the Airplane Flying Handbook (FAA-H-8083-3C), the AIM, the ACS (FAA-S-ACS-6C) and the regulations in 14 CFR and 49 CFR part 830, with a link to each.</p>
-    <p style="margin-top:12px">The questions were written for this app from those sources. They are not real FAA test questions, and this app is not from or endorsed by the FAA. Sources were read in December 2026; regulations change, so check the link before you rely on one.</p>
+    <p>The questions were written for this app from those sources. They are not real FAA test questions, and this app is not from or endorsed by the FAA. Sources were read in December 2026; regulations change, so check the link before you rely on one.</p>
     ${known + more + S.attempts.length ? '<button class="btn" id="reset" style="margin-top:16px">Erase my progress</button>' : ''}</section>
   </div></div>`);
   const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
@@ -170,7 +157,7 @@ function home() {
   $$('[data-area]').forEach(b => b.onclick = () => learn(b.dataset.area));
 }
 function confirmSheet(title, text, yes, fn) {
-  openSheet(`<h2 id="sheet-title">${title}</h2><p>${text}</p>`, `<button class="btn mag" id="yes">${yes}</button><button class="btn" data-close>Cancel</button>`);
+  openSheet(`<h2 id="sheet-title">${title}</h2><p>${text}</p>`, `<button class="btn more" id="yes">${yes}</button><button class="btn" data-close>Cancel</button>`);
   document.getElementById('yes').onclick = () => { sheet.close(); fn(); };
 }
 
@@ -184,7 +171,7 @@ function learn(scope) { // null: everything, 'more': cards marked for review, ot
   let done = 0, last = null, busy = false;
   if (!total) return home();
 
-  const face = c => `<div class="scroll"><p class="small soft">${esc(areaBy[c.area].name)}</p><h2>${esc(c.title)}</h2><p class="body">${esc(c.body)}</p></div>
+  const face = c => `<div class="scroll"><p class="micro">${esc(areaBy[c.area].name)}</p><h2>${esc(c.title)}</h2><p class="body">${esc(c.body)}</p></div>
     <div class="cite"><span class="soft">Source: ${esc(refs(c))}</span><br><button data-more>Read the FAA text</button></div>`;
   function draw() {
     if (!queue.length) return finished();
@@ -193,8 +180,8 @@ function learn(scope) { // null: everything, 'more': cards marked for review, ot
     show(`<div class="stage"><div class="top"><button id="back">Close</button><span>${esc(name)}, ${plural(queue.length, 'card')} left</span><button id="undo" ${last ? '' : 'disabled style="opacity:.35"'}>Undo</button></div>
      <div class="track"><i style="width:${100 * done / total}%"></i></div>
      <div class="deck">${n ? `<div class="card under" aria-hidden="true">${face(n)}</div>` : ''}
-      <article class="card live" id="live"><span class="stamp known">I understand</span><span class="stamp more">Learn more</span>${face(c)}</article></div>
-     <div class="pair"><button class="btn blue" id="known">← I understand</button><button class="btn mag" id="more">Learn more →</button></div></div>`);
+      <article class="card live bracket" id="live"><span class="stamp known">I understand</span><span class="stamp more">Learn more</span>${face(c)}</article></div>
+     <div class="pair"><button class="btn go" id="known">${arrow('left')} I understand</button><button class="btn more" id="more">Learn more ${arrow('right')}</button></div></div>`);
     $('.under')?.setAttribute('inert', '');
     const live = $('#live'), k = $('.stamp.known'), m = $('.stamp.more');
     draggable(live, { axis: 'x', move: dx => { k.style.opacity = Math.min(1, Math.max(0, -dx - 15) / 70); m.style.opacity = Math.min(1, Math.max(0, dx - 15) / 70); },
@@ -211,24 +198,24 @@ function learn(scope) { // null: everything, 'more': cards marked for review, ot
     last = { queue: [...queue], done, id, before: S.reviews[id] };
     review(id, st); queue.shift();
     if (st === 'known') done++; else queue.splice(Math.min(5, queue.length), 0, id); // comes back a few cards later
-    live.classList.add('fly'); live.style.transform = `translateX(${st === 'known' ? -130 : 130}%) rotate(${st === 'known' ? -14 : 14}deg)`;
-    setTimeout(() => st === 'known' ? draw() : detail(cardBy[id], '<button class="btn blue" data-close>Next card</button>', draw), 200);
+    live.classList.add('fly'); live.style.transform = `translateX(${st === 'known' ? -130 : 130}%)`;
+    setTimeout(() => st === 'known' ? draw() : detail(cardBy[id], '<button class="btn main" data-close>Next card</button>', draw), 200);
   }
   function undo() { if (!last || busy) return; ({ queue, done } = last); unreview(last.id, last.before); last = null; draw(); }
   function finished() {
     const pr = scope && scope !== 'more';
     show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button></div><h1 style="margin-top:24px">You understand all ${plural(total, 'card')}</h1>
      <p style="margin-top:12px">Check it with questions${pr ? ` on ${esc(name.toLowerCase())}` : ''}.</p>
-     <button class="btn blue" id="go">Practice questions</button><button class="btn" id="hm">Back to subjects</button></div></div>`);
+     <button class="btn main" id="go">Practice questions</button><button class="btn" id="hm">Back to subjects</button></div></div>`);
     $('#back').onclick = $('#hm').onclick = home; $('#go').onclick = () => startRun('practice', pr ? scope : null);
   }
   draw();
 }
 function detail(c, foot, closed) {
   const q = qByCard[c.id]?.[0];
-  openSheet(`<div><p class="small soft">${esc(areaBy[c.area].name)}</p><h2 id="sheet-title">${esc(c.title)}</h2></div><p>${esc(c.body)}</p>
+  openSheet(`<div><p class="micro" style="margin-bottom:6px">${esc(areaBy[c.area].name)}</p><h2 id="sheet-title">${esc(c.title)}</h2></div><p>${esc(c.body)}</p>
    <h3>What the FAA says</h3>${sources(c)}
-   ${q ? `<div><h3>Check yourself</h3><p style="margin-top:6px">${esc(q.stem)}</p><details><summary style="padding:12px 0;font-weight:700;color:var(--blue);cursor:pointer">Show the answer</summary><p><b>${esc(q.correct)}</b></p>${q.why ? `<p>${esc(q.why)}</p>` : ''}</details></div>` : ''}
+   ${q ? `<div><h3>Check yourself</h3><p style="margin-top:6px">${esc(q.stem)}</p><details><summary>Show the answer</summary><p><b>${esc(q.correct)}</b></p>${q.why ? `<p>${esc(q.why)}</p>` : ''}</details></div>` : ''}
    <div><h3>Where it sits in the ACS</h3>${acs(c)}</div>`, foot, closed);
 }
 
@@ -257,7 +244,7 @@ function testIntro() {
    <p style="margin:8px 0 14px">Each answer sits next to an arrow. Swipe anywhere in that direction to choose it, or tap it. You can go back and change an answer until you finish. If you leave, your answers are kept but the clock keeps running.</p>
    <div class="rose">${DIRS.map(d => `<div class="ans" data-d="${d}">${arrow(d)}<span>Swipe ${d}</span></div>`).join('')}</div>
    <p class="small soft" style="margin-top:14px">Every question has four choices, one for each direction. The mix of subjects follows this app's question bank, not a published FAA formula. Test facts: ACS Knowledge Test Table, October 2024.</p>
-   <button class="btn blue" id="go">Start the test</button></div></div>`);
+   <button class="btn main" id="go">Start the test</button></div></div>`);
   $('#back').onclick = home; $('#go').onclick = () => startRun('test');
 }
 const remaining = () => Math.max(0, TEST.minutes * 60 - (Date.now() - S.run.start) / 1000);
@@ -268,9 +255,9 @@ function ask() {
   if (run.mode === 'test' && !remaining()) { toast('Time is up'); return finish(); }
   const test = run.mode === 'test', chosen = run.answers[i], opt = Object.fromEntries(DIRS.map((d, k) => [d, it.opts[k]]));
   let busy = false;
-  show(`<div class="stage"><div class="top"><button id="quit">${test ? 'Exit' : 'Close'}</button><span>Question ${i + 1} of ${run.items.length}</span>${test ? '<span id="clock" class="code"></span>' : '<span style="width:48px"></span>'}</div>
+  show(`<div class="stage"><div class="top"><button id="quit">${test ? 'Exit' : 'Close'}</button><span>Question ${i + 1} of ${run.items.length}</span>${test ? '<span id="clock" class="clock"></span>' : '<span style="width:48px"></span>'}</div>
    <div class="track"><i style="width:${100 * i / run.items.length}%"></i></div>
-   <div class="ask"><div class="stem" id="stem"><span>${esc(q.stem)}</span></div>
+   <div class="ask"><div class="stem panel bracket" id="stem"><span>${esc(q.stem)}</span></div>
     <div class="rose">${DIRS.map(d => `<button class="ans${opt[d] === chosen ? ' picked' : ''}" data-d="${d}" aria-label="Swipe ${d}: ${esc(opt[d])}">${arrow(d)}<span>${esc(opt[d])}</span></button>`).join('')}</div></div>
    ${test ? `<div class="pair" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled style="opacity:.35"'}>Previous</button><button class="btn" id="over">Overview</button></div>` : ''}</div>`);
   const box = $('.ask'), stem = $('#stem'), tiles = $$('.ans');
@@ -288,7 +275,7 @@ function ask() {
       if (test) { const next = i + 1; if (next < run.items.length) { run.at = next; save(); ask(); } else overview(); return; }
       const ok = opt[d] === q.correct;
       tiles.forEach(t => { t.classList.remove('hot'); t.disabled = true; if (opt[t.dataset.d] === q.correct) t.classList.add('right-one'); else if (t.dataset.d === d) t.classList.add('wrong-one'); });
-      openSheet(answer(q, opt[d], ok), `<button class="btn blue" data-close>${i + 1 < run.items.length ? 'Next question' : 'See the results'}</button>`,
+      openSheet(answer(q, opt[d], ok), `<button class="btn main" data-close>${i + 1 < run.items.length ? 'Next question' : 'See the results'}</button>`,
         () => { if (S.run !== run) return; if (i + 1 < run.items.length) { run.at = i + 1; save(); ask(); } else finish(); });
     }, 200);
   }
@@ -304,15 +291,15 @@ function ask() {
   leave = () => { clearInterval(timer); removeEventListener('keydown', key); removeEventListener('resize', fit); };
   tick();
 }
-const answer = (q, given, ok) => `<div><h2 id="sheet-title" style="color:var(${ok ? '--good' : '--mag'})">${ok ? 'Correct' : 'Not quite'}</h2><p style="margin-top:8px">${esc(q.stem)}</p></div>
+const answer = (q, given, ok) => `<div><h2 id="sheet-title" style="color:var(${ok ? '--accent' : '--danger'})">${ok ? 'Correct' : 'Not quite'}</h2><p style="margin-top:8px">${esc(q.stem)}</p></div>
   <div class="item" style="padding:0;border:0"><p class="r">${esc(q.correct)}</p>${ok ? '' : `<p class="w">You chose: ${esc(given)}</p>`}</div>${q.why ? `<p>${esc(q.why)}</p>` : ''}<h3>What the FAA says</h3>${sources(cardBy[q.card])}`;
 
 function overview() {
   const run = S.run, blank = run.answers.filter(a => a == null).length;
-  show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Back to question ${run.at + 1}</button><span id="clock" class="code"></span></div>
-   <h1 style="margin-top:16px">${blank ? `${plural(blank, 'question')} left` : 'All questions answered'}</h1><p style="margin-top:10px">Tap a number to go back to it. ${blank ? 'Questions with a dashed outline have no answer and count as wrong.' : ''}</p>
+  show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Back to question ${run.at + 1}</button><span id="clock" class="clock"></span></div>
+   <h1 style="margin-top:16px">${blank ? `${plural(blank, 'question')} left` : 'All questions answered'}</h1><p style="margin-top:10px">Tap a number to go back to it. ${blank ? 'Dimmed questions have no answer and count as wrong.' : ''}</p>
    <div class="grid60">${run.answers.map((a, i) => `<button data-i="${i}" class="${a == null ? 'blank' : ''}" aria-label="Question ${i + 1}, ${a == null ? 'not answered' : 'answered'}">${i + 1}</button>`).join('')}</div>
-   <button class="btn blue" id="end">Finish and see my score</button></div></div>`);
+   <button class="btn main" id="end">Finish and see my score</button></div></div>`);
   $('#back').onclick = ask;
   $$('[data-i]').forEach(b => b.onclick = () => { run.at = +b.dataset.i; save(); ask(); });
   $('#end').onclick = () => blank ? confirmSheet('Finish now?', `${plural(blank, 'question')} will count as wrong.`, 'Finish', finish) : finish();
@@ -332,15 +319,15 @@ function finish() {
   const codes = [...new Map(wrong.map(r => [cardBy[r.q.card].acs, cardBy[r.q.card]])).values()];
   const item = r => `<div class="item"><h3>${esc(r.q.stem)}</h3><p class="r">${esc(r.q.correct)}</p>${r.ok ? '' : `<p class="w">${r.given == null ? 'You did not answer' : `You chose: ${esc(r.given)}`}</p>`}${r.q.why ? `<p>${esc(r.q.why)}</p>` : ''}${sources(cardBy[r.q.card])}</div>`;
   show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button><span>${test ? `Time used ${clock(seconds)}` : ''}</span></div>
-   <p class="score" style="color:var(${pct >= TEST.pass ? '--good' : '--mag'})">${Math.floor(pct)}%</p>
-   <h1 style="font-size:26px">${test ? pct >= TEST.pass ? 'You passed this practice test' : `Below the ${TEST.pass}% needed to pass` : `${right} of ${rows.length} correct`}</h1>
-   ${test ? `<p style="margin-top:8px">${right} of ${rows.length} correct.</p>` : ''}
-   ${wrong.length ? `<button class="btn mag" id="study">Study the ${plural(new Set(wrong.map(r => r.q.card)).size, 'card')} you missed</button>` : ''}
+   <div class="panel bracket result${pct >= TEST.pass || !test ? '' : ' fail'}"><p class="micro">${test ? 'Practice knowledge test' : 'Practice'}</p>
+    <p class="score${pct >= TEST.pass || !test ? '' : ' fail'}">${Math.floor(pct)}%</p>
+    <h1 style="font-size:34px;margin-top:8px">${test ? pct >= TEST.pass ? 'Passed' : `Below the ${TEST.pass}% to pass` : 'Practice done'}</h1><p style="margin-top:4px">${right} of ${rows.length} correct</p></div>
+   ${wrong.length ? `<button class="btn more" id="study">Study the ${plural(new Set(wrong.map(r => r.q.card)).size, 'card')} you missed</button>` : ''}
    <button class="btn" id="again">${test ? 'Take another test' : 'Practice 10 more'}</button>
-   <section><h2>By subject</h2><ul class="weak">${areas.map(x => `<li><span>${esc(x.a.name)}</span><b>${x.k}/${x.n}</b><span class="bar" aria-hidden="true"><i style="width:${100 * x.k / x.n}%"></i></span></li>`).join('')}</ul></section>
-   ${codes.length ? `<section><h2>ACS codes to study</h2><div style="display:grid;gap:10px;margin-top:10px">${codes.map(acs).join('')}</div></section>` : ''}
+   <section><h2>By subject</h2><ul class="panel rows">${areas.map(x => `<li class="row"><b>${esc(x.a.name)}</b><span class="val">${x.k}<small>/${x.n}</small></span><span class="bar" aria-hidden="true"><i style="width:${100 * x.k / x.n}%"></i></span></li>`).join('')}</ul></section>
+   ${codes.length ? `<section><h2>ACS codes to study</h2><div class="panel codes">${codes.map(acs).join('')}</div></section>` : ''}
    ${wrong.length ? `<section><h2>What you missed</h2>${wrong.map(item).join('')}</section>` : ''}
-   ${right ? `<section><details><summary style="padding:12px 0;font-weight:700;color:var(--blue);cursor:pointer">Show the ${plural(right, 'question')} you got right</summary>${rows.filter(r => r.ok).map(item).join('')}</details></section>` : ''}</div></div>`);
+   ${right ? `<section><details><summary>Show the ${plural(right, 'question')} you got right</summary>${rows.filter(r => r.ok).map(item).join('')}</details></section>` : ''}</div></div>`);
   $('#back').onclick = home; $('#again').onclick = () => test ? testIntro() : startRun('practice', run.area);
   if (wrong.length) $('#study').onclick = () => { new Set(wrong.map(r => r.q.card)).forEach(id => review(id, 'more')); learn('more'); };
 }

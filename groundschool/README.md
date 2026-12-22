@@ -29,6 +29,15 @@ php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:81
 
 The browser test uses real touch events and checks that every question fits small phones without scrolling.
 
+## Design
+
+The app uses Nico DS with the ClearProp skin. The tokens at the top of `public/css/app.css` are copied from `src/constants` and `site/styles.css` in the ClearProp repository, so change them there first.
+
+- One dark theme, 3px corners, 1px hairlines, and 2px corner brackets on the one thing that matters on a screen.
+- Bebas Neue for titles and big numbers, Inter for everything else.
+- Green means understood or correct, amber means needs attention, red means wrong.
+- Motion is 120ms or 200ms on one easing curve, with no bounce or tilt.
+
 ## Content
 
 `content/areas/*.txt` is the source and `content/bank.json` is the compiled result. Never edit `bank.json` by hand.
@@ -52,4 +61,4 @@ It also warns when a number in a card or answer is missing from the quotes. It c
 | Airman Certification Standards | FAA-S-ACS-6C, and the October 2024 knowledge test table |
 | 14 CFR parts 1, 21, 39, 43, 61, 68, 71, 91; 49 CFR part 830 | eCFR as of 2026-12-18 |
 
-The questions were written for this app. They are not real FAA test questions, and the app is not from or endorsed by the FAA. The typeface is B612 (SIL Open Font License, see `public/fonts`).
+The questions were written for this app. They are not real FAA test questions, and the app is not from or endorsed by the FAA. The typefaces are Bebas Neue and Inter (SIL Open Font License, see `public/fonts`).

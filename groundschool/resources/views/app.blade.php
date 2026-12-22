@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <title>Ground school</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#dfe9c4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1a2418" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0A0F0C">
 <!-- server:start -->
 <meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Ground school">
 <link rel="manifest" href="{{ asset('manifest.webmanifest') }}">
 <link rel="icon" href="{{ asset('icon.svg') }}" type="image/svg+xml">

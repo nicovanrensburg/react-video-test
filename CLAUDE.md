@@ -38,4 +38,5 @@ Standard CRA architecture with React 19:
 
 - Every card, question and answer must be backed by a word-for-word quote. Edit `groundschool/content/areas/*.txt`, then run `python3 tools/compile.py` and `php artisan bank:import`. Never edit `content/bank.json` by hand.
 - The front end is plain JavaScript and CSS in `groundschool/public`, with no build step.
+- Styling follows Nico DS, ClearProp skin. Use the tokens in `public/css/app.css`; never hardcode colours.
 - Tests: `composer test`, and `node tests/Browser/phone.cjs` against a running server.
