@@ -18,7 +18,8 @@ const $ = (q, el = app) => el.querySelector(q), $$ = (q, el = app) => [...el.que
 
 // ---------- saved state ----------
 const KEY = 'ground-school-v1';
-let S = { reviews: {}, attempts: [], run: null, outbox: { reviews: [], attempts: [], reset: false } };
+// struggle: how much trouble each card is giving. round: when the current pass through all the cards began.
+let S = { reviews: {}, attempts: [], run: null, struggle: {}, round: 0, outbox: { reviews: [], attempts: [], reset: false } };
 try { const saved = JSON.parse(localStorage.getItem(KEY)); if (saved) S = { ...S, ...saved }; } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 
@@ -58,6 +59,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) sync(
 function review(id, status) {
   const at = Date.now();
   S.reviews[id] = { status, at };
+  if (!unseen().length) S.round = at; // every card seen: start counting again, progress stays
   if (CFG.api) S.outbox.reviews.push({ card: id, status, at });
   save(); syncSoon();
 }
@@ -70,6 +72,17 @@ function unreview(id, before) { // undo a swipe
 let B, cardBy, areaBy, qBy, qByCard;
 const status = id => S.reviews[id]?.status;
 const inArea = k => B.cards.filter(c => c.area === k);
+const unseen = () => B.cards.filter(c => !(S.reviews[c.id]?.at > S.round));
+// A miss or a "learn more" adds one, a right answer or "I understand" takes one away.
+const trouble = (id, by) => { const n = Math.max(0, (S.struggle[id] || 0) + by); if (n) S.struggle[id] = n; else delete S.struggle[id]; };
+const troubled = id => S.struggle[id] || (status(id) === 'more' ? 1 : 0);
+function randomTen() { // one card that needs work, if there is one, and the rest not seen yet
+  const hard = B.cards.filter(c => troubled(c.id));
+  let r = Math.random() * hard.reduce((n, c) => n + troubled(c.id), 0);
+  const one = hard.find(c => (r -= troubled(c.id)) < 0), rest = l => shuffle(l.filter(c => c !== one)), fresh = unseen();
+  const others = [...rest(fresh), ...rest(B.cards.filter(c => !fresh.includes(c)))].slice(0, one ? 9 : 10); // seen cards only fill up the last few
+  return { cards: shuffle(one ? [one, ...others] : others), hard: one?.id };
+}
 const count = (cards, st) => cards.filter(c => status(c.id) === st).length;
 
 // ---------- shared pieces ----------
@@ -136,8 +149,8 @@ function home() {
    ${run ? `<button class="resume" id="resume"><span class="micro">${run.mode === 'test' ? 'Test' : 'Practice'} in progress</span><b>Resume at question ${run.at + 1} of ${run.items.length}</b>${run.mode === 'test' ? `<span class="num">, ${clock(remaining()).slice(0, 4)} left</span>` : ''}</button>` : ''}
    <div class="modes">
     <button class="btn main" id="learn">Learn</button><button class="btn go" id="test">Take the test</button>
-    ${more ? `<button class="btn more" id="review">Review ${plural(more, 'card')}</button>` : ''}
-    <button class="btn${more ? '' : ' wide'}" id="practice">Practice 10</button>
+    <button class="btn" id="random">Random 10<small>${plural(unseen().length, 'card')} not seen</small></button><button class="btn" id="practice">Practice 10<small>Quick questions</small></button>
+    ${more ? `<button class="btn more wide" id="review">Review ${plural(more, 'card')}</button>` : ''}
    </div>
    <section><h2>Subjects</h2>
    <ul class="panel rows">${B.areas.map(a => { const c = inArea(a.key), k = count(c, 'known'), m = count(c, 'more');
@@ -151,10 +164,10 @@ function home() {
     ${known + more + S.attempts.length ? '<button class="btn" id="reset" style="margin-top:16px">Erase my progress</button>' : ''}</section>
   </div></div>`);
   const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
-  on('learn', () => learn(null)); on('review', () => learn('more')); on('practice', () => startRun('practice')); on('resume', () => ask());
+  on('learn', () => learn(null)); on('random', () => learn('random')); on('review', () => learn('more')); on('practice', () => startRun('practice')); on('resume', () => ask());
   on('test', () => run?.mode === 'test' ? confirmSheet('Start a new test?', 'Your unfinished test will be discarded.', 'Start new test', () => testIntro()) : testIntro());
   on('reset', () => confirmSheet('Erase your progress?', 'This removes every card you have sorted and every test result.', 'Erase', () => {
-    S.reviews = {}; S.attempts = []; S.run = null; S.outbox = { reviews: [], attempts: [], reset: !!CFG.api }; save(); sync(); home(); }));
+    S.reviews = {}; S.attempts = []; S.run = null; S.struggle = {}; S.round = 0; S.outbox = { reviews: [], attempts: [], reset: !!CFG.api }; save(); sync(); home(); }));
   $$('[data-area]').forEach(b => b.onclick = () => learn(b.dataset.area));
 }
 function confirmSheet(title, text, yes, fn) {
@@ -163,16 +176,17 @@ function confirmSheet(title, text, yes, fn) {
 }
 
 // ---------- learn ----------
-function learn(scope) { // null: everything, 'more': cards marked for review, otherwise a subject key
-  const pool = scope === 'more' ? B.cards.filter(c => status(c.id) === 'more') : scope ? inArea(scope) : B.cards;
+function learn(scope) { // null: everything, 'more': cards marked for review, 'random': ten at random, otherwise a subject key
+  const ten = scope === 'random' ? randomTen() : null, round = S.round;
+  const pool = ten ? ten.cards : scope === 'more' ? B.cards.filter(c => status(c.id) === 'more') : scope ? inArea(scope) : B.cards;
   const fresh = pool.filter(c => !status(c.id)), again = shuffle(pool.filter(c => status(c.id) === 'more'));
-  let queue = [...again, ...fresh].map(c => c.id);
+  let queue = (ten ? pool : [...again, ...fresh]).map(c => c.id);
   if (!queue.length) queue = shuffle(pool).map(c => c.id); // everything understood: go round again
-  const total = queue.length, name = scope === 'more' ? 'Review' : scope ? areaBy[scope].name : 'All subjects';
+  const total = queue.length, name = ten ? 'Random 10' : scope === 'more' ? 'Review' : scope ? areaBy[scope].name : 'All subjects';
   let done = 0, last = null, busy = false;
   if (!total) return home();
 
-  const face = c => `<div class="scroll"><p class="micro">${esc(areaBy[c.area].name)}</p><h2>${esc(c.title)}</h2><p class="body">${esc(c.body)}</p></div>
+  const face = c => `<div class="scroll"><p class="micro">${esc(areaBy[c.area].name)}</p>${c.id === ten?.hard ? '<span class="flag warn">Needs work</span>' : ''}<h2>${esc(c.title)}</h2><p class="body">${esc(c.body)}</p></div>
     <div class="cite"><span class="soft">Source: ${esc(refs(c))}</span><br><button data-more>Read the FAA text</button></div>`;
   function draw() {
     if (!queue.length) return finished();
@@ -196,19 +210,20 @@ function learn(scope) { // null: everything, 'more': cards marked for review, ot
   function decide(st) {
     if (busy) return; busy = true;
     const id = queue[0], live = $('#live');
-    last = { queue: [...queue], done, id, before: S.reviews[id] };
-    review(id, st); queue.shift();
+    last = { queue: [...queue], done, id, before: S.reviews[id], hard: S.struggle[id] };
+    trouble(id, st === 'more' ? 1 : -1); review(id, st); queue.shift();
     if (st === 'known') done++; else queue.splice(Math.min(5, queue.length), 0, id); // comes back a few cards later
     live.classList.add('fly'); live.style.transform = `translateX(${st === 'known' ? -130 : 130}%)`;
     setTimeout(() => st === 'known' ? draw() : detail(cardBy[id], '<button class="btn main" data-close>Next card</button>', draw), 200);
   }
-  function undo() { if (!last || busy) return; ({ queue, done } = last); unreview(last.id, last.before); last = null; draw(); }
+  function undo() { if (!last || busy) return; ({ queue, done } = last); trouble(last.id, -Infinity); trouble(last.id, last.hard || 0); unreview(last.id, last.before); last = null; draw(); }
   function finished() {
-    const pr = scope && scope !== 'more';
+    const pr = scope && scope !== 'more' && !ten;
     show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button></div><h1 style="margin-top:24px">You understand all ${plural(total, 'card')}</h1>
      <p style="margin-top:12px">Check it with questions${pr ? ` on ${esc(name.toLowerCase())}` : ''}.</p>
-     <button class="btn main" id="go">Practice questions</button><button class="btn" id="hm">Back to subjects</button></div></div>`);
-    $('#back').onclick = $('#hm').onclick = home; $('#go').onclick = () => startRun('practice', pr ? scope : null);
+     ${ten ? `<p style="margin:12px 0 16px">${S.round > round ? `You have now seen every card, so the count starts again at ${unseen().length}.` : `${plural(unseen().length, 'card')} not seen yet.`}</p><button class="btn main" id="ten">Another random 10</button>` : ''}
+     <button class="btn${ten ? '' : ' main'}" id="go">Practice questions</button><button class="btn" id="hm">Back to subjects</button></div></div>`);
+    $('#back').onclick = $('#hm').onclick = home; if (ten) $('#ten').onclick = () => learn('random'); $('#go').onclick = () => startRun('practice', pr ? scope : null);
   }
   draw();
 }
@@ -285,7 +300,7 @@ function ask() {
   }
   function choose(d) {
     if (busy) return; busy = true; heat(d);
-    run.answers[i] = opt[d]; save();
+    run.answers[i] = opt[d]; if (feedback) trouble(q.card, opt[d] === q.correct ? -1 : 1); save();
     stem.classList.add('fly'); stem.style.transform = `translate(${{ left: -120, right: 120 }[d] || 0}%,${{ up: -160, down: 160 }[d] || 0}%)`; stem.style.opacity = 0;
     setTimeout(() => {
       if (!feedback) return next();
@@ -327,6 +342,7 @@ function overview() {
 function finish() {
   const run = S.run; if (sheet.open) { onClose = null; sheet.close(); }
   const rows = run.items.map((it, i) => ({ q: qBy[it.q], given: run.answers[i], ok: run.answers[i] === qBy[it.q].correct }));
+  if (run.mode === 'test' && !run.feedback) rows.forEach(r => { if (r.given != null) trouble(r.q.card, r.ok ? -1 : 1); }); // otherwise counted as each was answered
   const right = rows.filter(r => r.ok).length, wrong = rows.filter(r => !r.ok), pct = 100 * right / rows.length, now = Date.now(), test = run.mode === 'test';
   const seconds = Math.min(Math.round((now - run.start) / 1000), test ? TEST.minutes * 60 : 86400);
   S.attempts.push({ id: run.id, mode: run.mode, total: rows.length, correct: right, seconds, at: now });

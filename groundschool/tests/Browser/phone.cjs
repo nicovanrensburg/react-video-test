@@ -1,6 +1,6 @@
 /* Drives the running app the way a thumb does, using real touch events, at phone sizes.
    php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:8123 [screenshot dir]
-   PART=flow or PART=fit runs one half, so the two can run side by side. */
+   PART=flow, PART=fit or PART=random runs one part, so they can run side by side. */
 const { chromium } = require('playwright');
 const assert = require('node:assert');
 const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3], part = process.env.PART;
@@ -25,7 +25,7 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   const step = m => console.log('ok', m);
 
   let p = await open(390, 844);
-  if (part !== 'fit') {
+  if (part !== 'fit' && part !== 'random') {
   await p.shot('home');
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); step('home fits the width');
 
@@ -99,6 +99,46 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
 
   }
   if (part === 'flow') return browser.close();
+
+  // Random 10
+  if (part !== 'fit') {
+    p = await open(390, 844); await p.route('**/api/state', r => r.abort());
+    const cards = await p.evaluate(async () => (await (await fetch('/api/bank')).json()).cards), ids = cards.map(c => c.id), byTitle = Object.fromEntries(cards.map(c => [c.title, c.id]));
+    assert.equal(Object.keys(byTitle).length, ids.length);
+    const start = async st => { await p.evaluate(st => localStorage.setItem('ground-school-v1', JSON.stringify(st)), st); await p.reload(); await p.waitForSelector('#random'); };
+    const left = async () => parseInt((await p.textContent('#random small')));
+    const known = l => Object.fromEntries(l.map(id => [id, { status: 'known', at: 1000 }]));
+    const deal = async () => { const got = [], flagged = []; await p.tap('#random');
+      while (await p.locator('.live').count()) { const t = byTitle[await p.textContent('.live h2')]; got.push(t); if (await p.locator('.live .flag').count()) flagged.push(t); await p.tap('#known'); await p.waitForTimeout(230); }
+      return { got, flagged }; };
+
+    await start({}); assert.equal(await left(), ids.length); await p.shot('home-random');
+    const one = await deal(); await p.shot('random-done'); assert.equal(new Set(one.got).size, 10); assert.deepEqual(one.flagged, []);
+    await p.tap('#ten'); await p.tap('#back'); assert.equal(await left(), ids.length - 10);
+    const two = await deal(); assert(!two.got.some(id => one.got.includes(id))); step('random 10 deals ten new cards each time');
+
+    const seen = ids.slice(0, 100); await start({ reviews: known(seen), struggle: { [seen[3]]: 2 } });
+    const three = await deal(); assert.deepEqual(three.flagged, [seen[3]]); assert.equal(three.got.length, 10); assert.equal(three.got.filter(id => seen.includes(id)).length, 1); assert.equal((await p.state()).struggle[seen[3]], 1); step('one of the ten is a card you struggle with');
+    await start({ reviews: { ...known(seen), [seen[5]]: { status: 'more', at: 1000 } } }); assert.deepEqual((await deal()).flagged, [seen[5]]); step('cards already marked learn more count');
+
+    await start({ reviews: known(ids.slice(4)) }); assert.equal(await left(), 4);
+    const last = await deal(); assert.equal(last.got.length, 10); assert(ids.slice(0, 4).every(id => last.got.includes(id))); assert.match(await p.textContent('.page'), /seen every card/); await p.shot('random-reset');
+    await p.tap('#hm'); const after = await left(); assert(after > ids.length - 10 && after <= ids.length); assert.equal(Object.keys((await p.state()).reviews).length, ids.length); step(`after the last card the count starts again (${after}) and progress stays`);
+
+    // Misses in a test, both ways of taking it, and learn more swipes with undo
+    await start({}); await p.tap('#random'); await p.tap('#more'); await p.waitForSelector('#sheet[open]'); await p.tap('#sheet [data-close]'); assert.deepEqual(Object.values((await p.state()).struggle), [1]);
+    await p.tap('#undo'); assert.deepEqual((await p.state()).struggle, {}); step('learn more counts, and undo takes it back');
+    for (const how of ['#go', '#exam']) {
+      await start({}); await p.tap('#test'); await p.tap(how);
+      const it = (await p.state()).run.items[0], q = await p.evaluate(async id => (await (await fetch('/api/bank')).json()).questions.find(q => q.id === id), it.q);
+      await p.tap(`.ans[data-d=${['up', 'left', 'right', 'down'][it.opts.indexOf(q.wrong[0])]}]`);
+      if (how === '#go') { await p.waitForSelector('#sheet[open]'); await p.tap('#sheet [data-close]'); }
+      await p.waitForTimeout(300); await p.tap('#over'); await p.tap('#end'); await p.tap('#yes'); await p.waitForSelector('.score');
+      assert.deepEqual((await p.state()).struggle, { [q.card]: 1 }); await p.tap('#back'); if (how === '#go') { await p.tap('#random'); for (let i = 0; i < 10 && !await p.locator('.live .flag').count(); i++) { await p.tap('#known'); await p.waitForTimeout(230); } await p.shot('random-hard'); assert.equal(byTitle[await p.textContent('.live h2')], q.card); }
+    }
+    step('a missed test question brings its card back, counted once'); assert.deepEqual(p.errors.filter(e => !/Failed to|ERR_FAILED/.test(e)), []);
+  }
+  if (part === 'random') return browser.close();
 
   // Every question must fit on small phones without scrolling
   const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), PARTS = 2;

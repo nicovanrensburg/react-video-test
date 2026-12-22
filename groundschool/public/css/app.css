@@ -52,7 +52,7 @@ button:active:not(:disabled){opacity:.88;translate:0 1px}
 .reads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;padding-top:12px;border-top:1px solid var(--line-soft)}
 .reads b{display:block;font-size:22px;line-height:1.3;font-variant-numeric:tabular-nums}
 .modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
-.modes .btn{min-height:52px}.modes .wide{grid-column:1/-1}
+.modes .btn{min-height:52px}.modes small{display:block;margin-top:2px;font-size:12px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--ink-dim)}.card .flag{align-self:flex-start}.modes .wide{grid-column:1/-1}
 .resume{display:block;width:100%;margin-top:8px;padding:14px 16px;text-align:left;border:1px solid var(--warn);background:linear-gradient(var(--warn-soft),var(--warn-soft)) var(--bg)}
 .resume .micro{color:var(--warn);display:block}
 section{margin-top:40px}
