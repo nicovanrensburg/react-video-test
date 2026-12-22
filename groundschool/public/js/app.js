@@ -234,33 +234,39 @@ function pick(n, area) {
   for (let i = 0; share.reduce((a, b) => a + b) < n; i++) share[rest[i % rest.length][1]]++;
   return shuffle(by.flatMap((l, i) => l.slice(0, share[i])));
 }
-function startRun(mode, area) {
+function startRun(mode, area, feedback = true) { // feedback: show the answer and its sources after each question
   const items = pick(mode === 'test' ? TEST.size : 10, area).map(q => ({ q: q.id, opts: shuffle([q.correct, ...q.wrong]) }));
-  S.run = { id: uuid(), mode, area: area || null, items, answers: items.map(() => null), at: 0, start: Date.now() }; save(); ask();
+  S.run = { id: uuid(), mode, feedback, area: area || null, items, answers: items.map(() => null), at: 0, start: Date.now() }; save(); ask();
 }
 function testIntro() {
   show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button></div><h1 style="margin-top:20px">Practice knowledge test</h1>
    <p style="margin-top:14px">${TEST.size} multiple choice questions in 2 hours. You need ${TEST.pass}% to pass. Those are the FAA's numbers for the private pilot airplane test.</p>
+   <div style="margin-top:16px"><button class="btn main" id="go">Start the test</button><button class="btn" id="exam">Hide answers until the end</button></div>
    <h2 style="margin-top:28px">Answer by swiping</h2>
-   <p style="margin:8px 0 14px">Each answer sits next to an arrow. Swipe anywhere in that direction to choose it, or tap it. You can go back and change an answer until you finish. If you leave, your answers are kept but the clock keeps running.</p>
+   <p style="margin:8px 0 14px">Each answer sits next to an arrow. Swipe anywhere in that direction to choose it, or tap it. If you leave, your answers are kept but the clock keeps running.</p>
    <div class="rose">${DIRS.map(d => `<div class="ans" data-d="${d}">${arrow(d)}<span>Swipe ${d}</span></div>`).join('')}</div>
-   <p class="small soft" style="margin-top:14px">Every question has four choices, one for each direction. The mix of subjects follows this app's question bank, not a published FAA formula. Test facts: ACS Knowledge Test Table, October 2024.</p>
-   <button class="btn main" id="go">Start the test</button></div></div>`);
-  $('#back').onclick = home; $('#go').onclick = () => startRun('test');
+   <h2 style="margin-top:28px">See why as you go</h2>
+   <p style="margin:8px 0 0">After each answer you see whether it was right, with the FAA text behind it. The clock stops while you read. Once you have seen the answer you cannot change yours.</p>
+   <p class="small soft" style="margin-top:14px">Every question has four choices, one for each direction. The mix of subjects follows this app's question bank, not a published FAA formula. Test facts: ACS Knowledge Test Table, October 2024.</p></div></div>`);
+  $('#back').onclick = home; $('#go').onclick = () => startRun('test'); $('#exam').onclick = () => startRun('test', null, false);
 }
-const remaining = () => Math.max(0, TEST.minutes * 60 - (Date.now() - S.run.start) / 1000);
+// run.paused is when the open answer was opened. It is saved, so closing the app on an answer keeps the clock stopped.
+const remaining = () => Math.max(0, TEST.minutes * 60 - ((S.run.paused || Date.now()) - S.run.start) / 1000);
+const unpause = run => { if (run.paused) run.start += Date.now() - run.paused; run.paused = null; };
 
 function ask() {
   const run = S.run, i = run.at, it = run.items[i], q = qBy[it?.q];
   if (!q || run.items.some(x => !qBy[x.q])) { S.run = null; save(); toast('The question bank was updated. Please start again.'); return home(); }
   if (run.mode === 'test' && !remaining()) { toast('Time is up'); return finish(); }
   const test = run.mode === 'test', chosen = run.answers[i], opt = Object.fromEntries(DIRS.map((d, k) => [d, it.opts[k]]));
-  let busy = false;
+  const feedback = !test || run.feedback, locked = feedback && chosen != null, last = i + 1 === run.items.length;
+  let busy = locked;
   show(`<div class="stage"><div class="top"><button id="quit">${test ? 'Exit' : 'Close'}</button><span>Question ${i + 1} of ${run.items.length}</span>${test ? '<span id="clock" class="clock"></span>' : '<span style="width:48px"></span>'}</div>
    <div class="track"><i style="width:${100 * i / run.items.length}%"></i></div>
    <div class="ask"><div class="stem panel bracket" id="stem"><span>${esc(q.stem)}</span></div>
     <div class="rose">${DIRS.map(d => `<button class="ans${opt[d] === chosen ? ' picked' : ''}" data-d="${d}" aria-label="Swipe ${d}: ${esc(opt[d])}">${arrow(d)}<span>${esc(opt[d])}</span></button>`).join('')}</div></div>
-   ${test ? `<div class="pair" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled style="opacity:.35"'}>Previous</button><button class="btn" id="over">Overview</button></div>` : ''}</div>`);
+   ${locked ? `<div class="trio" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled'}>Previous</button><button class="btn go" id="why">Source</button><button class="btn" id="next">${last ? 'Finish' : 'Next'}</button></div>`
+    : test ? `<div class="pair" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled style="opacity:.35"'}>Previous</button><button class="btn" id="over">Overview</button></div>` : ''}</div>`);
   const box = $('.ask'), stem = $('#stem'), tiles = $$('.ans');
   // Long questions step the type down until everything fits: this view must not scroll, because up and down are answers.
   const fit = () => { for (const s of ['', 's1', 's2', 's3', 's4']) { box.className = `ask ${s}`; if (stem.scrollHeight <= stem.clientHeight + 1 && box.scrollHeight <= box.clientHeight + 1) break; } };
@@ -268,23 +274,32 @@ function ask() {
 
   const dir = (dx, dy) => Math.abs(dx) > Math.abs(dy) ? dx > 0 ? 'right' : 'left' : dy > 0 ? 'down' : 'up';
   const heat = d => tiles.forEach(t => t.classList.toggle('hot', t.dataset.d === d));
+  const next = () => { if (!last) { run.at = i + 1; save(); ask(); } else if (test && (!feedback || run.answers.includes(null))) overview(); else finish(); };
+  const mark = () => tiles.forEach(t => { const o = opt[t.dataset.d], right = o === q.correct, wrong = !right && o === run.answers[i];
+    t.disabled = true; t.classList.remove('hot', 'picked'); t.classList.toggle('right-one', right); t.classList.toggle('wrong-one', wrong);
+    t.setAttribute('aria-label', `${right ? 'Correct answer' : wrong ? 'Your answer, wrong' : 'Not chosen'}: ${o}`); });
+  function explain() {
+    mark(); run.paused ||= Date.now(); save();
+    openSheet(answer(q, run.answers[i], run.answers[i] === q.correct), `<button class="btn main" data-close>${last ? 'Continue' : 'Next question'}</button>`,
+      () => { if (S.run !== run) return; unpause(run); save(); next(); });
+  }
   function choose(d) {
     if (busy) return; busy = true; heat(d);
     run.answers[i] = opt[d]; save();
     stem.classList.add('fly'); stem.style.transform = `translate(${{ left: -120, right: 120 }[d] || 0}%,${{ up: -160, down: 160 }[d] || 0}%)`; stem.style.opacity = 0;
     setTimeout(() => {
-      if (test) { const next = i + 1; if (next < run.items.length) { run.at = next; save(); ask(); } else overview(); return; }
-      const ok = opt[d] === q.correct;
-      tiles.forEach(t => { t.classList.remove('hot'); t.disabled = true; if (opt[t.dataset.d] === q.correct) t.classList.add('right-one'); else if (t.dataset.d === d) t.classList.add('wrong-one'); });
-      openSheet(answer(q, opt[d], ok), `<button class="btn main" data-close>${i + 1 < run.items.length ? 'Next question' : 'See the results'}</button>`,
-        () => { if (S.run !== run) return; if (i + 1 < run.items.length) { run.at = i + 1; save(); ask(); } else finish(); });
+      if (!feedback) return next();
+      explain();
     }, 200);
   }
-  draggable(box, { target: stem, move: (dx, dy) => heat(Math.hypot(dx, dy) > 40 ? dir(dx, dy) : null),
+  if (locked) { mark(); $('#why').onclick = explain; $('#next').onclick = next; if (run.paused) explain();
+    draggable(box, { target: stem, move: () => {}, end: (dx, dy) => { if (Math.hypot(dx, dy) > 60) explain(); } }); } // nothing left to choose, so a swipe reopens the answer
+  else draggable(box, { target: stem, move: (dx, dy) => heat(Math.hypot(dx, dy) > 40 ? dir(dx, dy) : null),
     end: (dx, dy, vx, vy) => { const far = Math.hypot(dx, dy); if (far > 80 || far > 35 && Math.hypot(vx, vy) > .5) { choose(dir(dx, dy)); return true; } } });
   tiles.forEach(t => t.onclick = () => choose(t.dataset.d));
   $('#quit').onclick = () => { if (!test) { S.run = null; save(); } home(); };
-  if (test) { $('#prev').onclick = () => { run.at--; save(); ask(); }; $('#over').onclick = overview; }
+  if ($('#prev')) $('#prev').onclick = () => { run.at--; save(); ask(); };
+  if ($('#over')) $('#over').onclick = overview;
   const key = e => { if (KEYS[e.key] && !sheet.open) { e.preventDefault(); choose(KEYS[e.key]); } };
   addEventListener('keydown', key);
   const tick = () => { if (!test) return; const s = remaining(); $('#clock').textContent = clock(s); if (!s) { toast('Time is up'); finish(); } };
@@ -293,13 +308,14 @@ function ask() {
   tick();
 }
 const answer = (q, given, ok) => `<div><h2 id="sheet-title" style="color:var(${ok ? '--accent' : '--danger'})">${ok ? 'Correct' : 'Not quite'}</h2><p style="margin-top:8px">${esc(q.stem)}</p></div>
-  <div class="item" style="padding:0;border:0"><p class="r">${esc(q.correct)}</p>${ok ? '' : `<p class="w">You chose: ${esc(given)}</p>`}</div>${q.why ? `<p>${esc(q.why)}</p>` : ''}<h3>What the FAA says</h3>${sources(cardBy[q.card])}`;
+  <div class="item" style="padding:0;border:0"><p class="r">${esc(q.correct)}</p>${ok ? '' : `<p class="w">You chose: ${esc(given)}</p>`}</div>${q.why ? `<p>${esc(q.why)}</p>` : ''}<div><h3>${esc(cardBy[q.card].title)}</h3><p style="margin-top:4px">${esc(cardBy[q.card].body)}</p></div><h3>What the FAA says</h3>${sources(cardBy[q.card])}`;
 
 function overview() {
   const run = S.run, blank = run.answers.filter(a => a == null).length;
+  const bad = (a, i) => run.feedback && a !== qBy[run.items[i].q].correct;
   show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Back to question ${run.at + 1}</button><span id="clock" class="clock"></span></div>
    <h1 style="margin-top:16px">${blank ? `${plural(blank, 'question')} left` : 'All questions answered'}</h1><p style="margin-top:10px">Tap a number to go back to it. ${blank ? 'Dimmed questions have no answer and count as wrong.' : ''}</p>
-   <div class="grid60">${run.answers.map((a, i) => `<button data-i="${i}" class="${a == null ? 'blank' : ''}" aria-label="Question ${i + 1}, ${a == null ? 'not answered' : 'answered'}">${i + 1}</button>`).join('')}</div>
+   <div class="grid60">${run.answers.map((a, i) => `<button data-i="${i}" class="${a == null ? 'blank' : bad(a, i) ? 'bad' : ''}" aria-label="Question ${i + 1}, ${a == null ? 'not answered' : bad(a, i) ? 'wrong' : run.feedback ? 'correct' : 'answered'}">${i + 1}</button>`).join('')}</div>
    <button class="btn main" id="end">Finish and see my score</button></div></div>`);
   $('#back').onclick = ask;
   $$('[data-i]').forEach(b => b.onclick = () => { run.at = +b.dataset.i; save(); ask(); });

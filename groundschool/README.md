@@ -3,7 +3,7 @@
 A phone web app for the FAA private pilot airplane knowledge test, built with Laravel.
 
 - **Learn:** swipe left for "I understand", right for "I need to learn more". A right swipe opens the FAA text, and the card comes back a few cards later.
-- **Test:** 60 questions in 2 hours, 70% to pass. Each question has four choices, and you swipe up, left, right or down to pick one.
+- **Test:** 60 questions in 2 hours, 70% to pass. Each question has four choices, and you swipe up, left, right or down to pick one. The right answer and its FAA quotes appear after each one, with the clock stopped while you read. "Hide answers until the end" runs it like the real exam.
 - **Citations:** every card, question and answer carries word-for-word quotes from its FAA source, with a link.
 
 Progress is kept on the phone, so it works offline, and syncs to the server. There are no accounts: each browser gets a random id in an encrypted cookie.

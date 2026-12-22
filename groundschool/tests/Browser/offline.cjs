@@ -34,8 +34,8 @@ const step = m => console.log('ok', m);
   await page.goto(base + '/?from=homescreen'); await page.waitForSelector('.home');
   const s = await page.evaluate(() => JSON.parse(localStorage.getItem('ground-school-v1'))); assert.equal(Object.keys(s.reviews).length, 2); step('progress survives closing it');
   await page.tap('#test'); await page.tap('#go');
-  for (let i = 0; i < 60; i++) { await page.waitForFunction(n => document.querySelector('.top')?.textContent.includes(`Question ${n} of 60`), i + 1); await page.tap('.ans[data-d=up]'); await page.waitForTimeout(60); }
-  await page.waitForSelector('#end'); await page.tap('#end'); await page.waitForSelector('.score'); step('a whole test can be taken and scored: ' + await page.textContent('.score'));
+  for (let i = 0; i < 60; i++) { await page.waitForFunction(n => document.querySelector('.top')?.textContent.includes(`Question ${n} of 60`), i + 1); await page.tap('.ans[data-d=up]'); await page.waitForSelector('#sheet[open] blockquote'); await page.tap('#sheet [data-close]'); }
+  await page.waitForSelector('.score'); step('a whole test can be taken and scored: ' + await page.textContent('.score'));
   assert.deepEqual(failed, []); assert.deepEqual(errors, []); step('nothing was asked of the network');
 
   if (!live) {

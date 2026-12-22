@@ -9,7 +9,7 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   const browser = await chromium.launch();
   const open = async (width, height, scheme = 'light') => {
     const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, deviceScaleFactor: 2, colorScheme: scheme });
-    const page = await ctx.newPage(), cdp = await ctx.newCDPSession(page);
+    const page = await ctx.newPage(); page.setDefaultTimeout(8000); const cdp = await ctx.newCDPSession(page);
     page.errors = []; page.on('pageerror', e => page.errors.push(e.message)); page.on('console', m => m.type() === 'error' && page.errors.push(m.text()));
     page.swipe = async (dx, dy, sel = '.live, .ask') => {
       const b = await page.locator(sel).first().boundingBox(), x = b.x + b.width / 2, y = b.y + b.height / 3;
@@ -49,7 +49,7 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForSelector('#review'); step('progress comes back from the server');
 
   // Test: four directions
-  await p.tap('#test'); await p.shot('test-intro'); await p.tap('#go'); await p.shot('test');
+  await p.tap('#test'); await p.shot('test-intro'); await p.tap('#exam'); await p.shot('test');
   for (const [d, dx, dy] of [['up', 5, -160], ['left', -160, 5], ['right', 160, 5], ['down', 5, 160]]) {
     const text = await p.textContent(`.ans[data-d=${d}] span`), i = (await p.state()).run.at;
     await p.swipe(dx, dy); s = await p.state(); assert.equal(s.run.answers[i], text); assert.equal(s.run.at, i + 1);
@@ -69,6 +69,23 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   await p.waitForTimeout(2200);
   const srv = await p.evaluate(() => fetch('/api/state').then(r => r.json())); assert.equal(srv.attempts[0].correct, s.attempts[0].correct); step('the server marks the test the same');
   await p.tap('#study'); await p.waitForSelector('.live'); step('missed cards go to review'); await p.tap('#back');
+
+  // The normal test shows each answer with its sources, stops the clock meanwhile, and locks it
+  await p.tap('#test'); await p.tap('#go');
+  const bankOf = i => p.evaluate(async i => { window.bank ??= await (await fetch('/api/bank')).json(); const it = JSON.parse(localStorage.getItem('ground-school-v1')).run.items[i], q = bank.questions.find(q => q.id === it.q); return { correct: q.correct, wrong: q.wrong[0] }; }, i);
+  const give = async want => { const d = await p.$$eval('.ans', (l, w) => l.find(t => t.querySelector('span').textContent === w).dataset.d, want), [x, y] = { up: [5, -160], down: [5, 160], left: [-160, 5], right: [160, 5] }[d]; await p.swipe(x, y); await p.waitForSelector('#sheet[open]'); };
+  let b = await bankOf(0); await give(b.wrong);
+  assert.equal(await p.textContent('#sheet-title'), 'Not quite'); assert.equal(await p.textContent('#sheet .r'), b.correct); assert(await p.locator('#sheet .src blockquote').count() > 0); assert.match(await p.locator('#sheet .src a').first().getAttribute('href'), /^https:/); await p.shot('test-wrong');
+  step('a wrong answer shows the right one with its FAA quotes and links');
+  const t0 = await p.textContent('#clock'); await p.waitForTimeout(2300); assert.equal(await p.textContent('#clock'), t0);
+  await p.reload(); await p.waitForTimeout(1500); await p.tap('#resume'); await p.waitForSelector('#sheet[open]'); assert.equal(await p.textContent('#clock'), t0); step('the clock stops while you read, even if the app is closed');
+  await p.tap('#sheet [data-close]'); assert.match(await p.textContent('.top'), /Question 2 of 60/); await p.waitForTimeout(2300); assert.notEqual(await p.textContent('#clock'), t0); step('the clock runs again on the next question');
+  b = await bankOf(1); await give(b.correct); assert.equal(await p.textContent('#sheet-title'), 'Correct'); await p.shot('test-right'); await p.tap('#sheet [data-close]');
+  await p.tap('#prev'); await p.tap('#prev'); await p.shot('test-locked'); assert.equal(await p.locator('.wrong-one').count(), 1); const held = JSON.stringify((await p.state()).run.answers); await p.swipe(0, -160); await p.waitForSelector('#sheet[open] .src'); assert.equal(JSON.stringify((await p.state()).run.answers), held); await p.tap('#sheet [data-close]');
+  await p.tap('#why'); await p.waitForSelector('#sheet[open] .src'); await p.tap('#sheet [data-close]'); assert.match(await p.textContent('.top'), /Question 3 of 60/);
+  await p.tap('#prev'); await p.tap('#next'); step('seen answers are locked and can be read again');
+  await p.tap('#over'); assert.equal(await p.locator('.grid60 .bad').count(), 1); await p.shot('overview-marked'); await p.tap('#end'); await p.tap('#yes'); await p.waitForSelector('.score'); await p.waitForTimeout(2200);
+  s = await p.state(); assert.equal(s.attempts.at(-1).correct, 1); assert.equal(s.outbox.attempts.length, 0); step('it scores and reaches the server'); await p.tap('#back');
 
   // Practice gives feedback after each answer
   await p.tap('#practice'); await p.swipe(0, -160); await p.shot('practice-answer'); assert(await p.locator('#sheet .src').first().isVisible()); await p.tap('#sheet [data-close]'); await p.waitForTimeout(100);

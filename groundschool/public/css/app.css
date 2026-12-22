@@ -81,6 +81,7 @@ section{margin-top:40px}
 .card .cite button{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:0}
 .stamp{position:absolute;top:16px;z-index:2;padding:6px 12px;border:2px solid;border-radius:var(--radius);font-family:var(--display);font-size:26px;line-height:1.1;letter-spacing:.03em;text-transform:uppercase;background:var(--bg);opacity:0;pointer-events:none}
 .stamp.known{right:16px;color:var(--accent)}.stamp.more{left:16px;color:var(--warn)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.trio .btn{padding-inline:6px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 
 /* four-way test */
@@ -107,6 +108,7 @@ section{margin-top:40px}
 .grid60{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;margin:24px 0 16px}
 .grid60 button{border:1px solid var(--accent);color:var(--accent);background:linear-gradient(var(--accent-soft),var(--accent-soft)) var(--bg);font-weight:600;font-variant-numeric:tabular-nums}
 .grid60 .blank{background:var(--surface);color:var(--ink-dim);border-color:var(--line-bright)}
+.grid60 .bad{border-color:var(--danger);color:var(--danger);background:linear-gradient(var(--danger-soft),var(--danger-soft)) var(--bg)}
 .item{padding:20px 0;border-top:1px solid var(--line);display:grid;gap:8px}section>.item:first-of-type{margin-top:12px}
 .r{color:var(--accent);font-weight:600}.w{color:var(--danger)}
 .codes{display:grid;gap:10px;margin-top:12px;padding:16px}
