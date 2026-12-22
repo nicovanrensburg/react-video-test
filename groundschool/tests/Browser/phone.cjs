@@ -1,0 +1,103 @@
+/* Drives the running app the way a thumb does, using real touch events, at phone sizes.
+   php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:8123 [screenshot dir] */
+const { chromium } = require('playwright');
+const assert = require('node:assert');
+const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3];
+
+(async () => {
+  const browser = await chromium.launch();
+  const open = async (width, height, scheme = 'light') => {
+    const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: true, isMobile: true, deviceScaleFactor: 2, colorScheme: scheme });
+    const page = await ctx.newPage(), cdp = await ctx.newCDPSession(page);
+    page.errors = []; page.on('pageerror', e => page.errors.push(e.message)); page.on('console', m => m.type() === 'error' && page.errors.push(m.text()));
+    page.swipe = async (dx, dy, sel = '.live, .ask') => {
+      const b = await page.locator(sel).first().boundingBox(), x = b.x + b.width / 2, y = b.y + b.height / 3;
+      const at = (type, k) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x: x + dx * k, y: y + dy * k }] });
+      await at('touchStart', 0); for (let i = 1; i <= 8; i++) await at('touchMove', i / 8); await at('touchEnd', 1); await page.waitForTimeout(350);
+    };
+    const tap = page.tap.bind(page); page.tap = async sel => { await tap(sel); await page.waitForTimeout(60); }; // the click follows the touch
+    page.shot = n => shots && page.screenshot({ path: `${shots}/${n}.png` });
+    page.state = () => page.evaluate(() => JSON.parse(localStorage.getItem('ground-school-v1')));
+    await page.goto(base); await page.waitForSelector('.home'); await page.waitForTimeout(400);
+    return page;
+  };
+  const step = m => console.log('ok', m);
+
+  let p = await open(390, 844);
+  await p.shot('home');
+  assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); step('home fits the width');
+
+  // Learn: left = understood, right = needs more
+  await p.tap('#learn'); await p.shot('learn');
+  const first = await p.textContent('.live h2');
+  await p.swipe(-30, 0); assert.equal(await p.textContent('.live h2'), first); step('a short nudge does nothing');
+  await p.swipe(-200, 10); let s = await p.state();
+  assert.deepEqual(Object.values(s.reviews).map(r => r.status), ['known']); assert.notEqual(await p.textContent('.live h2'), first); step('left marks a card understood');
+  await p.tap('#undo'); assert.equal(await p.textContent('.live h2'), first); assert.deepEqual((await p.state()).reviews, {}); step('undo');
+  await p.swipe(-200, 0);
+  const second = await p.textContent('.live h2');
+  await p.swipe(200, 10); assert(await p.locator('#sheet[open] .src a').first().isVisible()); await p.shot('learn-more');
+  assert.deepEqual(Object.values((await p.state()).reviews).map(r => r.status), ['known', 'more']); step('right opens the FAA text and marks it for review');
+  await p.tap('#sheet [data-close]'); await p.waitForTimeout(100);
+  let seen = 0; while (await p.textContent('.live h2') !== second && seen < 9) { await p.swipe(-200, 0); seen++; }
+  assert.equal(seen, 5); step('the card comes back five cards later');
+  await p.waitForTimeout(2200); // sync
+  await p.tap('#back');
+  assert.equal(await p.evaluate(() => fetch('/api/state').then(r => r.json()).then(j => Object.keys(j.reviews).length)), 7); step('swipes reach the server');
+  await p.evaluate(() => localStorage.clear()); await p.reload(); await p.waitForSelector('#review'); step('progress comes back from the server');
+
+  // Test: four directions
+  await p.tap('#test'); await p.shot('test-intro'); await p.tap('#go'); await p.shot('test');
+  for (const [d, dx, dy] of [['up', 5, -160], ['left', -160, 5], ['right', 160, 5], ['down', 5, 160]]) {
+    const text = await p.textContent(`.ans[data-d=${d}] span`), i = (await p.state()).run.at;
+    await p.swipe(dx, dy); s = await p.state(); assert.equal(s.run.answers[i], text); assert.equal(s.run.at, i + 1);
+  }
+  step('each direction picks its own answer');
+  await p.tap('.ans[data-d=down]'); await p.waitForTimeout(300); assert.equal((await p.state()).run.at, 5); step('tapping works too');
+  await p.tap('#prev'); assert.equal(await p.locator('.ans.picked').count(), 1); step('previous shows the earlier answer');
+  await p.reload(); await p.waitForSelector('#resume'); await p.shot('home-used'); await p.tap('#resume'); assert.match(await p.textContent('.top'), /Question 5 of 60/); step('a test survives a reload');
+  await p.tap('#over'); await p.shot('overview'); await p.tap('#back');
+  for (let i = 4; i < 60; i++) { // answer the rest, 80% right, from the bank
+    const want = await p.evaluate(async i => { window.bank ??= await (await fetch('/api/bank')).json(); const it = JSON.parse(localStorage.getItem('ground-school-v1')).run.items[i], q = bank.questions.find(q => q.id === it.q); return i % 5 ? q.correct : q.wrong[0]; }, i);
+    const d = await p.$$eval('.ans', (l, w) => l.find(t => t.querySelector('span').textContent === w).dataset.d, want);
+    await p.tap(`.ans[data-d=${d}]`); await p.waitForTimeout(240);
+  }
+  await p.tap('#end'); await p.waitForSelector('.score'); await p.shot('results');
+  s = await p.state(); assert.equal(s.attempts[0].total, 60); step(`finished: ${await p.textContent('.score')}`);
+  await p.waitForTimeout(2200);
+  const srv = await p.evaluate(() => fetch('/api/state').then(r => r.json())); assert.equal(srv.attempts[0].correct, s.attempts[0].correct); step('the server marks the test the same');
+  await p.tap('#study'); await p.waitForSelector('.live'); step('missed cards go to review'); await p.tap('#back');
+
+  // Practice gives feedback after each answer
+  await p.tap('#practice'); await p.swipe(0, -160); await p.shot('practice-answer'); assert(await p.locator('#sheet .src').first().isVisible()); await p.tap('#sheet [data-close]'); await p.waitForTimeout(100);
+  assert.match(await p.textContent('.top'), /Question 2 of 10/); step('practice shows the cited answer, then moves on');
+
+  // Offline
+  await p.tap('#quit'); await p.evaluate(() => navigator.serviceWorker.ready); await p.reload(); await p.waitForSelector('.home'); await p.waitForTimeout(500);
+  await p.context().setOffline(true); await p.reload(); await p.waitForSelector('.home'); await p.tap('#learn'); await p.swipe(-200, 0); step('works offline');
+  await p.context().setOffline(false); await p.waitForTimeout(2500); assert.equal((await p.state()).outbox.reviews.length, 0); step('offline swipes sync afterwards');
+  const errs = p.errors.filter(e => !/ERR_INTERNET_DISCONNECTED|Failed to fetch/.test(e)); assert.deepEqual(errs, []);
+
+  // Every question must fit on small phones without scrolling
+  const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), PARTS = 4;
+  const check = async (w, h, part) => {
+    const page = await open(w, h), qs = bank.questions.filter((_, i) => i % PARTS === part), tight = [];
+    // Shortest answers up and down, longest side by side in the narrow tiles, is the worst case.
+    const items = qs.map(q => { const o = [q.correct, ...q.wrong].sort((a, b) => a.length - b.length); return { q: q.id, opts: [o[0], o[2], o[3], o[1]] }; });
+    await page.evaluate(items => localStorage.setItem('ground-school-v1', JSON.stringify({ run: { id: 'x', mode: 'test', items, answers: items.map(() => null), at: 0, start: Date.now() } })), items);
+    await page.reload(); await page.tap('#resume');
+    for (let i = 0; i < qs.length; i++) {
+      const bad = await page.evaluate(() => { const a = document.querySelector('.ask'), q = document.querySelector('.stem'); return q.scrollHeight > q.clientHeight + 1 || a.scrollHeight > a.clientHeight + 1 || document.documentElement.scrollWidth > innerWidth; });
+      if (bad) tight.push(qs[i].stem);
+      if (i < qs.length - 1) { await page.evaluate(() => document.querySelector('.ans').click()); await page.waitForFunction(n => document.querySelector('.top').textContent.includes(`Question ${n} of`), i + 2); }
+    }
+    await page.context().close(); return tight;
+  };
+  await Promise.all([[390, 664], [375, 553], [360, 560]].map(async ([w, h]) => {
+    const tight = (await Promise.all([...Array(PARTS).keys()].map(k => check(w, h, k)))).flat();
+    console.log(tight.length ? 'NOT OK' : 'ok', `${w}x${h}: ${bank.questions.length - tight.length} of ${bank.questions.length} questions fit`, tight); if (tight.length) process.exitCode = 1;
+  }));
+  p = await open(390, 844, 'dark'); await p.shot('dark-home'); await p.tap('#learn'); await p.shot('dark-learn');
+  p = await open(1280, 800); await p.shot('desktop');
+  await browser.close();
+})().catch(e => { console.error(e); process.exit(1); });

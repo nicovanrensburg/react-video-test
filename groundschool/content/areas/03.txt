@@ -1,0 +1,343 @@
+## airports | Airport operations | Signs, markings, lighting, patterns, wake turbulence
+* PA.II.D.K3 | Runway numbers
+Runway numbers come from the approach direction. The number is the whole number nearest one-tenth the magnetic azimuth of the runway centerline, measured clockwise from magnetic north.
+> AIM 2-3-3 | Runway numbers and letters are determined from the approach direction. The runway number is the whole number nearest one-tenth the magnetic azimuth of the centerline of the runway, measured clockwise from the magnetic north
+? The numbers 9 and 27 on a runway indicate that it is oriented approximately
+= 090 and 270 degrees magnetic
+! The number is one-tenth of the magnetic azimuth: 9 x 10 = 090 and 27 x 10 = 270.
+- 009 and 027 degrees true
+- 090 and 270 degrees true
+- 009 and 027 degrees magnetic
+* PA.II.D.K3 | Displaced threshold
+The part of the runway behind a displaced threshold is available for takeoffs in either direction and landings from the opposite direction. White arrows along the centerline lead to it, and a ten feet wide white threshold bar crosses the runway at it.
+> AIM 2-3-3 | The portion of runway behind a displaced threshold is available for takeoffs in either direction and landings from the opposite direction
+> AIM 2-3-3 | A ten feet wide white threshold bar is located across the width of the runway at the displaced threshold
+> AIM 2-3-3 | White arrows are located along the centerline in the area between the beginning of the runway and displaced threshold
+? The runway area behind a displaced threshold may be used for
+= takeoffs in either direction and landings from the opposite direction
+- landings in either direction, but not takeoffs
+- taxiing only
+- emergency use only
+* PA.II.D.K3 | Closed runways
+Permanently closed runways and taxiways have yellow crosses at each end of the runway and at 1,000 foot intervals.
+> AIM 2-3-6 | yellow crosses are placed at each end of the runway and at 1,000 foot intervals
+? A yellow cross at each end of a runway means the runway is
+= closed
+- for gliders only
+- for landings only
+- under a noise abatement restriction
+* PA.II.D.K3 | Runway holding position markings
+Runway holding position markings are four yellow lines, two solid and two dashed. The solid lines are always on the side where the aircraft must hold.
+> AIM 2-3-5 | They consist of four yellow lines, two solid and two dashed
+> AIM 2-3-5 | The solid lines are always on the side where the aircraft must hold
+? While taxiing toward a runway you reach two solid and two dashed yellow lines with the solid lines on your side. You should
+= stop before the solid lines unless cleared to proceed onto the runway
+- continue across, because solid lines mark a taxiway edge
+- continue across, then hold on the far side
+- turn around, because the taxiway is closed
+> AIM 2-3-5 | aircraft MUST STOP when a clearance has not been issued to proceed onto the runway
+* PA.II.D.K3 | Mandatory instruction signs
+Mandatory instruction signs have a red background with a white inscription and mark an entrance to a runway or critical area, and areas where an aircraft is prohibited from entering.
+> AIM 2-3-8 | These signs have a red background with a white inscription and are used to denote: 1. An entrance to a runway or critical area and; 2. Areas where an aircraft is prohibited from entering
+? A sign with white characters on a red background denotes
+= an entrance to a runway or critical area, or an area aircraft may not enter
+- the taxiway you are currently on
+- the direction to the terminal
+- runway distance remaining
+* PA.II.D.K3 | Location and direction signs
+Taxiway location signs have a black background with a yellow inscription and yellow border: they tell you where you are. Direction signs are the reverse, a yellow background with a black inscription, and identify intersecting taxiways leading out of an intersection.
+> AIM 2-3-9 | This sign has a black background with a yellow inscription and yellow border
+> AIM 2-3-10 | Direction signs have a yellow background with a black inscription
+> AIM 2-3-10 | The inscription identifies the designation(s) of the intersecting taxiway(s) leading out of the intersection
+? A sign with a yellow letter "B" on a black background with a yellow border tells you that you are
+= on taxiway Bravo
+- approaching runway Bravo
+- required to turn onto taxiway Bravo
+- about to enter a critical area
+* PA.II.D.K3 | Runway edge and end lights
+Runway edge lights are white, except that on instrument runways yellow replaces white on the last 2,000 feet or half the runway length, whichever is less. Runway end lights show red to departing aircraft and green to landing aircraft.
+> AIM 2-1-4 | The runway edge lights are white, except on instrument runways yellow replaces white on the last 2,000 feet or half the runway length, whichever is less
+> AIM 2-1-4 | emit red light toward the runway to indicate the end of runway to a departing aircraft and emit green outward from the runway end to indicate the threshold to landing aircraft
+? On an instrument runway, yellow edge lights mark the last
+= 2,000 feet or half the runway length, whichever is less
+- 1,000 feet of the runway
+- 3,000 feet of the runway
+- third of the runway
+* PA.II.D.K3 | Taxiway lights
+Taxiway edge lights emit blue light.
+> AIM 2-1-10 | These fixtures emit blue light
+? Taxiway edge lights are
+= blue
+- green
+- white
+- yellow
+* PA.XI.A.K2 | Airport beacons
+A civil land airport beacon alternates white and green. A military airport beacon alternates white and green too, but with two quick white flashes between the green flashes.
+> AIM 2-1-9 | White and Green- Lighted land airport
+> AIM 2-1-9 | dualpeaked (two quick) white flashes between the green flashes
+? A military airport's rotating beacon is identified by
+= two quick white flashes between the green flashes
+- alternating white and yellow flashes
+- a steady green light
+- alternating white, yellow and green flashes
+* PA.XI.A.K2 | Beacon on in daylight
+In Class B, C, D and E surface areas, the beacon operating during daylight often indicates ground visibility less than 3 miles and/or a ceiling less than 1,000 feet.
+> AIM 2-1-9 | operation of the airport beacon during the hours of daylight often indicates that the ground visibility is less than 3 miles and/or the ceiling is less than 1,000 feet
+? An airport beacon operating in daylight in a Class D surface area often indicates
+= ground visibility less than 3 miles and/or ceiling less than 1,000 feet
+- the control tower is closed
+- the runway lights are out of service
+- the airport is closed to transient aircraft
+* PA.XI.A.K2 | Pilot-controlled lighting
+Key the microphone within 5 seconds: 7 times for the highest intensity, 5 times for medium, 3 times for the lowest intensity available.
+> AIM 2-1-8 | 7 times within 5 seconds 5 times within 5 seconds Highest intensity available Medium or lower intensity
+> AIM 2-1-8 | 3 times within 5 seconds Lowest intensity available
+? To turn pilot-controlled lighting to its highest intensity, key the microphone
+= 7 times within 5 seconds
+- 3 times within 5 seconds
+- 5 times within 5 seconds
+- 10 times within 10 seconds
+* PA.II.D.K3 | PAPI
+A PAPI has a single row of either two or four light units. The four-light display steps through High, Slightly High, On Glide Path (3 degrees), Slightly Low and Low.
+> AIM 2-1-2 | (PAPI) uses light units similar to the VASI but are installed in a single row of either two or four light units
+> AIM 2-1-2 | High (More Than 3,5 Degrees) Slightly High (3.2 Degrees) On Glide Path (3 Degrees) Slightly Low (2.8 Degrees) Low (Less Than 2.5 Degrees)
+? A four-light PAPI "on glide path" indication corresponds to an approach angle of
+= 3 degrees
+- 2.5 degrees
+- 3.5 degrees
+- 5 degrees
+* PA.II.D.K3 | Two-bar VASI
+VASI works by color differentiation between red and white. On a two-bar VASI, a red far bar over a white near bar means on glide path. It provides safe obstruction clearance within plus or minus 10 degrees of the extended runway centerline out to 4 NM from the threshold.
+> AIM 2-1-2 | The basic principle of the VASI is that of color differentiation between red and white
+> AIM 2-1-2 | FIG 2-1-2 2-Bar VASI Far Bar = Red Near Bar = White Below Glide Path On Glide Path Above Glide Path
+> AIM 2-1-2 | within plus or minus 10 degrees of the extended runway centerline and to 4 NM from the runway threshold
+? VASI provides safe obstruction clearance within how many degrees of the extended runway centerline?
+= Plus or minus 10 degrees, to 4 NM from the threshold
+- Plus or minus 5 degrees, to 10 NM from the threshold
+- Plus or minus 20 degrees, to 4 NM from the threshold
+- Plus or minus 30 degrees, to 2 NM from the threshold
+* PA.III.B.K2 | Pattern altitude and turns
+Unless established otherwise, propeller-driven aircraft enter the pattern at 1,000 feet AGL and make all turns to the left unless otherwise indicated.
+> AIM 4-3-3 | Propeller-driven aircraft enter the traffic pattern at 1,000 feet above ground level (AGL)
+> AIM 4-3-3 | Unless otherwise indicated, all turns in the traffic pattern must be made to the left
+? Unless otherwise indicated, a propeller-driven airplane should enter the traffic pattern at
+= 1,000 feet AGL and make left turns
+- 1,500 feet AGL and make left turns
+- 800 feet AGL and make right turns
+- 1,000 feet MSL and make right turns
+* PA.III.B.K1 | Pattern turns at nontowered airports
+Approaching to land at an airport without an operating control tower in Class G airspace, make all turns to the left unless light signals or visual markings indicate right.
+> 91.126 | Each pilot of a powered fixed-wing aircraft must make all turns to the left unless the airport displays approved light signals or visual markings indicating that turns should be made to the right
+? At an airport without an operating control tower in Class G airspace, right turns when approaching to land are
+= required if approved light signals or visual markings indicate right turns
+- never permitted
+- allowed at the pilot's preference
+- allowed only for airplanes above 12,500 pounds
+* PA.II.D.K4 | Segmented circle
+A segmented circle provides traffic pattern information at airports without an operating tower. Its landing strip indicators show the alignment of landing strips, and the traffic pattern indicators show the direction of turns where there is a variation from the normal left pattern.
+> AIM 4-3-4 | a segmented circle visual indicator system, if installed, is designed to provide traffic pattern information
+> AIM 4-3-4 | used to show the alignment of landing strips
+> AIM 4-3-4 | used to indicate the direction of turns when there is a variation from the normal left traffic pattern
+? The traffic pattern indicators of a segmented circle show
+= the direction of turns when it differs from the normal left pattern
+- wind velocity
+- runway length
+- the location of the control tower
+* PA.II.D.K6c | Taxi clearance limits
+Taxi clearances do not let you cross runways on the way: you need a runway crossing clearance for each runway.
+> AIM 4-3-18 | A clearance must be obtained prior to crossing any runway
+? ATC clears you to "taxi to Runway 18." Your route crosses Runway 27. You should
+= hold short of Runway 27 until you have a clearance to cross it
+- cross Runway 27 if it looks clear
+- cross Runway 27, since the taxi clearance includes it
+- cross after flashing your landing light
+* PA.II.D.K2 | Line up and wait
+"Line up and wait" positions you on the runway for an imminent departure. It is not an authorization to take off.
+> AIM 5-2-5 | designed to position an aircraft onto the runway for an imminent departure
+> AIM 5-2-5 | is not an authorization to takeoff
+? ATC says "line up and wait." You should
+= taxi onto the runway and hold position until cleared for takeoff
+- hold short of the runway
+- take off as soon as the runway is clear
+- wait at the ramp for further instructions
+* PA.III.B.K1 | Land and hold short (LAHSO)
+The pilot in command has the final authority to accept or decline a LAHSO clearance. Controllers need a full read back, and student pilots or pilots not familiar with LAHSO should not participate.
+> AIM 4-3-11 | has the final authority to accept or decline any land and hold short clearance
+> AIM 4-3-11 | Controllers need a full read back of all LAHSO clearances
+> AIM 4-3-11 | Student pilots or pilots not familiar with LAHSO should not participate in the program
+? Who has final authority to accept or decline a land and hold short clearance?
+= The pilot in command
+- The local controller
+- The airport manager
+- The pilot of the crossing aircraft
+* PA.III.B.K1 | Wake turbulence: strength
+Vortices are strongest when the generating aircraft is heavy, clean and slow.
+> AIM 7-4-3 | the greatest vortex strength occurs when the generating aircraft is HEAVY, CLEAN, and SLOW
+? The greatest vortex strength occurs when the generating aircraft is
+= heavy, clean, and slow
+- light, dirty, and fast
+- heavy, dirty, and fast
+- light, clean, and slow
+* PA.III.B.K1 | Wake turbulence: behavior near the ground
+Vortices sink several hundred feet per minute. Near the ground they move laterally at 2 or 3 knots. A light quartering tailwind can move the vortices of the preceding aircraft forward into the touchdown zone, which calls for maximum caution.
+> AIM 7-4-4 | sink at a rate of several hundred feet per minute
+> AIM 7-4-4 | they tend to move laterally over the ground at a speed of 2 or 3 knots
+> AIM 7-4-4 | THE LIGHT QUARTERING TAILWIND REQUIRES MAXIMUM CAUTION
+? Which wind condition calls for maximum caution when avoiding wake turbulence on landing?
+= Light, quartering tailwind
+- Strong headwind
+- Light, quartering headwind
+- Strong, direct crosswind
+* PA.III.B.K1 | Wake turbulence: avoidance
+Landing behind a larger aircraft on the same runway: stay at or above its final approach flight path and land beyond its touchdown point. Departing behind one: note its rotation point and rotate before it.
+> AIM 7-4-6 | Stay at or above the larger aircraft’s final approach flight path-note its touchdown point-land beyond it
+> AIM 7-4-6 | Note the larger aircraft’s rotation point and rotate prior to the larger aircraft’s rotation point
+? When landing behind a large aircraft on the same runway, you should
+= stay at or above its final approach path and land beyond its touchdown point
+- stay below its final approach path and land before its touchdown point
+- stay above its path and land before its touchdown point
+- fly its exact path and touch down at the same point
+? When departing behind a large aircraft, you should plan to
+= rotate prior to its rotation point
+- rotate beyond its rotation point
+- rotate at the same point
+- remain below its climb path
+* PA.II.E.K1 | Runway incursion
+A runway incursion is any occurrence at an airport involving an aircraft, vehicle, person or object on the ground that creates a collision hazard or a loss of separation with an aircraft taking off, landing or intending to land.
+> AFH | A runway incursion is any occurrence at an airport involving an aircraft, vehicle, person, or object on the ground that creates a collision hazard or results in a loss of separation with an aircraft taking off, landing, or intending to land
+? A vehicle on a runway creates a collision hazard for a landing aircraft. This is called a
+= runway incursion
+- runway excursion
+- near midair collision
+- land and hold short operation
+
+## communications | Radio & ATC | Radio procedures, transponders, light signals, services
+* PA.III.B.K4 | ATIS
+ATIS is the continuous broadcast of recorded noncontrol information in selected high activity terminal areas.
+> AIM 4-1-13 | ATIS is the continuous broadcast of recorded noncontrol information in selected high activity terminal areas
+? Automatic Terminal Information Service (ATIS) is the continuous broadcast of recorded information concerning
+= noncontrol information in selected high activity terminal areas
+- control instructions for arriving aircraft
+- radar traffic advisories
+- pilot reports along federal airways
+* PA.III.B.K1 | Nontowered radio calls
+Inbound, make your first call about 10 miles from the airport. Departing aircraft should monitor and communicate on the appropriate frequency from start-up, during taxi and until 10 miles from the airport.
+> AIM 4-1-9 | Pilots of inbound traffic should monitor and communicate as appropriate on the designated CTAF from 10 miles to landing
+> AIM 4-1-9 | Pilots of departing aircraft should monitor/communicate on the appropriate frequency from start-up, during taxi, and until 10 miles from the airport
+? When arriving at a nontowered airport, you should begin communicating on the CTAF about
+= 10 miles out
+- 3 miles out
+- 5 miles out
+- 25 miles out
+* PA.III.A.K4 | Transponder codes
+VFR is 1200 regardless of altitude. Hijack 7500, lost communications 7600, emergency 7700.
+> AIM 4-1-20 | reply on Mode 3/A Code 1200 regardless of altitude
+> AIM 4-1-20 | Only nondiscrete Code 7500 will be decoded as the hijack code
+> AIM 6-4-2 | reply on Mode A/3, Code 7600
+> AIM 6-3-2 | squawk Mode A/3, Code 7700/Emergency and Mode C
+? Which transponder code should be used when operating VFR below 18,000 feet MSL, unless otherwise instructed?
+= 1200
+- 0400
+- 7000
+- 7600
+? Which transponder code indicates two-way communications failure?
+= 7600
+- 1200
+- 7500
+- 7700
+? If not already assigned a code, what should a pilot squawk to indicate an emergency?
+= 7700
+- 1200
+- 7500
+- 7600
+* PA.III.A.K3 | Light signals in flight
+In flight: steady green, cleared to land. Flashing green, return for landing. Steady red, give way to other aircraft and continue circling. Flashing red, airport unsafe, do not land.
+> 91.125 | Steady green Cleared for takeoff Cleared to land
+> 91.125 | Flashing green Cleared to taxi Return for landing (to be followed by steady green at proper time)
+> 91.125 | Steady red Stop Give way to other aircraft and continue circling
+> 91.125 | Airport unsafe—do not land
+? In flight, a steady green light signal from the tower means
+= cleared to land
+- return for landing
+- give way and continue circling
+- exercise extreme caution
+? In flight, a flashing red light signal from the tower means
+= airport unsafe, do not land
+- give way to other aircraft and continue circling
+- return for landing
+- cleared to land
+? In flight, a steady red light signal from the tower means
+= give way to other aircraft and continue circling
+- airport unsafe, do not land
+- cleared to land
+- return to starting point
+* PA.III.A.K3 | Light signals on the ground
+On the ground: steady green, cleared for takeoff. Flashing green, cleared to taxi. Steady red, stop. Flashing white, return to starting point on airport. Alternating red and green means exercise extreme caution, on the ground or in flight.
+> 91.125 | Steady green Cleared for takeoff Cleared to land
+> 91.125 | Flashing green Cleared to taxi
+> 91.125 | Steady red Stop Give way to other aircraft
+> 91.125 | Return to starting point on airport
+> 91.125 | Alternating red and green Exercise extreme caution Exercise extreme caution
+? While on the ground, a flashing green light signal from the tower means
+= cleared to taxi
+- cleared for takeoff
+- return to starting point
+- stop
+? An alternating red and green light signal means
+= exercise extreme caution
+- cleared to taxi
+- airport unsafe, do not land
+- return for landing
+* PA.III.A.K5 | Radio failure near a towered airport
+If your radio fails in VFR conditions, you may land at an airport with an operating tower in Class D if the weather is at or above basic VFR minimums, you maintain visual contact with the tower and you receive a clearance to land.
+> 91.129 | If the aircraft radio fails in flight under VFR, the pilot in command may operate that aircraft and land if— (i) Weather conditions are at or above basic VFR weather minimums; (ii) Visual contact with the tower is maintained; and (iii) A clearance to land is received
+? If your radio fails in flight, you may land at a tower-controlled Class D airport if weather is at or above basic VFR minimums, visual contact with the tower is maintained and
+= a clearance to land is received
+- no other aircraft is in the pattern
+- you circle for 10 minutes first
+- you telephone the tower after landing
+* PA.VI.B.K3 | Radar traffic information
+ATC gives traffic by clock position relative to your track on radar. When you are holding a drift correction, the traffic will not appear at exactly that clock position.
+> AIM 4-1-15 | Azimuth from the aircraft in terms of the 12 hour clock
+> AIM 4-1-15 | possible error in the position of this traffic when it is necessary for a pilot to apply drift correction to maintain this track
+? ATC reports "traffic 10 o'clock, 2 miles." You should look
+= to the left of the nose
+- directly ahead
+- to the right of the nose
+- behind the left wing
+* PA.VI.B.K4 | ADS-B Out
+ADS-B Out is an onboard avionics function that periodically broadcasts the aircraft's three-dimensional position and velocity plus other required information.
+> 91.227 | ADS-B Out is a function of an aircraft's onboard avionics that periodically broadcasts the aircraft's state vector (3-dimensional position and 3-dimensional velocity) and other required information
+? ADS-B Out is a function that
+= periodically broadcasts the aircraft's position and velocity
+- receives weather radar images from the ground
+- replaces the need for two-way radio contact
+- detects traffic by scanning with onboard radar
+* PA.IX.B.K6 | Distress and urgency calls
+MAYDAY means a distress condition; PAN-PAN means an urgency condition. The words should preferably be repeated three times. Distress communications have absolute priority over all others.
+> AIM 6-3-1 | begin with the signal MAYDAY, preferably repeated three times
+> AIM 6-3-1 | The signal PAN-PAN should be used in the same manner for an urgency condition
+> AIM 6-3-1 | Distress communications have absolute priority over all other communications
+? Which signal is used for an urgency condition?
+= PAN-PAN
+- MAYDAY
+- SECURITE
+- IDENT
+* PA.I.D.K4 | Closing a VFR flight plan
+You are responsible for making sure your VFR flight plan is canceled. Close it with the nearest FSS, or ask any ATC facility to relay the cancellation. Control towers do not automatically close VFR flight plans.
+> AIM 5-1-14 | A pilot is responsible for ensuring that his/her VFR or DVFR flight plan is canceled
+> AIM 5-1-14 | You should close your flight plan with the nearest FSS, or if one is not available, you may request any ATC facility to relay your cancellation to the FSS
+> AIM 5-1-14 | Control towers do not automatically close VFR or DVFR flight plans
+? How should a VFR flight plan be closed at the completion of a flight at a controlled airport?
+= The pilot closes it with the nearest FSS, or asks an ATC facility to relay the cancellation
+- The tower closes it automatically when the aircraft lands
+- It closes automatically when the transponder is turned off
+- The tower relays it when the aircraft turns off the runway
+* PA.I.D.K1 | NOTAMs
+NOTAMs provide time critical aeronautical information that is temporary, or that will be published later on charts or in other publications.
+> AIM 5-1-3 | The NOTAM system provides pilots with time critical aeronautical information that is temporary, or information to be published on aeronautical charts at a later date, or information from another operational publication
+? Where would a pilot find time-critical temporary information such as a closed runway?
+= NOTAMs
+- The sectional chart legend
+- Advisory circulars
+- The Pilot's Operating Handbook

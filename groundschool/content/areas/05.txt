@@ -1,0 +1,734 @@
+## navigation | Navigation & flight planning | Charts, courses, compass, VOR, GPS, lost procedures
+* PA.VI.A.K1 | Pilotage
+Pilotage is navigation by reference to landmarks or checkpoints.
+> PHAK | Pilotage is navigation by reference to landmarks or checkpoints
+? Navigation by reference to landmarks or checkpoints is called
+= pilotage
+- dead reckoning
+- radio navigation
+- radar vectoring
+* PA.VI.A.K1 | Dead reckoning
+Dead reckoning is navigation solely by computations based on time, airspeed, distance and direction.
+> PHAK | Dead reckoning is navigation solely by means of computations based on time, airspeed, distance, and direction
+? Dead reckoning is navigation based on
+= computations of time, airspeed, distance, and direction
+- visible landmarks and checkpoints
+- VOR radials and DME
+- satellite position fixes
+* PA.VI.A.K2 | Variation
+Variation is the angle between true north and magnetic north. Isogonic lines on charts connect points of equal magnetic variation. If variation is west, add it; if east, subtract it.
+> PHAK | Variation is the angle between TN and magnetic north (MN)
+> PHAK | shown on most aeronautical charts as broken magenta lines called isogonic lines that connect points of equal magnetic variation
+> PHAK | if variation is west, add; if east, subtract
+? The angle between true north and magnetic north is
+= variation
+- deviation
+- dip
+- drift
+* PA.VI.A.K5a | True course to magnetic course
+Westerly variation is added to the true course. In the handbook's example, a true course of 180 degrees becomes a magnetic course of 190 degrees.
+> PHAK | If a pilot wants to fly a true course of south (180°), the variation must be added to this, resulting in a magnetic course of 190° to fly
+? Where variation is 10 degrees west, a true course of 180 degrees corresponds to a magnetic course of
+= 190 degrees
+- 170 degrees
+- 180 degrees
+- 200 degrees
+* PA.VI.A.K2 | Deviation
+Deviation is compass error caused by magnetic fields inside the aircraft. Unlike variation, it depends on the aircraft's heading.
+> PHAK | The magnets in a compass align with any magnetic field
+> PHAK | These aircraft magnetic fields create a compass error called deviation
+> PHAK | Deviation, unlike variation, depends on the aircraft heading
+? Deviation error in a magnetic compass is caused by
+= magnetic fields within the aircraft
+- the difference between true and magnetic north
+- the downward pull of the Earth's magnetic field
+- acceleration and deceleration
+* PA.I.D.K3a | Airspeed vs groundspeed
+Groundspeed is the actual speed of the airplane over the ground. With 120 knots of airspeed, a 20-knot headwind gives a groundspeed of 100 knots; a 20-knot tailwind gives 140.
+> PHAK | Groundspeed (GS)—the actual speed of the airplane over the ground
+> PHAK | the airspeed of the aircraft remains the same, but GS becomes 120 minus 20 or 100 knots
+> PHAK | 270° AT 20 KNOTS 090° Groundspeed 140 knots
+? An airplane has an airspeed of 120 knots and a direct headwind of 20 knots. Its groundspeed is
+= 100 knots
+- 110 knots
+- 120 knots
+- 140 knots
+* PA.I.D.K3b | Coordinated universal time
+Aviation uses Coordinated Universal Time (UTC, or Zulu). To convert: add 5 hours to Eastern Standard, 6 to Central Standard, 7 to Mountain Standard.
+> PHAK | Eastern Standard Time...........Add 5 hours Central Standard Time...........Add 6 hours Mountain Standard Time.......Add 7 hours
+? An airplane departs an airport in the Mountain Standard Time zone at 0615 MST. What is this in UTC?
+= 1315Z
+! Mountain Standard Time + 7 hours: 0615 + 0700 = 1315Z.
+- 1115Z
+- 1215Z
+- 2315Z
+? 0930 Central Standard Time is
+= 1530Z
+! Central Standard Time + 6 hours: 0930 + 0600 = 1530Z.
+- 1430Z
+- 1630Z
+- 0330Z
+* PA.I.D.K3a | Time, speed and distance
+Time equals distance divided by groundspeed. Distance equals groundspeed times time.
+> PHAK | To find the time (T) in flight, divide the distance (D) by the GS
+> PHAK | To find the distance flown in a given time, multiply GS by time
+? At a groundspeed of 100 knots, how long does it take to fly 150 nautical miles?
+= 1 hour 30 minutes
+! T = D / GS = 150 / 100 = 1.5 hours.
+- 1 hour 15 minutes
+- 1 hour 40 minutes
+- 2 hours
+? At a groundspeed of 120 knots, how far will an airplane travel in 45 minutes?
+= 90 nautical miles
+! D = GS x T = 120 x 0.75 hours = 90 NM.
+- 80 nautical miles
+- 100 nautical miles
+- 54 nautical miles
+* PA.VI.B.K1 | VOR radials
+VOR radials are magnetic courses FROM the station. When the CDI needle is centered, the selected course is the radial with a FROM indication, or its reciprocal toward the station with a TO indication.
+> PHAK | the radial (magnetic course “FROM” the station) or its reciprocal (magnetic course “TO” the station) can be determined
+? A VOR radial is best described as
+= a magnetic course from the station
+- a true course to the station
+- a magnetic heading to the station
+- a true bearing from the station
+* PA.VI.B.K1 | VOR identification
+Always confirm you are receiving the right station, using its Morse code or voice identification. During maintenance the identification is removed, or a T-E-S-T code may be sent.
+> AIM 1-1-3 | The only positive method of identifying a VOR is by its Morse Code identification or by the recorded automatic voice identification
+> AIM 1-1-3 | During periods of maintenance, the facility may radiate a T-E-S-T code (- ● ●●● -) or the code may be removed
+? How is a VOR positively identified?
+= By its Morse code or recorded voice identification
+- By a centered needle with a TO flag
+- By its frequency alone
+- By its compass rose on the chart
+? The Morse code identification is missing from a VOR you have tuned. This may mean
+= the facility is undergoing maintenance
+- the VOR is a high-altitude facility
+- you are directly over the station
+- the VOR is for military use only
+* PA.VI.B.K1 | VOR checks
+Using a VOT, the CDI should center on 0 degrees with a FROM indication, or 180 degrees with a TO indication. The allowed error is plus or minus 4 degrees for a ground check and plus or minus 6 degrees for an airborne check.
+> AIM 1-1-4 | Should an error in excess of plus or minus 4 degrees be indicated through use of a ground check, or plus or minus 6 degrees using the airborne check
+> AIM 1-1-4 | With the Course Deviation Indicator (CDI) centered, the omni-bearing selector should read 0 degrees with the to/from indication showing “from” or the omni-bearing selector should read 180 degrees with the to/from indication showing “to.”
+? When checking a VOR receiver with a VOT and the CDI centered, the OBS should read
+= 0 degrees FROM or 180 degrees TO
+- 0 degrees TO or 180 degrees FROM
+- 90 degrees FROM or 270 degrees TO
+- the runway heading, FROM
+* PA.VI.B.K2 | GPS satellites
+A receiver needs at least three satellites for a two-dimensional position (latitude and longitude). With four or more it can determine a three-dimensional position including altitude.
+> PHAK | A GPS receiver must be locked onto the signal of at least three satellites to calculate a two-dimensional position (latitude and longitude) and track movement
+> PHAK | With four or more satellites in view, the receiver can determine the user’s three-dimensional position (latitude, longitude, and altitude)
+? How many satellites must a GPS receiver have in view for a three-dimensional position (latitude, longitude, and altitude)?
+= Four or more
+- Two
+- Three
+- Twelve
+* PA.VI.B.K2 | RAIM
+RAIM is the receiver checking the integrity of its own GPS signals. Without RAIM, the pilot has no assurance of the GPS position integrity.
+> AIM 1-1-17 | RAIM is the capability of a GPS receiver to perform integrity monitoring on itself by ensuring available satellite signals meet the integrity requirements for a given phase of flight
+> AIM 1-1-17 | Without RAIM, the pilot has no assurance of the GPS position integrity
+? Without RAIM capability, a GPS pilot
+= has no assurance of the integrity of the GPS position
+- cannot receive any position information
+- has a more accurate altitude than the altimeter
+- must fly at half speed
+* PA.VI.D.K1 | Lost procedures
+If you become lost and cannot see a town or city, first climb, being mindful of traffic and weather. If the situation becomes threatening, transmit on 121.5 MHz and set the transponder to 7700.
+> PHAK | If a town or city cannot be seen, the first thing to do is climb, being mindful of traffic and weather conditions
+> PHAK | If the situation becomes threatening, transmit the situation on the emergency frequency 121.5 MHz and set the transponder to 7700
+? You are lost and cannot see a town or city to identify. According to the Pilot's Handbook, the first thing to do is
+= climb, being mindful of traffic and weather conditions
+- descend to look for road signs
+- land at the nearest open field
+- turn around for 30 minutes
+* PA.VI.C.K1 | Diversion
+In an emergency, divert promptly toward the alternate. Trying to finish all the plotting and computations before turning may only aggravate the emergency. Once on course, note the time and calculate heading and groundspeed.
+> PHAK | in an emergency, divert promptly toward your alternate destination
+> PHAK | Attempting to complete all plotting, measuring, and computations involved before diverting to the alternate destination may only aggravate an actual emergency
+? In an emergency that requires a diversion, the pilot should
+= turn promptly toward the alternate, then refine the heading and time
+- complete all plotting and computations before turning
+- continue to the original destination while planning
+- circle until ATC provides a new clearance
+
+## aerodynamics | Aerodynamics | Lift, drag, stalls, load factor, stability
+* PA.I.F.K3 | The four forces
+In straight-and-level, unaccelerated flight the forces are thrust, drag, lift and weight. The upward forces equal the downward forces, and the forward forces equal the backward ones.
+> PHAK | The four forces acting on an aircraft in straight-and-level, unaccelerated flight are thrust, drag, lift, and weight
+> PHAK | The sum of all upward components of forces (not just lift) equals the sum of all downward components of forces (not just weight)
+> PHAK | The sum of all forward components of forces (not just thrust) equals the sum of all backward components of forces (not just drag)
+? When are the four forces acting on an airplane in equilibrium?
+= During unaccelerated, straight-and-level flight
+- When the airplane is accelerating
+- Only when the airplane is on the ground
+- During a level turn at 60 degrees of bank
+* PA.I.F.K3 | Angle of attack
+Angle of attack is the acute angle between the chord line of the airfoil and the direction of the relative wind.
+> PHAK | The AOA is defined as the acute angle between the chord line of the airfoil and the direction of the relative wind
+? The angle of attack is the angle between the
+= chord line of the airfoil and the relative wind
+- airplane's longitudinal axis and the horizon
+- chord line and the longitudinal axis
+- airplane's climb angle and the horizon
+* PA.VII.B.K1 | What causes a stall
+A stall comes from exceeding the critical angle of attack. An aircraft always stalls at the same angle of attack, whatever the airspeed, weight, load factor or density altitude.
+> PHAK | a given aircraft always stalls at the same AOA regardless of airspeed, weight, load factor, or density altitude
+> AFH | it is possible to stall the wing at any airspeed, at any flight attitude, and at any power setting
+? As weight increases, the angle of attack at which an airplane stalls
+= remains the same
+- increases
+- decreases
+- varies with airspeed
+? In what flight condition can a wing be stalled?
+= At any airspeed, attitude, and power setting
+- Only at low airspeed
+- Only with the nose above the horizon
+- Only with power at idle
+* PA.I.F.K3 | Bernoulli
+Bernoulli explained how the pressure of a moving fluid varies with its speed: as velocity increases, pressure decreases.
+> PHAK | explained how the pressure of a moving fluid (liquid or gas) varies with its speed of motion
+> PHAK | as the velocity of a moving fluid (liquid or gas) increases, the pressure within the fluid decreases
+? According to Bernoulli's principle, as the velocity of a moving fluid increases, its pressure
+= decreases
+- increases
+- remains the same
+- doubles
+* PA.I.F.K3 | Parasite and induced drag
+Parasite drag increases as the square of the airspeed. Induced drag varies inversely with the square of the airspeed.
+> PHAK | parasite drag increases as the square of the airspeed
+> PHAK | The amount of induced drag varies inversely with the square of the airspeed
+? As airspeed increases in level flight, induced drag
+= decreases
+- increases
+- stays the same
+- increases as the square of the airspeed
+* PA.I.F.K3 | Ground effect
+Near the surface, induced drag is reduced. Excess speed at the flare can cause considerable float. Ground effect is most realized at altitudes less than the wingspan.
+> PHAK | reduces the induced AOA and induced drag
+> PHAK | any excess speed at the point of flare may incur a considerable “float” distance
+> PHAK | ground effect is most realized at altitudes less than the wingspan
+? What is ground effect mainly a result of?
+= The surface changing the airflow and reducing induced drag
+- Air compressed under the wing acting like a spring
+- Increased parasite drag near the surface
+- Thermal updrafts from the runway
+? Excess speed in the flare is most likely to cause an airplane in ground effect to
+= float a considerable distance
+- stall immediately
+- sink rapidly
+- pitch nose-down sharply
+* PA.I.F.K3 | Load factor in turns
+In a coordinated level turn, load factor increases with bank. At 60 degrees of bank it is 2 Gs.
+> PHAK | The load factor for any aircraft in a coordinated level turn at 60° bank is 2 Gs
+? An airplane weighs 2,300 pounds. In a coordinated 60-degree banked level turn, its wings must support
+= 4,600 pounds
+! At 60 degrees of bank the load factor is 2 Gs: 2,300 x 2 = 4,600 pounds.
+- 2,300 pounds
+- 3,400 pounds
+- 6,900 pounds
+? In a coordinated level turn at 60 degrees of bank, the load factor is
+= 2 Gs
+- 1 G
+- 1.4 Gs
+- 4 Gs
+* PA.VII.B.K1 | Load factor raises stall speed
+Stalling speed increases in proportion to the square root of the load factor. An airplane that normally stalls at 50 knots can be stalled at 100 knots by inducing a load factor of 4 Gs.
+> PHAK | stalling speed increases in proportion to the square root of the
+> PHAK | with a normal unaccelerated stalling speed of 50 knots can be stalled at 100 knots by inducing a load factor of 4 Gs
+? An airplane stalls at 50 knots in unaccelerated flight. At a load factor of 4 Gs it will stall at
+= 100 knots
+- 50 knots
+- 75 knots
+- 200 knots
+* PA.IX.A.K3 | Maneuvering speed (VA)
+VA is the speed below which you can move a single flight control, one time, to its full deflection, for one axis of rotation only, in smooth air, without risk of damage to the airplane.
+> PHAK | the speed below which you can move a single flight control, one time, to its full deflection, for one axis of airplane rotation only (pitch, roll or yaw), in smooth air, without risk of damage to the airplane
+? Below maneuvering speed (VA), in smooth air, a pilot can without risk of damage
+= move one flight control, one time, to full deflection, about one axis
+- move all controls to full deflection at once
+- make repeated full rudder reversals
+- fly through any level of turbulence
+* PA.I.F.K2e | CG too far aft
+An aft CG makes the aircraft less stable. If it is too far aft there may not be enough elevator nose-down force at low stall airspeed to get the nose down for recovery.
+> PHAK | As the CG moves rearward (towards the tail), the aircraft becomes more and more dynamically unstable
+> PHAK | If the CG is too far aft, there might not be enough elevator nose-down force at the low stall airspeed to get the nose down for recovery
+? An airplane loaded with its center of gravity too far aft may be
+= difficult to recover from a stall
+- unable to stall at all
+- more stable at slow speeds
+- nose heavy on landing
+* PA.I.F.K3 | Longitudinal stability
+Longitudinal stability is the quality that makes an aircraft stable about its lateral axis (pitch).
+> PHAK | Longitudinal stability is the quality that makes an aircraft stable about its lateral axis
+? Longitudinal stability involves motion about the
+= lateral axis
+- longitudinal axis
+- vertical axis
+- aerodynamic center of the propeller
+* PA.I.F.K3 | P-factor
+At a high angle of attack, the descending propeller blade takes a greater "bite" than the ascending one. This moves the center of thrust to the right and yaws the nose to the left.
+> PHAK | When an aircraft is flying with a high AOA, the “bite” of the downward moving blade is greater than the “bite” of the upward moving blade
+> AFH | As the center of propeller thrust moves to the right, a left turning yawing moment moves the nose of the airplane to the left
+? P-factor causes an airplane to yaw to the left
+= when at high angles of attack
+- when at low angles of attack
+- when at high airspeeds
+- only while gliding
+* PA.I.F.K3 | What turns an airplane
+In a banked turn, lift divides into vertical and horizontal components. The horizontal component of lift provides the force that turns the airplane.
+> AFH | when banking an airplane for a level turn, the total lift divides into vertical and horizontal components of lift
+> AFH | the horizontal component of lift provides the necessary force to turn the airplane
+? What force makes an airplane turn?
+= The horizontal component of lift
+- The vertical component of lift
+- The rudder's side force
+- Centrifugal force
+* PA.VII.D.K2 | Spins
+A spin is an aggravated stall condition that may result after a stall occurs. At least one wing is stalled in every spin.
+> AFH | A spin is an aggravated stall condition that may result after a stall occurs
+> AFH | In all spins at least one of the wings is stalled
+> AFH | A spin occurs when at least one of the airplane’s wings exceed the critical AOA (stall) with a sideslip or yaw acting on the airplane at, or beyond, the actual stall
+? In what condition must an airplane be placed in order to spin?
+= Stalled, with sideslip or yaw acting on it
+- In a steep diving spiral
+- Partially stalled in coordinated flight
+- At a speed above maneuvering speed
+* PA.I.F.K2e | Load factor limits
+Normal category airplanes have limit load factors of 3.8 to -1.52. Utility is 4.4 to -1.76 and acrobatic 6.0 to -3.00.
+> PHAK | CATEGORY Normal1 Utility (mild acrobatics, including spins) Acrobatic LIMIT LOAD FACTOR 3.8 to –1.52 4.4 to –1.76 6.0 to –3.00
+? What is the positive limit load factor for a normal category airplane?
+= 3.8 Gs
+- 2.0 Gs
+- 4.4 Gs
+- 6.0 Gs
+
+## systems | Aircraft systems | Controls, engine, fuel, ignition, electrical
+* PA.I.G.K1a | Adverse yaw
+The downward deflected aileron makes more lift, and more drag. That differential drag yaws the airplane; it is more pronounced at low airspeeds. The rudder offsets it.
+> PHAK | Since the downward deflected aileron produces more lift as evidenced by the wing raising, it also produces more drag
+> PHAK | Adverse yaw becomes more pronounced at low airspeeds
+> AFH | The pilot uses the rudder to offset any adverse yaw
+? Which flight control is used to offset adverse yaw?
+= Rudder
+- Elevator
+- Flaps
+- Aileron trim
+* PA.I.G.K1b | Flaps
+Flaps increase both lift and induced drag for any given angle of attack. They may be extended to allow a low landing speed and retracted for high cruising speed.
+> PHAK | increase both lift and induced drag for any given AOA
+> PHAK | Flaps allow a compromise between high cruising speed and low landing speed
+? For any given angle of attack, extending trailing edge flaps
+= increases both lift and induced drag
+- increases lift and decreases induced drag
+- decreases both lift and induced drag
+- decreases lift and increases induced drag
+* PA.I.G.K1c | Carburetor ice: when
+Most likely when temperatures are below 70 °F (21 °C) and relative humidity is above 80 percent. It comes from the cooling of fuel vaporization and the pressure drop in the venturi, so it can occur even on warm days.
+> PHAK | Carburetor ice is most likely to occur when temperatures are below 70 degrees Fahrenheit (°F) or 21 degrees Celsius (°C) and the relative humidity is above 80 percent
+> PHAK | Carburetor ice occurs due to the effect of fuel vaporization and the decrease in air pressure in the venturi, which causes a sharp temperature drop in the carburetor
+? Carburetor ice is most likely when the temperature is below 70 °F and relative humidity is
+= above 80 percent
+- below 20 percent
+- about 40 percent
+- exactly 50 percent
+* PA.I.G.K2 | Carburetor ice: signs
+With a fixed-pitch propeller the first indication is a loss of rpm, which may be followed by engine roughness. With a constant-speed propeller it is usually a drop in manifold pressure with no change in rpm.
+> PHAK | The first indication of carburetor icing in an aircraft with a fixed-pitch propeller is a decrease in engine rpm, which may be followed by engine roughness
+> PHAK | carburetor icing is usually indicated by a decrease in manifold pressure, but no reduction in rpm
+? With a fixed-pitch propeller, the first indication of carburetor ice is
+= loss of rpm
+- a drop in oil temperature
+- a rise in manifold pressure
+- a rise in oil pressure
+* PA.I.G.K2 | Carburetor heat
+Heated air is less dense, so carburetor heat decreases engine power, sometimes by up to 15 percent, and enriches the mixture. If ice is present with a fixed-pitch propeller, rpm drops and then gradually rises as the ice melts.
+> PHAK | The use of carburetor heat causes a decrease in engine power, sometimes up to 15 percent, because the heated air is less dense than the outside air that had been entering the engine
+> PHAK | When ice is present in an aircraft with a fixed-pitch propeller and carburetor heat is being used, there is a decrease in rpm, followed by a gradual increase in rpm as the ice melts
+> PHAK | This enriches the mixture
+? Applying carburetor heat will
+= decrease engine power
+- increase engine power
+- have no effect on power
+- lean the mixture
+? With ice present and a fixed-pitch propeller, applying carburetor heat produces
+= a decrease in rpm, then a gradual increase
+- an immediate, permanent increase in rpm
+- no change in rpm
+- a decrease in rpm with no recovery
+* PA.I.G.K1c | Leaning the mixture
+Air density decreases with altitude. Leaning decreases fuel flow to compensate and keep the correct fuel-air mixture. When descending, enrich the mixture or it may become too lean.
+> PHAK | Leaning the mixture decreases fuel flow, which compensates for the decreased air density at high altitude
+> PHAK | During a descent from high altitude, the fuel-air mixture must be enriched, or it may become too lean
+? The basic purpose of leaning the mixture at altitude is to
+= decrease fuel flow to compensate for decreased air density
+- increase fuel flow to compensate for decreased air density
+- cool the engine at high altitude
+- prevent carburetor ice
+? A pilot who descends from high altitude without adjusting the mixture risks
+= an excessively lean mixture
+- an excessively rich mixture
+- carburetor ice in every case
+- fouled spark plugs from excess fuel
+* PA.I.G.K2 | Detonation
+Detonation is an uncontrolled, explosive ignition of the fuel-air mixture within the cylinder. Causes include fuel of a lower grade than specified, high manifold pressure with low rpm, and high power with an excessively lean mixture.
+> PHAK | Detonation is an uncontrolled, explosive ignition of the fuel-air mixture within the cylinder
+> PHAK | Use of a lower fuel grade than that specified by the aircraft manufacturer • Operation of the engine with extremely high manifold pressures in conjunction with low rpm • Operation of the engine at high power settings with an excessively lean mixture
+? Detonation occurs in a reciprocating engine when
+= the fuel-air mixture ignites explosively and uncontrolled in the cylinder
+- the spark plugs receive an electrical jolt from a wiring short
+- hot spots ignite the mixture before the normal spark
+- the exhaust valve sticks open
+? Using a lower fuel grade than specified may cause
+= detonation
+- lower cylinder temperatures
+- a richer mixture
+- higher oil pressure
+* PA.I.G.K2 | Preignition
+Preignition is when the fuel-air mixture ignites before the engine's normal ignition event, usually from a residual hot spot in the combustion chamber.
+> PHAK | Preignition occurs when the fuel-air mixture ignites prior to the engine’s normal ignition event
+? Ignition of the fuel-air mixture before the normal ignition event is called
+= preignition
+- detonation
+- combustion
+- backfire
+* PA.I.G.K1e | Fuel grade
+Use the proper grade. If it is not available, use the next higher grade as a substitute, never a lower one.
+> PHAK | If the proper grade of fuel is not available, use the next higher grade as a substitute
+? If the recommended fuel grade is not available, what may be substituted?
+= The next higher grade of aviation gasoline
+- The next lower grade of aviation gasoline
+- Automotive gasoline of the same octane
+- Jet fuel mixed with aviation gasoline
+* PA.II.A.K3b | Water in the fuel
+Fill the tanks after the last flight of the day to prevent moisture condensation in the tank. Drain and check fuel samples for water and contaminants before flight.
+> PHAK | Fuel tanks should be filled after each flight or after the last flight of the day to prevent moisture condensation within the tank
+> PHAK | Fuel samples should be drained and checked visually for water and contaminants
+? Filling the fuel tanks after the last flight of the day is good practice because it
+= prevents moisture condensation within the tanks
+- keeps the fuel pump primed
+- forces water to the top of the tank
+- lowers the fuel's freezing point
+* PA.I.G.K1c | Dual magnetos
+Magnetos make electrical current completely independent of the aircraft's electrical system. Dual ignition (two magnetos, separate wires and spark plugs) increases reliability.
+> PHAK | A magneto uses a permanent magnet to generate an electrical current completely independent of the aircraft’s electrical system
+> PHAK | to increase reliability of the ignition system
+> PHAK | Most standard certificated aircraft incorporate a dual ignition system with two individual magnetos
+? If the alternator and battery both fail in flight, a typical magneto-ignition engine will
+= continue to run, because magnetos are independent of the electrical system
+- stop immediately
+- run for about 30 minutes on battery reserve
+- lose one half of its power
+* PA.II.F.K1a | Magneto check: no drop
+"No drop" in rpm during a magneto check is not normal, and in that instance the aircraft should not be flown.
+> PHAK | It should be noted that “no drop” in rpm is not normal, and in that instance, the aircraft should not be flown
+? During the magneto check there is no drop in rpm on either magneto. This means
+= something is abnormal and the aircraft should not be flown
+- both magnetos are in perfect condition
+- the mixture is set correctly
+- the engine is fully warmed up
+* PA.I.G.K1c | Constant-speed propellers
+Pitch is varied automatically by a governor to hold a constant rpm. The throttle controls power output, shown on the manifold pressure gauge. For any given rpm there is a manifold pressure that should not be exceeded, so increase rpm before manifold pressure, and reduce manifold pressure before rpm.
+> PHAK | whose pitch is automatically varied in flight by a governor maintaining constant rpm despite varying air loads
+> PHAK | For any given rpm, there is a manifold pressure that should not be exceeded
+> PHAK | When power settings are being decreased, reduce manifold pressure before reducing rpm
+> PHAK | When power settings are being increased, reverse the order—increase rpm first, then manifold pressure
+? On an engine with a constant-speed propeller, you should avoid
+= high manifold pressure with low rpm
+- low manifold pressure with high rpm
+- any reduction in manifold pressure during cruise
+- setting the propeller to high rpm for takeoff
+? When increasing power with a constant-speed propeller, you should
+= increase rpm first, then manifold pressure
+- increase manifold pressure first, then rpm
+- reduce rpm first, then increase manifold pressure
+- increase manifold pressure only and leave rpm low
+* PA.I.G.K1e | Oil's job
+Engine oil lubricates, cools the engine by reducing friction and removing heat from the cylinders, seals the cylinder walls and pistons, and carries away contaminants.
+> PHAK | Lubrication of the engine’s moving parts
+> PHAK | Cooling of the engine by reducing friction
+> PHAK | Removing heat from the cylinders
+? Besides lubricating, engine oil
+= cools the engine by reducing friction and removing heat from the cylinders
+- raises the octane of the fuel
+- generates vacuum for the gyros
+- insulates the magnetos
+* PA.I.G.K2 | High engine temperature
+High engine temperatures can be decreased by increasing the airspeed and/or reducing the power. Running hotter than designed can cause loss of power, excessive oil consumption and detonation.
+> PHAK | High engine temperatures can be decreased by increasing the airspeed and/or reducing the power
+> PHAK | Operating the engine at higher than its designed temperature can cause loss of power, excessive oil consumption, and detonation
+? What action can help cool an engine that is overheating during a climb?
+= Increase airspeed and/or reduce power
+- Reduce airspeed and increase power
+- Lean the mixture further
+- Close the cowl flaps
+* PA.IX.C.K2a | Ammeter
+A plus-side needle shows the battery charging. A minus-side needle means more current is being drawn from the battery than is being replaced.
+> PHAK | When the pointer of the ammeter is on the plus side, it shows the charging rate of the battery
+> PHAK | A minus indication means more current is being drawn from the battery than is being replaced
+? In flight the ammeter shows a steady minus (discharge) indication. This means
+= more current is being drawn from the battery than is being replaced
+- the battery is being charged normally
+- the magnetos are failing
+- the voltage regulator is overcharging the battery
+
+## instruments | Flight instruments | Pitot-static, gyros, altimetry, compass errors
+* PA.I.G.K1h | Which instruments use what
+The airspeed indicator uses pitot and static pressure. The altimeter and vertical speed indicator use static pressure only. So a blocked pitot tube affects only the airspeed indicator, and a blocked static port affects all three.
+> PHAK | The two remaining instruments (altimeter and VSI) utilize only the static pressure that is derived from the static port
+> PHAK | A blocked pitot tube affects the accuracy of the ASI, but a blockage of the static port not only affects the ASI, but also causes errors in the altimeter and VSI
+? If the pitot tube becomes clogged, which instrument is affected?
+= The airspeed indicator only
+- The altimeter only
+- The vertical speed indicator only
+- The altimeter, vertical speed indicator, and airspeed indicator
+? If the outside static vents become clogged, which instruments are affected?
+= The altimeter, airspeed indicator, and vertical speed indicator
+- The altimeter only
+- The airspeed indicator only
+- The airspeed indicator and altimeter, but not the vertical speed indicator
+* PA.IX.C.K2c | Pitot and drain both blocked
+If both the pitot opening and the drain hole clog, pressure is trapped. Then climbing makes the airspeed indicator read higher and descending makes it read lower, like an altimeter.
+> PHAK | If both the pitot tube opening and the drain hole should become clogged simultaneously, then the pressure in the pitot tube is trapped
+> PHAK | if the aircraft were to climb, the static pressure would decrease allowing the diaphragm to expand, thereby showing an indication of greater airspeed
+? With both the pitot tube opening and drain hole blocked, a climb will make the airspeed indicator
+= show an increase in airspeed
+- show a decrease in airspeed
+- drop to zero
+- freeze at the last value
+* PA.IX.C.K2c | Alternate static source
+Pressure inside the flight deck is lower than outside. With the alternate static source open, the altimeter reads slightly high, the airspeed indicator reads greater than actual, and the VSI momentarily shows a climb and then stabilizes.
+> PHAK | the air pressure inside the flight deck is lower than the exterior pressure
+> PHAK | The altimeter indicates a slightly higher altitude than actual
+> PHAK | The ASI indicates an airspeed greater than the actual airspeed
+> PHAK | The VSI shows a momentary climb and then stabilizes if the altitude is held constant
+? When a cabin alternate static source is used, the altimeter will usually indicate
+= slightly higher than actual altitude
+- slightly lower than actual altitude
+- zero
+- pressure altitude
+* PA.I.F.K1 | Airspeed indicator color codes
+White arc: flap operating range. Its lower limit is VS0 (stall, landing configuration) and its upper limit is VFE. Green arc: normal operating range, from VS1 to VNO. Yellow arc: caution, only in smooth air. Red line: VNE, never exceed.
+> PHAK | Lower limit of white arc (VS0)—the stalling speed or the minimum steady flight speed in the landing configuration
+> PHAK | Upper limit of the white arc (VFE)—the maximum speed with the flaps extended
+> PHAK | White arc—commonly referred to as the flap operating range
+> PHAK | Green arc—the normal operating range of the aircraft
+> PHAK | Lower limit of green arc (VS1)
+> PHAK | the normal operating speed range, with the upper end at VN0
+> PHAK | Yellow arc—caution range. Fly within this range only in smooth air
+> PHAK | Red line (VNE)—never exceed speed
+? What does the lower limit of the white arc represent?
+= VS0, stall speed in the landing configuration
+- VS1, stall speed in a specified configuration
+- VFE, maximum flap extended speed
+- VNO, maximum structural cruising speed
+? What does the red line on the airspeed indicator represent?
+= Never-exceed speed
+- Maneuvering speed
+- Maximum flap extended speed
+- Turbulent air penetration speed
+? Flight in the yellow arc of the airspeed indicator should be made only
+= in smooth air
+- with flaps extended
+- in light turbulence or less
+- during a climb
+* PA.I.G.K1h | V-speeds not on the dial
+VA, the design maneuvering speed, is not marked on the airspeed indicator; look in the AFM/POH or on a placard.
+> PHAK | This speed is called the “design maneuvering speed” (VA)
+> PHAK | Design maneuvering speed (VA)
+? Which important airspeed limitation is not color coded on the airspeed indicator?
+= Maneuvering speed
+- Never-exceed speed
+- Maximum flaps extended speed
+- Maximum structural cruising speed
+* PA.I.F.K1 | VX and VY
+VX (best angle) gains the most altitude in a given distance. VY (best rate) gains the most altitude in a given period of time.
+> PHAK | Best angle-of-climb speed (VX)—the airspeed at which an aircraft gains the greatest amount of altitude in a given distance
+> PHAK | Best rate-of-climb speed (VY)—the airspeed that provides the most altitude gain in a given period of time
+? Which speed gives the greatest gain in altitude over a given distance?
+= VX
+- VY
+- VA
+- VNO
+? After takeoff, which airspeed gains the most altitude in a given period of time?
+= VY
+- VX
+- VA
+- VFE
+* PA.VI.A.K5d | Types of altitude
+Indicated: read from the altimeter set to the current setting. True: vertical distance above sea level. Absolute: above the terrain (AGL). Pressure: indicated with 29.92 set. Density: pressure altitude corrected for nonstandard temperature.
+> PHAK | True altitude—the vertical distance of the aircraft above sea level
+> PHAK | Absolute altitude—the vertical distance of an aircraft above the terrain, or above ground level (AGL)
+> PHAK | Pressure altitude—the altitude indicated when the altimeter setting window (barometric scale) is adjusted to 29.92 "Hg
+> PHAK | Density altitude is pressure altitude corrected for nonstandard temperature
+? What is absolute altitude?
+= The vertical distance of the aircraft above the terrain
+- The altitude read directly from the altimeter
+- The vertical distance of the aircraft above sea level
+- The altitude with 29.92 set in the altimeter
+? What is density altitude?
+= Pressure altitude corrected for nonstandard temperature
+- The height above the standard datum plane
+- The altitude read directly from the altimeter
+- Pressure altitude corrected for wind
+* PA.I.G.K1h | Altimeter pressure errors
+1 inch of pressure is about 1,000 feet of altitude. Flying from high to low pressure without resetting the altimeter puts you lower than it indicates.
+> PHAK | Since 1 inch of pressure is equal to approximately 1,000 feet of altitude
+> PHAK | when the actual pressure is lower than what is set in the altimeter window, the actual altitude of the aircraft is lower than what is indicated on the altimeter
+? If an altimeter setting is changed from 29.15 to 29.85, the indicated altitude will
+= increase by about 700 feet
+! 29.85 - 29.15 = 0.70 inch. At 1,000 feet per inch that is 700 feet. A higher setting raises the indicated altitude.
+- decrease by about 700 feet
+- increase by about 70 feet
+- decrease by about 70 feet
+? A flight goes from high pressure into low pressure without resetting the altimeter. The altimeter will indicate
+= higher than the actual altitude above sea level
+- lower than the actual altitude above sea level
+- the actual altitude above sea level
+- pressure altitude
+* PA.I.G.K1h | Hot and cold altimeter errors
+When the air is warmer than standard, the aircraft is higher than the altimeter indicates. When it is colder, it is lower: "From hot to cold, look out below."
+> PHAK | “FROM HOT TO COLD, LOOK OUT BELOW.” When the air is warmer than standard, the aircraft is higher than the altimeter indicates
+? Under what condition is true altitude lower than indicated altitude?
+= In colder than standard air temperature
+- In warmer than standard air temperature
+- When density altitude is higher than indicated altitude
+- When the air is standard
+* PA.I.G.K1h | Turn coordinator
+The turn coordinator's gyro is canted, so it senses both rate of roll and rate of turn. Keep the ball centered to stay coordinated.
+> PHAK | The gimbal in the turn coordinator is canted; therefore, its gyro can sense both rate of roll and rate of turn
+> PHAK | Coordinated flight is maintained by keeping the ball centered
+? A turn coordinator provides an indication of
+= the rate of roll and the rate of turn
+- the angle of bank up to 30 degrees only
+- the attitude of the aircraft relative to the horizon
+- the magnetic heading of the aircraft
+* PA.I.G.K1h | Heading indicator
+Because of precession the heading indicator drifts. Check it about every 15 minutes and align it with the magnetic compass when required.
+> PHAK | It is important to check the indications frequently (approximately every 15 minutes) and reset the heading indicator to align it with the magnetic compass when required
+? How often should the heading indicator be checked against the magnetic compass?
+= About every 15 minutes
+- About every 5 hours
+- Once per flight
+- Only after steep turns
+* PA.VI.A.K2 | Compass turning errors
+Starting a turn from a northerly heading, the compass lags behind the turn. Starting from a southerly heading, it leads the turn.
+> PHAK | When starting a turn from a northerly heading, the compass lags behind the turn
+> PHAK | When starting a turn from a southerly heading, the compass leads the turn
+? A magnetic compass lags behind the turn when the turn is started from a heading of
+= north
+- south
+- east
+- west
+* PA.VI.A.K2 | Compass acceleration errors
+ANDS: Accelerate North, Decelerate South. On easterly or westerly headings, accelerating shows a turn toward north and decelerating shows a turn toward south.
+> PHAK | When accelerating on either an easterly or westerly heading, the error appears as a turn indication toward north
+> PHAK | When decelerating on either of these headings, the compass indicates a turn toward south
+? Accelerating on an easterly or westerly heading makes the magnetic compass indicate a turn toward
+= north
+- south
+- east
+- west
+
+## performance | Performance & loading | Density altitude, takeoff, landing, weight and balance
+* PA.I.F.K2a | Density altitude and performance
+As air density decreases (higher density altitude), performance decreases: the engine takes in less air, the propeller is less efficient, and thin air exerts less force on the airfoils.
+> PHAK | as air density decreases (higher density altitude), aircraft performance decreases
+> PHAK | Power because the engine takes in less air • Thrust because a propeller is less efficient in thin air • Lift because the thin air exerts less force on the airfoils
+? What effect does high density altitude have on aircraft performance?
+= It decreases performance
+- It increases performance
+- It affects only the engine, not the propeller or wing
+- It has no effect below 5,000 feet
+* PA.I.F.K2a | Humidity
+Water vapor is lighter than air, so moisture decreases air density. High humidity is one of the conditions that result in a high density altitude.
+> PHAK | Since water vapor is lighter than air, moisture decreases air density
+> PHAK | The conditions that result in a high density altitude are high elevations, low atmospheric pressures, high temperatures, high humidity, or some combination of these factors
+> PHAK | as air density decreases (higher density altitude), aircraft performance decreases
+? High humidity
+= decreases air density and aircraft performance
+- increases air density and aircraft performance
+- has no effect on air density
+- lowers density altitude
+* PA.I.F.K2d | Wind on takeoff
+A headwind of 10 percent of takeoff airspeed cuts takeoff distance by about 19 percent. A tailwind of 10 percent of takeoff airspeed increases it by about 21 percent.
+> PHAK | A headwind that is 10 percent of the takeoff airspeed reduces the takeoff distance approximately 19 percent
+> PHAK | a tailwind that is 10 percent of the takeoff airspeed increases the takeoff distance approximately 21 percent
+? A headwind equal to 10 percent of takeoff airspeed changes takeoff distance by about
+= a 19 percent reduction
+- a 5 percent reduction
+- a 10 percent reduction
+- a 50 percent reduction
+* PA.I.F.K2f | Weight on takeoff and landing
+A heavier gross weight gives a longer takeoff run and shallower climb, and a faster touchdown speed and longer landing roll.
+> PHAK | A heavier gross weight results in a longer takeoff run and shallower climb, and a faster touchdown speed and longer landing roll
+? A heavier gross weight results in
+= a longer takeoff run and a longer landing roll
+- a shorter takeoff run and a longer landing roll
+- a longer takeoff run and a slower touchdown speed
+- a steeper climb and a shorter landing roll
+* PA.I.F.K2f | Moment = weight × arm
+Moment is the weight of an item multiplied by its arm. The arm is the distance from the reference datum. CG is total moment divided by total weight.
+> PHAK | the product of the weight of an item multiplied by its arm
+> PHAK | the horizontal distance in inches from the reference datum line to the CG of an item
+> PHAK | To determine the CG, divide the total moment by the total weight
+? A 160-pound item is placed 40 inches aft of the datum. Its moment is
+= 6,400 pound-inches
+! Moment = weight x arm = 160 x 40 = 6,400.
+- 200 pound-inches
+- 4,000 pound-inches
+- 6,000 pound-inches
+? An airplane's total weight is 2,000 pounds and total moment is 180,000 pound-inches. The CG is located
+= 90 inches aft of the datum
+! CG = total moment / total weight = 180,000 / 2,000 = 90.
+- 80 inches aft of the datum
+- 100 inches aft of the datum
+- 36 inches aft of the datum
+* PA.I.F.K2f | Fuel and oil weights
+Standard weights: gasoline 6 lb per US gallon, Jet A 6.8, oil 7.5, water 8.35.
+> PHAK | Gasoline.................................................. 6 lb/US gal Jet A, Jet A-1........................................ 6.8 lb/US gal
+> PHAK | Oil..........................................................7.5 lb/US gal Water.................................................. 8.35 lb/US gal
+? How much does 50 gallons of aviation gasoline weigh, using the standard weight?
+= 300 pounds
+! 50 gallons x 6 pounds per gallon = 300 pounds.
+- 250 pounds
+- 340 pounds
+- 375 pounds
+* PA.I.F.K2f | Useful load
+Useful load is the weight of the pilot, copilot, passengers, baggage, usable fuel and drainable oil: basic empty weight subtracted from maximum allowable gross weight.
+> PHAK | the weight of the pilot, copilot, passengers, baggage, usable fuel, and drainable oil
+> PHAK | It is the basic empty weight subtracted from the maximum allowable gross weight
+? An airplane has a maximum gross weight of 2,400 pounds and a basic empty weight of 1,500 pounds. Its useful load is
+= 900 pounds
+! Maximum gross weight - basic empty weight = 2,400 - 1,500 = 900.
+- 1,500 pounds
+- 2,400 pounds
+- 3,900 pounds
+* PA.I.F.K2d | Dynamic hydroplaning
+The minimum hydroplaning speed in knots is nine times the square root of the main tire pressure in psi. Braking can be completely lost.
+> PHAK | the minimum hydroplaning speed is determined by multiplying the square root of the main gear tire pressure in psi by nine
+> PHAK | if the main gear tire pressure is at 36 psi, the aircraft would begin hydroplaning at 54 knots
+> PHAK | The ability to brake can be completely lost when the tires are hydroplaning
+? With a main tire pressure of 36 psi, dynamic hydroplaning may begin at about
+= 54 knots
+! 9 x the square root of 36 = 9 x 6 = 54 knots.
+- 36 knots
+- 45 knots
+- 72 knots
+* PA.I.F.K2d | Runway slope
+A positive gradient means the runway height increases. An upsloping runway impedes acceleration and gives a longer ground run at takeoff.
+> PHAK | A positive gradient indicates the runway height increases, and a negative gradient indicates the runway decreases in height
+> PHAK | An upsloping runway impedes acceleration and results in a longer ground run during takeoff
+? What effect does an uphill runway slope have on takeoff performance?
+= It increases takeoff distance
+- It decreases takeoff distance
+- It decreases takeoff speed
+- It has no effect
+* PA.I.F.K1 | Range vs endurance
+Range is about flying distance, endurance about flying time.
+> PHAK | Range involves consideration of flying distance, while endurance involves consideration of flying time
+? A pilot who wants to stay airborne as long as possible is concerned with
+= endurance
+- range
+- absolute ceiling
+- specific range

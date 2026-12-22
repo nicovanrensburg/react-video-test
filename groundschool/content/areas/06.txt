@@ -1,0 +1,803 @@
+## aeromedical | Aeromedical factors | Hypoxia, illusions, fatigue, vision, scanning
+* PA.I.H.K1a | Hypoxia
+Hypoxia means "reduced oxygen" or "not enough oxygen". Hypoxic hypoxia is insufficient oxygen available to the body as a whole, such as from the reduced partial pressure of oxygen at high altitude.
+> PHAK | Hypoxia means “reduced oxygen” or “not enough oxygen.”
+> PHAK | Hypoxic hypoxia is a result of insufficient oxygen available to the body as a whole
+> PHAK | the reduction in partial pressure of oxygen at high altitude is an appropriate example for pilots
+? Which describes a state of oxygen deficiency in the body?
+= Hypoxia
+- Hyperventilation
+- Hypoglycemia
+- Barotitis
+? Hypoxia caused by the reduced partial pressure of oxygen at high altitude is called
+= hypoxic hypoxia
+- hypemic hypoxia
+- stagnant hypoxia
+- histotoxic hypoxia
+* PA.I.H.K1a | Hypoxia symptoms
+The first symptoms can include euphoria and a carefree feeling, which is part of the danger. Others include blue fingernails and lips (cyanosis), headache, impaired judgment, visual impairment and drowsiness.
+> PHAK | The first symptoms of hypoxia can include euphoria and a carefree feeling
+> PHAK | Cyanosis (blue fingernails and lips) • Headache • Decreased response to stimuli and increased reaction time • Impaired judgment • Euphoria • Visual impairment • Drowsiness
+? What can be among the first symptoms of hypoxia?
+= Euphoria and a carefree feeling
+- Sharp ear pain
+- Increased alertness and coordination
+- Fever and chills
+* PA.I.H.K1a | Hypoxia by altitude
+Night vision deteriorates at a cabin pressure altitude as low as 5,000 feet. Other significant effects usually do not occur in a normal healthy pilot below 12,000 feet.
+> AIM 8-1-2 | Although a deterioration in night vision occurs at a cabin pressure altitude as low as 5,000 feet, other significant effects of altitude hypoxia usually do not occur in the normal healthy pilot below 12,000 feet
+? Hypoxia can cause a deterioration in night vision at a cabin pressure altitude as low as
+= 5,000 feet
+- 8,000 feet
+- 10,000 feet
+- 12,500 feet
+* PA.I.H.K3 | Alcohol and hypoxia
+Alcohol and drugs can stop cells from using oxygen effectively (histotoxic hypoxia). One ounce of alcohol can equate to an additional 2,000 feet of physiological altitude.
+> PHAK | The inability of the cells to effectively use oxygen is defined as histotoxic hypoxia
+> PHAK | Research has shown that drinking one ounce of alcohol can equate to an additional 2,000 feet of physiological altitude
+? According to the Pilot's Handbook, one ounce of alcohol can equate to how much additional physiological altitude?
+= 2,000 feet
+- 200 feet
+- 5,000 feet
+- 10,000 feet
+? The inability of the cells to effectively use oxygen, which can be caused by alcohol, is
+= histotoxic hypoxia
+- stagnant hypoxia
+- hypoxic hypoxia
+- hyperventilation
+* PA.I.H.K1b | Hyperventilation
+Hyperventilation is breathing too fast and deep, leading to abnormal loss of carbon dioxide from the blood. A stressful situation can bring it on without the pilot noticing.
+> PHAK | Hyperventilation is the excessive rate and depth of respiration leading to abnormal loss of carbon dioxide from the blood
+> PHAK | Pilots encountering an unexpected stressful situation may subconsciously increase their breathing rate
+? Rapid or extra deep breathing that causes an abnormal loss of carbon dioxide is called
+= hyperventilation
+- hypoxia
+- carbon monoxide poisoning
+- decompression sickness
+? Which situation is most likely to lead a pilot to hyperventilate?
+= An unexpected stressful situation
+- A long flight at low altitude in smooth air
+- Excessive consumption of alcohol
+- Drinking too much water
+* PA.I.H.K1b | Overcoming hyperventilation
+Breathing normally is the best prevention and the best cure. Slowing the breathing rate, breathing into a paper bag or talking aloud all help.
+> PHAK | Breathing normally is both the best prevention and the best cure for hyperventilation. In addition to slowing the breathing rate, breathing into a paper bag or talking aloud helps to overcome hyperventilation
+? To overcome the symptoms of hyperventilation, a pilot should
+= slow the breathing rate, breathe into a paper bag, or talk aloud
+- swallow or yawn
+- increase the breathing rate
+- close the eyes and rest
+* PA.I.H.K1c | Ear block
+The Eustachian tube equalizes pressure in the middle ear. During descent the outside pressure rises and the eardrum bulges inward. To clear it, pinch the nostrils shut, close the mouth and blow slowly and gently. Flying with a cold, ear infection or sore throat can make equalizing impossible.
+> PHAK | pinch the nostrils shut, close the mouth and lips, and blow slowly and gently into the mouth and nose
+> PHAK | This results in the higher outside pressure causing the eardrum to bulge inward
+> PHAK | It may not be possible to equalize the pressure in the ears if a pilot has a cold, an ear infection, or sore throat
+? To relieve ear pressure during a descent, the Pilot's Handbook describes
+= pinching the nostrils, closing the mouth, and blowing slowly and gently
+- breathing rapidly through the mouth
+- descending faster to get below the pressure change
+- holding the breath until landing
+* PA.I.H.K1d | Preventing spatial disorientation
+Spatial disorientation from illusions can be prevented only by visual reference to reliable, fixed points on the ground or to flight instruments.
+> AIM 8-1-5 | Spatial disorientation from these illusions can be prevented only by visual reference to reliable, fixed points on the ground or to flight instruments
+? Without outside visual references, how can a pilot prevent spatial disorientation?
+= By reference to the flight instruments
+- By trusting the feel of the airplane
+- By leaning in the direction of the turn
+- By rapid head movements to reset the inner ear
+* PA.I.H.K1d | The leans
+The leans is the most common illusion during flight. A gradual, prolonged turn goes unnoticed, and after a sudden return to level flight it feels as if the aircraft is banking in the opposite direction.
+> PHAK | is the most common illusion during flight and is caused by a sudden return to level flight following a gradual and prolonged turn that went unnoticed by the pilot
+> PHAK | Leveling the wings after such a turn may cause an illusion that the aircraft is banking in the opposite direction
+? After a gradual turn the pilot did not notice, leveling the wings makes it feel as if the aircraft is banking the opposite way. This illusion is
+= the leans
+- autokinesis
+- the inversion illusion
+- the elevator illusion
+* PA.I.H.K1d | Somatogravic illusion
+A rapid acceleration, such as during takeoff, can create the illusion of being nose-up. The danger is that the pilot pushes the aircraft into a nose-low or dive attitude.
+> PHAK | A rapid acceleration, such as experienced during takeoff, stimulates the otolith organs in the same way as tilting the head backwards
+> PHAK | The disoriented pilot may push the aircraft into a nose-low or dive attitude
+? A rapid acceleration during takeoff can create the illusion of being in a
+= nose-up attitude
+- nose-low attitude
+- left bank
+- spin
+* PA.I.H.K1d | Coriolis illusion
+In a long constant-rate turn, an abrupt head movement can create the illusion of rotating on an entirely different axis. Avoid sudden, extreme head movements, particularly in prolonged turns under IFR conditions.
+> AIM 8-1-5 | An abrupt head movement in a prolonged constant-rate turn that has ceased stimulating the motion sensing system can create the illusion of rotation or movement in an entirely different axis
+> AIM 8-1-5 | may be prevented by not making sudden, extreme head movements
+? The Coriolis illusion can be prevented by avoiding
+= sudden, extreme head movements
+- turns to the left
+- the use of flight instruments
+- slow, coordinated climbs
+* PA.I.H.K1e | Motion sickness
+Motion sickness comes from the brain receiving conflicting messages about the state of the body. Open fresh air vents, focus on objects outside the airplane and avoid unnecessary head movements.
+> PHAK | is caused by the brain receiving conflicting messages about the state of the body
+> PHAK | opening fresh air vents, focusing on objects outside the airplane, and avoiding unnecessary head movements may help alleviate some of the discomfort
+? Which action may help relieve motion sickness?
+= Opening fresh air vents and focusing on objects outside the airplane
+- Reading a chart to distract yourself
+- Moving the head from side to side
+- Closing the vents and turning on the heater
+* PA.I.H.K1f | Carbon monoxide
+Carbon monoxide is colorless and odorless. It attaches to hemoglobin about 200 times more easily than oxygen, so the blood cannot carry oxygen (hypemic hypoxia). It may be present in dangerous amounts even with no exhaust odor.
+> PHAK | CO is a colorless and odorless gas produced by all internal combustion engines
+> PHAK | about 200 times more easily than oxygen, CO prevents the hemoglobin from carrying oxygen to the cells, resulting in hypemic hypoxia
+> PHAK | CO may be present in dangerous amounts even if no exhaust odor is detected
+? Carbon monoxide poisoning produces which type of hypoxia?
+= Hypemic
+- Hypoxic
+- Stagnant
+- Histotoxic
+? Large accumulations of carbon monoxide in the body prevent
+= hemoglobin from carrying oxygen to the cells
+- the lungs from expanding
+- the ears from equalizing
+- the body from losing carbon dioxide
+* PA.I.H.K1f | If you suspect carbon monoxide
+Turn off the heater, open fresh air vents and windows, and use supplemental oxygen if available. Effects include headache, blurred vision, dizziness and drowsiness.
+> PHAK | immediate corrective action should be taken including turning off the heater, opening fresh air vents and windows, and using supplemental oxygen, if available
+> PHAK | Some effects of CO poisoning are headache, blurred vision, dizziness, drowsiness, and/or loss of muscle power
+? You smell exhaust in the cabin and develop a headache with the heater on. You should
+= turn off the heater and open fresh air vents and windows
+- turn the heater up to increase cabin airflow
+- close all vents to keep fumes out
+- climb to a higher altitude
+* PA.I.H.K1h | Fatigue
+Fatigue degrades attention and concentration, impairs coordination and reduces the ability to communicate. Acute fatigue is short term. Rest and 8 hours of sound sleep ordinarily cure it.
+> PHAK | Some of the effects of fatigue include degradation of attention and concentration, impaired coordination, and decreased ability to communicate
+> PHAK | Rest after exertion and 8 hours of sound sleep ordinarily cures this condition
+? What ordinarily cures acute fatigue?
+= Rest and 8 hours of sound sleep
+- Coffee and a light meal
+- Supplemental oxygen
+- 30 minutes of exercise
+* PA.I.H.K1i | Dehydration
+Carry an ample supply of water and drink at frequent intervals on any long flight, whether thirsty or not.
+> PHAK | it is recommended that an ample supply of water be carried and used at frequent intervals on any long flight, whether thirsty or not
+? To prevent dehydration on a long flight, a pilot should drink water
+= at frequent intervals, whether thirsty or not
+- only when thirsty
+- only before takeoff
+- only above 10,000 feet
+* PA.I.H.K1l | Flying after scuba diving
+Up to 8,000 feet: wait at least 12 hours after a dive that did not require a controlled ascent, and at least 24 hours after one that did. Above 8,000 feet: wait at least 24 hours after any scuba dive.
+> AIM 8-1-2 | The recommended wait time before going to flight altitudes up to 8,000 feet is at least 12 hours after diving that did not require a controlled ascent (i.e., non-decompression stop diving), and at least 24 hours after diving that required a controlled ascent
+> AIM 8-1-2 | The recommended wait time before going to flight altitudes above 8,000 feet is at least 24 hours after any SCUBA dive
+? What is the recommended wait before flying up to 8,000 feet after scuba diving that did not require a controlled ascent?
+= At least 12 hours
+- At least 4 hours
+- At least 6 hours
+- At least 48 hours
+? What is the recommended wait before flying above 8,000 feet after any scuba dive?
+= At least 24 hours
+- At least 8 hours
+- At least 12 hours
+- At least 72 hours
+* PA.I.H.K3 | Medication
+Prescribed and over-the-counter medications can both seriously degrade performance. Drugs with no apparent side effects on the ground can create serious problems at even relatively low altitudes.
+> AIM 8-1-1 | Pilot performance can be seriously degraded by both prescribed and over-the-counter medications, as well as by the medical conditions for which they are taken
+> PHAK | Drugs that cause no apparent side effects on the ground can create serious problems at even relatively low altitudes
+? A medication that causes no apparent side effects on the ground
+= can create serious problems at even relatively low altitudes
+- is safe at all altitudes
+- is safe if it is sold over the counter
+- can affect a pilot only above 18,000 feet
+* PA.I.H.K1k | Runway width illusion
+A narrower-than-usual runway makes you feel higher than you are, leading to a lower approach. A wider-than-usual runway makes you feel lower, leading to a higher approach.
+> PHAK | A narrower-than-usual runway can create an illusion that the aircraft is higher than it actually is, leading to a lower approach
+> PHAK | A wider-than-usual runway can create an illusion that the aircraft is lower than it actually is, leading to a higher approach
+? A narrower-than-usual runway can create the illusion that the aircraft is
+= higher than it actually is, leading to a lower approach
+- lower than it actually is, leading to a higher approach
+- closer to the runway than it actually is
+- faster than it actually is
+* PA.I.H.K1k | Runway slope illusion
+An upsloping runway makes you feel higher than you are, leading to a lower approach. A downsloping runway does the opposite.
+> PHAK | An upsloping runway can create the illusion that the aircraft is higher than it actually is, leading to a lower approach
+> PHAK | A downsloping runway can create the illusion that the aircraft is lower than it actually is, leading to a higher approach
+? An upsloping runway can lead an unwary pilot to fly
+= a lower approach than normal
+- a higher approach than normal
+- a faster approach than normal
+- a normal approach, because slope has no effect
+* PA.III.B.R1 | Scanning for traffic by day
+Use a series of short, regularly spaced eye movements. Each should not exceed 10 degrees, and each area should be observed for at least 1 second.
+> AIM 8-1-6 | effective scanning is accomplished with a series of short, regularly spaced eye movements that bring successive areas of the sky into the central visual field
+> AIM 8-1-6 | Each movement should not exceed 10 degrees, and each area should be observed for at least 1 second to enable detection
+? What is the most effective way to scan for traffic during the day?
+= Short, regularly spaced eye movements of no more than 10 degrees, at least 1 second each
+- One continuous sweep of the horizon
+- Concentrating only on the 3 and 9 o'clock positions
+- Off-center viewing of the darkest part of the sky
+* PA.III.B.R1 | Spotting a collision course
+Any aircraft that appears to have no relative motion and stays in one scan quadrant is likely on a collision course. If it shows no lateral or vertical motion but grows in size, take evasive action.
+> AIM 8-1-8 | Any aircraft that appears to have no relative motion and stays in one scan quadrant is likely to be on a collision course
+> AIM 8-1-8 | if a target shows no lateral or vertical motion, but increases in size, take evasive action
+? How can you tell if another aircraft is likely on a collision course with you?
+= It appears to have no relative motion
+- Its nose is pointed directly at you
+- It appears to move quickly across the windshield
+- It is below the horizon
+
+## adm | Aeronautical decision-making | Hazardous attitudes, risk management, human factors
+* PA.I.H.K4 | What ADM is
+Aeronautical decision-making is a systematic approach to risk assessment and stress management. About 80 percent of all aviation accidents are estimated to be related to human factors.
+> PHAK | ADM is a systematic approach to risk assessment and stress management
+> PHAK | It is estimated that approximately 80 percent of all aviation accidents are related to human factors
+? Approximately what percentage of all aviation accidents are estimated to be related to human factors?
+= 80 percent
+- 20 percent
+- 40 percent
+- 60 percent
+* PA.I.H.R2 | The five hazardous attitudes
+Anti-authority, impulsivity, invulnerability, macho and resignation. Recognizing the thought is the first step. Then label it hazardous and state its antidote.
+> PHAK | anti-authority, impulsivity, invulnerability, macho, and resignation
+> PHAK | Recognition of hazardous thoughts is the first step toward neutralizing them
+> PHAK | the pilot should label it as hazardous, then state the corresponding antidote
+? What is the first step in neutralizing a hazardous attitude?
+= Recognizing the hazardous thought
+- Asking a passenger for advice
+- Making a rational judgment
+- Declaring an emergency
+? Which list names the five hazardous attitudes?
+= Anti-authority, impulsivity, invulnerability, macho, resignation
+- Fatigue, stress, illness, medication, alcohol
+- Plan, plane, pilot, passengers, programming
+- Anger, fear, boredom, pride, haste
+* PA.I.H.R2 | Anti-authority
+"Don't tell me." This attitude is found in people who do not like anyone telling them what to do. Antidote: follow the rules, they are usually right.
+> PHAK | Anti-authority: “Don’t tell me.”
+> PHAK | Follow the rules. They are usually right
+? "Follow the rules. They are usually right" is the antidote for which hazardous attitude?
+= Anti-authority
+- Macho
+- Impulsivity
+- Resignation
+* PA.I.H.R2 | Impulsivity
+"Do it quickly." The need to do something, anything, immediately. Antidote: not so fast, think first.
+> PHAK | This is the attitude of people who frequently feel the need to do something, anything, immediately
+> PHAK | Not so fast. Think first
+? A pilot feels the need to do something, anything, immediately. The antidote is
+= "Not so fast. Think first."
+- "Taking chances is foolish."
+- "It could happen to me."
+- "I'm not helpless. I can make a difference."
+* PA.I.H.R2 | Invulnerability
+"It won't happen to me." Antidote: it could happen to me.
+> PHAK | Invulnerability: “It won’t happen to me.”
+> PHAK | It could happen to me. Taking chances is foolish
+? "It won't happen to me" describes which hazardous attitude?
+= Invulnerability
+- Macho
+- Resignation
+- Anti-authority
+* PA.I.H.R2 | Macho
+"I can do it, I'll show them." Taking risks to impress others. Antidote: taking chances is foolish.
+> PHAK | Pilots with this type of attitude will try to prove themselves by taking risks in order to impress others
+> PHAK | It could happen to me. Taking chances is foolish
+? "Taking chances is foolish" is the antidote for which hazardous attitude?
+= Macho
+- Invulnerability
+- Impulsivity
+- Anti-authority
+* PA.I.H.R2 | Resignation
+"What's the use?" These pilots do not see themselves as able to make a great deal of difference. Antidote: I'm not helpless, I can make a difference.
+> PHAK | Pilots who think, “What’s the use?” do not see themselves as being able to make a great deal of difference in what happens to them
+> PHAK | I’m not helpless. I can make a difference
+? What is the antidote for a pilot with the hazardous attitude of resignation?
+= "I'm not helpless. I can make a difference."
+- "Follow the rules. They are usually right."
+- "Not so fast. Think first."
+- "Taking chances is foolish."
+* PA.I.H.R1 | IMSAFE
+IMSAFE is a checklist for personal readiness: Illness, Medication, Stress, Alcohol, Fatigue and Emotion.
+> PHAK | IMSAFE, which stands for Illness, Medication, Stress, Alcohol, Fatigue, and Emotion
+> PHAK | use the IMSAFE checklist to determine physical and mental readiness for flying
+? What does the IMSAFE checklist help a pilot determine?
+= Physical and mental readiness for flying
+- Airworthiness of the aircraft
+- Weather along the route
+- Weight and balance limits
+* PA.I.D.R4 | PAVE
+PAVE divides the risks of flight into four categories: Pilot in command, Aircraft, enVironment and External pressures.
+> PHAK | Pilotin-command (PIC), Aircraft, enVironment, and External pressures (PAVE)
+? In the PAVE checklist, the letter E stands for
+= external pressures
+- engine performance
+- emergency equipment
+- en route weather
+* PA.I.H.K4 | DECIDE
+DECIDE: Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, Evaluate the effects.
+> PHAK | DECIDE means to Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, and Evaluate the effects of the actions
+> PHAK | Problem detection is the first step in the decision-making process
+? What is the first step of the DECIDE model?
+= Detect
+- Decide
+- Determine
+- Delay
+* PA.I.H.K4 | The 5 Ps
+The 5 Ps are the Plan, the Plane, the Pilot, the Passengers and the Programming, checked at decision points such as preflight, pretakeoff, the midpoint of the flight and pre-descent.
+> PHAK | The 5 Ps consist of “the Plan, the Plane, the Pilot, the Passengers, and the Programming.”
+> PHAK | These decision points include preflight, pretakeoff, hourly or at the midpoint of the flight, pre-descent
+? Which is one of the 5 Ps of single-pilot resource management?
+= Programming
+- Propeller
+- Pressure
+- Procedures manual
+* PA.I.H.K4 | Risk matrix
+The most basic risk tool is the risk matrix. It assesses two items: the likelihood of an event and the consequence of that event.
+> PHAK | It assesses two items: the likelihood of an event occurring and the consequence of that event
+? A risk matrix assesses the likelihood of an event and
+= the consequence of that event
+- the cost of insurance
+- the pilot's total flight time
+- the time of day
+* PA.I.H.R3 | Situational awareness
+Situational awareness is the accurate perception and understanding of all the factors and conditions within the five fundamental risk elements: flight, pilot, aircraft, environment and type of operation.
+> PHAK | Situational awareness is the accurate perception and understanding of all the factors and conditions within the five fundamental risk elements (flight, pilot, aircraft, environment, and type of operation
+? The accurate perception and understanding of all factors affecting safety before, during and after a flight is called
+= situational awareness
+- risk management
+- task saturation
+- workload management
+* PA.I.D.R4 | Get-there-itis
+This disposition impairs judgment through fixation on the original goal or destination and disregard for alternatives.
+> PHAK | This disposition impairs pilot judgment through a fixation on the original goal or destination, combined with a disregard for any alternative course of action
+? A fixation on the original destination, combined with disregard for any alternative, is called
+= get-there-itis
+- scud running
+- peer pressure
+- task saturation
+* PA.I.H.K4 | Scud running and VFR into IMC
+Scud running is trying to keep visual contact with the terrain at low altitude while instrument conditions exist. Continuing VFR into instrument conditions may end in spatial disorientation or collision with the ground or obstacles.
+> PHAK | This occurs when a pilot tries to maintain visual contact with the terrain at low altitudes while instrument conditions exist
+> PHAK | Spatial disorientation or collision with ground/obstacles may occur when a pilot continues VFR into instrument conditions
+? Trying to maintain visual contact with the terrain at low altitude while instrument conditions exist is called
+= scud running
+- get-there-itis
+- special VFR
+- contour flying
+? What may result when a pilot continues VFR into instrument conditions?
+= Spatial disorientation or collision with ground or obstacles
+- Improved glide performance
+- An automatic IFR clearance
+- Only a minor delay
+* PA.I.H.S2 | Personal minimums
+Personal minimums are limits unique to an individual pilot's current level of experience and proficiency. What is legal is not always what is safe.
+> PHAK | These are limits unique to that individual pilot’s current level of experience and proficiency
+> PHAK | the difference between what is “legal” in terms of the regulations, and what is “smart” or “safe” in terms of pilot experience and proficiency
+? Personal minimums are based on
+= the individual pilot's current level of experience and proficiency
+- the minimums in 14 CFR part 91 only
+- the aircraft's maximum performance
+- the wishes of the passengers
+
+## maneuvers | Takeoffs, landings & maneuvers | Airplane Flying Handbook technique
+* PA.II.D.K4 | Taxiing in wind
+Quartering headwind: hold the upwind aileron up. Quartering tailwind: elevator down, upwind aileron down.
+> AFH | tends to be lifted by the wind unless the aileron control is held in that direction (upwind aileron UP)
+> AFH | When taxiing with a quartering tailwind, the elevator should be held in the DOWN position, and the upwind aileron, DOWN
+? When taxiing with a strong left quartering tailwind, the controls should be positioned with
+= the left aileron down and the elevator down
+- the left aileron up and the elevator neutral
+- the left aileron up and the elevator down
+- the left aileron down and the elevator up
+? When taxiing with a right quartering headwind, the right aileron should be
+= up
+- down
+- neutral
+- alternating up and down
+* PA.II.D.S5 | Taxi speed
+Taxi slowly enough that when the throttle is closed the airplane can be stopped promptly. Slow down before attempting a turn.
+> AFH | slow enough so when the throttle is closed, the airplane can be stopped promptly
+> AFH | the pilot should slow down before attempting a turn
+? A safe taxi speed is one at which
+= the airplane can be stopped promptly when the throttle is closed
+- the rudder is fully effective
+- the brakes are lightly applied at all times
+- the airplane keeps pace with other traffic
+* PA.II.C.K1 | Engine start
+Call "CLEAR" and wait for a response before engaging the starter. After start, monitor the oil pressure to make sure it is increasing toward the specified value.
+> AFH | the pilot should always call “CLEAR” out of the side window and wait for a response from anyone who may be nearby before engaging the starter
+> AFH | The oil pressure should be monitored after engine start to ensure that pressure is increasing toward the AFM/POH-specified value
+? Which instrument indication should be monitored right after engine start?
+= Oil pressure
+- Vertical speed
+- Heading
+- Manifold pressure only
+* PA.II.C.K1 | Hand propping
+Hand propping requires a team of two properly trained people. A person unfamiliar with the controls should never occupy the pilot's seat.
+> AFH | Hand propping requires a team of two properly trained people
+> AFH | a person unfamiliar with the controls should never occupy the pilot’s seat
+? When an engine must be started by hand propping, it is important that
+= a person familiar with the controls occupies the pilot's seat
+- the pilot stands well back and leans in to reach the blade
+- the brakes are released so the airplane can move
+- only one person is near the airplane
+* PA.IV.A.K1 | Crosswind takeoff
+Start the takeoff roll with full aileron pressure into the wind, and keep some aileron pressure throughout the roll.
+> AFH | the pilot should apply full aileron pressure into the wind while beginning the takeoff roll
+> AFH | the pilot needs to maintain some aileron pressure throughout the takeoff roll
+? At the beginning of a crosswind takeoff roll, the pilot should apply
+= full aileron pressure into the wind
+- full aileron pressure away from the wind
+- no aileron pressure until lift-off
+- full nose-up elevator only
+* PA.IV.C.K5 | Soft-field takeoff
+Transfer the airplane's weight from the wheels to the wings as rapidly as possible, with a relatively high angle of attack. Do not stop on the soft surface while lining up.
+> AFH | the pilot should transfer the support of the airplane’s weight as rapidly as possible from the wheels to the wings
+> AFH | stopping on a soft surface, such as mud or snow, might bog the airplane down
+? The goal of soft-field takeoff technique is to
+= transfer the airplane's weight from the wheels to the wings as rapidly as possible
+- reach maximum speed on the ground before rotating
+- keep the nosewheel firmly on the ground until VY
+- stop and run up to full power before the roll
+* PA.IV.C.K4 | Leaving ground effect too slowly
+In ground effect the airplane may seem able to take off below the recommended airspeed. As it climbs out of ground effect, initial climb performance will be much less, and it may be unable to climb out at all when heavy, hot or high.
+> AFH | Due to the reduced drag in ground effect, the airplane may seem to be able to take off below the recommended airspeed
+> AFH | the airplane may be able to lift off but will be unable to climb out of ground effect
+? Because of ground effect, an airplane may
+= lift off below the recommended airspeed but be unable to climb out of ground effect
+- need more runway than calculated in every case
+- stall at a higher speed near the ground than at altitude
+- climb better the slower it flies
+* PA.III.B.K2 | Entering the pattern
+Normally enter at a 45 degree angle to the downwind leg, headed toward a point abeam the midpoint of the runway.
+> AFH | The traffic pattern is normally entered at a 45° angle to the downwind leg, headed toward a point abeam the midpoint of the runway to be used for landing
+? The traffic pattern is normally entered
+= at a 45 degree angle to the downwind leg, abeam the midpoint of the runway
+- directly onto base leg
+- on a straight-in final from any distance
+- at a 90 degree angle to final
+* PA.IV.B.K1 | Stabilized approach
+A constant-angle glide path towards a predetermined point on the landing runway. The aiming point is the one that appears to be stationary.
+> AFH | A stabilized approach is one in which the pilot establishes and maintains a constant-angle glide path towards a predetermined point on the landing runway
+> AFH | To the pilot, the aiming point appears to be stationary
+? On a stabilized approach, the aiming point on the runway appears to
+= remain stationary
+- move toward you under the nose
+- move away from you
+- move from side to side
+* PA.IV.B.K1 | Do not stretch the approach
+If you are too low, add power and raise the nose. Raising the nose alone increases angle of attack and decays airspeed, leading to a high descent rate or a low altitude stall.
+> AFH | When the approach is too low, the pilot can add power and raise the nose
+> AFH | attempting to stretch the final approach by raising the pitch attitude alone is almost always a bad idea
+? On final approach you are too low. You should
+= add power and raise the nose
+- raise the nose without adding power
+- reduce power and lower the nose
+- retract the flaps immediately
+* PA.IV.M.K4 | Forward slip
+A forward slip dissipates altitude and increases descent rate without increasing airspeed.
+> AFH | A forward slip is used to dissipate altitude and increase descent rate without increasing airspeed
+> AFH | When a crosswind is present, the pilot should lower the upwind wing
+? The purpose of a forward slip on approach is to
+= lose altitude without increasing airspeed
+- increase airspeed without losing altitude
+- shorten the ground roll after touchdown
+- improve climb performance
+* PA.IV.B.K2 | Floating
+Excessive airspeed on final usually results in the airplane floating, which can use up the available runway.
+> AFH | If the airspeed on final approach is excessive, it usually results in the airplane floating
+? Excessive airspeed on final approach usually results in
+= floating
+- a short landing roll
+- an immediate stall
+- a steep descent in the flare
+* PA.IV.F.K1 | Soft-field landing
+Touch down at the lowest possible airspeed, nose high. Hold back-elevator pressure to keep the nose-wheel off the surface, and avoid braking.
+> AFH | Touchdown on a soft or rough field is made at the lowest possible airspeed with the airplane in a nose-high pitch attitude
+> AFH | the pilot should hold sufficient back-elevator pressure to keep the nose-wheel off the surface
+> AFH | The use of brakes on a soft field is not needed and should be avoided
+? A soft-field touchdown is made
+= at the lowest possible airspeed with the nose high
+- at a higher than normal airspeed with the nose level
+- nosewheel first to test the surface
+- with heavy braking as soon as the wheels touch
+* PA.IV.N.K1 | Go-around
+Three cardinal principles, in order: power, attitude, configuration. Power is the first concern. Apply full or maximum allowable takeoff power smoothly, without hesitation.
+> AFH | The proper execution of a go-around maneuver includes three cardinal principles
+> AFH | Power is the pilot’s first concern
+> AFH | full or maximum allowable takeoff power should be applied smoothly, without hesitation
+? What is the pilot's first concern in a go-around?
+= Power
+- Retracting the flaps
+- Making a radio call
+- Turning away from the runway
+* PA.IV.N.K1 | When a go-around becomes dangerous
+A go-around is not inherently dangerous. It becomes dangerous only when delayed unduly or executed improperly.
+> AFH | It becomes dangerous only when delayed unduly or executed improperly
+? According to the Airplane Flying Handbook, a go-around becomes dangerous
+= only when delayed unduly or executed improperly
+- whenever flaps are extended
+- whenever it is started below 500 feet
+- whenever passengers are aboard
+* PA.V.A.K2b | Overbanking tendency
+In a steep turn the outboard wing develops more lift, so the airplane tends to overbank. Opposite aileron controls it.
+> AFH | This creates an overbanking tendency that needs to be controlled by the use of opposite aileron when the desired bank angle is reached
+> AFH | Because the outboard wing is developing more lift, it also produces more drag
+? The overbanking tendency in a steep turn is controlled with
+= opposite aileron
+- added aileron into the turn
+- full rudder into the turn
+- forward elevator only
+* PA.V.B.K3 | Ground reference: bank and groundspeed
+To hold a constant radius over the ground, bank is steepest where groundspeed is fastest (downwind) and shallowest where it is slowest (upwind).
+> AFH | Where groundspeed is the fastest, such as when the airplane is headed downwind, the bank angle should be steepest
+> AFH | Where groundspeed is the slowest, such as when the airplane is headed upwind, the bank angle should be shallow
+? In a ground reference maneuver with a constant radius, the steepest bank is needed when the airplane is headed
+= downwind
+- upwind
+- directly crosswind
+- in any direction, because bank stays constant
+* PA.V.B.K1 | Entering ground reference maneuvers
+Enter from a downwind position, avoid banks in excess of 45 degrees, and clear the area first.
+> AFH | Ground reference maneuvers should always be entered from a downwind position
+> AFH | The pilot should avoid bank angles in excess of 45°due to the increased stalling speed
+> AFH | Pilots should always clear the area with two 90° clearing turns
+? Ground reference maneuvers should be entered
+= from a downwind position
+- from an upwind position
+- at maneuvering speed in a climb
+- with full flaps
+* PA.VII.B.K4 | Stall recovery begins with angle of attack
+A stall results from exceeding the critical angle of attack, not from insufficient airspeed. Apply nose-down elevator as required to eliminate the stall warning, level the wings, coordinate with rudder and adjust power as needed.
+> AFH | a stall is the result of exceeding the critical AOA, not of insufficient airspeed
+> AFH | by applying nose-down elevator pressure as required to eliminate the stall warning, level the wings with ailerons, coordinate with rudder, and adjust power as needed
+? The first action in recovering from a stall is to
+= reduce the angle of attack with nose-down elevator pressure
+- raise the flaps fully
+- add back-elevator pressure
+- apply full aileron against the lower wing
+* PA.VII.B.K3 | Cross-control stall
+Most likely during a poorly planned base-to-final turn that overshoots the runway centerline. The safest action for an overshoot is a go-around.
+> AFH | A skidding cross-control stall is most likely to occur in the traffic pattern during a poorly planned and executed base-to-final approach turn
+> AFH | The safest action for an “overshoot” is to perform a go-around
+? You overshoot the runway centerline while turning from base to final. The safest action is to
+= perform a go-around
+- add rudder in the direction of the turn to line up
+- steepen the bank and pull back
+- cross the controls until aligned
+* PA.VII.B.K1 | Stall speed in a 60 degree bank
+In a coordinated, level 60 degree banked turn the load factor is 2G and the airplane stalls at a speed 41 percent higher than its 1G stall speed.
+> AFH | rolls into a coordinated, level 60° banked turn, the load factor is 2G, and the airplane will stall at a speed that is 41 percent higher than the 1G stall speed
+? In a coordinated, level 60 degree banked turn, stall speed increases by about
+= 41 percent
+- 10 percent
+- 25 percent
+- 100 percent
+* PA.VII.D.K3 | Spin recovery
+Without a manufacturer's procedure: ailerons neutral, full opposite rudder, then brisk forward elevator. Hold until the rotation stops, neutralize the rudder, and return to level flight.
+> AFH | The best procedure is to ensure that the ailerons are neutral
+> AFH | Apply and hold full opposite rudder against the rotation until the rotation stops
+> AFH | Apply positive, brisk, and straight-forward elevator (forward of neutral)
+> AFH | Neutralize the rudder after spin rotation stops
+> AFH | are recommended for use only in the absence of the manufacturer’s procedures
+? During spin recovery, the rudder should be
+= held fully opposite to the rotation until the rotation stops
+- held fully in the direction of rotation
+- kept neutral throughout
+- alternated left and right
+? During spin recovery the ailerons should be
+= neutral
+- fully in the direction of the spin
+- fully opposite the spin
+- moved rapidly side to side
+
+## night | Night operations | Vision, lights, illusions and night technique
+* PA.XI.A.K1 | Off-center viewing
+At night an object viewed directly may go undetected or fade, because there are no rods in the fovea. Peripheral vision (off-center scanning) is the only means of seeing very dim objects in the dark.
+> AFH | Peripheral vision (off center scanning) provides the only means of seeing very dim objects in the dark
+> AFH | If an object is viewed directly at night, it may go undetected or it may fade away after initial detection
+? What is the most effective way to look for dim objects at night?
+= Off-center scanning, using peripheral vision
+- Looking directly at the object
+- Staring at one spot until it appears
+- Using one eye at a time
+* PA.XI.A.K1 | Dark adaptation
+Maximum dark adaptation can take up to 30 minutes. A bright light for 1 second or more temporarily impairs it, so close one eye if it is safe to do so.
+> AFH | Maximum dark adaptation can take up to 30 minutes
+> AFH | pilots may close one eye when bright exposure begins in order to preserve dark adaptation for that eye
+? Maximum adaptation of the eyes to darkness can take up to
+= 30 minutes
+- 5 minutes
+- 10 minutes
+- 2 hours
+* PA.XI.A.K1 | Red light in the flight deck
+Red light distorts colors on aeronautical charts. Use it only where optimum outside night vision capability is necessary.
+> AFH | Red light illumination distorts colors (magenta and yellow pigments both appear as red, and cyan pigment appears black) on aeronautical charts
+> AFH | Pilots should use it only where optimum outside night vision capability is necessary
+? A disadvantage of red flight deck lighting at night is that it
+= distorts colors on aeronautical charts
+- destroys dark adaptation faster than white light
+- drains the battery faster than white light
+- cannot be seen by the pilot's peripheral vision
+* PA.XI.A.K7 | Reading position lights
+Red is on the left wingtip, green on the right, white on the tail. If you see red on the left and green on the right, the other airplane is flying the same direction. If red is on the right and green on the left, it could be on a collision course.
+> AFH | A red light is positioned on the left wingtip, a green light on the right wingtip, and a white light on the tail
+> AFH | the red light is on the left and the green to the right, the airplane is flying the same direction
+> AFH | If red were on the right and green to the left, the airplane could be on a collision course
+? At night you see another airplane's red light on the right and green light on the left. The other airplane
+= could be on a collision course with you
+- is flying the same direction as you
+- is moving away to the left
+- is parked with its lights on
+? An airplane's left wingtip position light is
+= red
+- green
+- white
+- blue
+* PA.XI.A.K8 | Autokinesis
+In the dark, a stationary light may appear to move if stared at for a prolonged period. A pilot may try to align the aircraft with it and lose control.
+> PHAK | When flying in the dark, a stationary light may appear to move if it is stared at for a prolonged period of time
+? At night, a stationary light that is stared at for a prolonged period may appear to
+= move
+- change from white to red
+- grow steadily larger
+- flash on and off
+* PA.XI.A.K8 | Black-hole approach
+Landing from over water or non-lighted terrain where the runway lights are the only source of light. The worst case is landing short of the runway. Use an electronic glide slope or VASI if available.
+> AFH | A black-hole approach occurs when the landing is made from over water or non-lighted terrain where the runway lights are the only source of light
+> AFH | in the worst case, results in landing short of the runway
+> AFH | (VASI) is available, it should be used
+? The worst case result of a black-hole approach illusion is
+= landing short of the runway
+- landing long
+- landing on the wrong side of the runway
+- an early go-around
+* PA.XI.A.K8 | False horizon
+A dark scene spread with ground lights and stars, or certain geometric patterns of ground lights, can create a false horizon.
+> PHAK | A sloping cloud formation, an obscured horizon, an aurora borealis, a dark scene spread with ground lights and stars, and certain geometric patterns of ground lights can provide inaccurate visual information
+? What can create a false horizon at night?
+= A dark scene spread with ground lights and stars
+- A full moon directly overhead
+- The airplane's own position lights
+- Dim instrument lighting
+* PA.XI.A.K5 | Flying into restricted visibility at night
+Usually the first indication is the gradual disappearance of lights on the ground. A halo or glow around ground lights indicates ground fog.
+> AFH | Usually, the first indication of flying into restricted visibility conditions is the gradual disappearance of lights on the ground
+> AFH | Such a halo or glow around lights on the ground is indicative of ground fog
+? At night, what is usually the first indication of flying into restricted visibility?
+= The gradual disappearance of lights on the ground
+- A sudden increase in airspeed
+- Brighter stars overhead
+- A drop in oil temperature
+* PA.II.D.K5 | Landing lights near airports
+Pilots are encouraged to turn on landing lights within 10 miles of an airport and below 10,000 feet, by day and by night.
+> AFH | Pilots are encouraged to turn on their landing lights when operating within 10 miles of an airport and below 10,000 feet
+> AFH | Operation with landing lights on applies to both day and night or in conditions of reduced visibility
+? Pilots are encouraged to turn on landing lights when below 10,000 feet and within how far of an airport?
+= 10 miles
+- 2 miles
+- 5 miles
+- 30 miles
+* PA.XI.A.K5 | Night approaches
+Fly toward the rotating beacon until the lights outlining the runway are distinguishable. A low, shallow approach is definitely inappropriate at night.
+> AFH | A pilot should normally fly toward the rotating beacon until the lights outlining the runway are distinguishable
+> AFH | A low, shallow approach is definitely inappropriate during a night operation
+? When approaching an unfamiliar airport at night, a pilot should normally first fly toward
+= the rotating beacon
+- the brightest city lights
+- the nearest highway
+- the red obstruction lights
+
+## emergencies | Emergencies | Engine failure, fire, ELT, inadvertent IMC
+* PA.IX.B.K1 | Engine failure right after takeoff
+Lower the nose and establish the proper glide attitude. Continuing straight ahead or making a slight turn is usually the option with the lowest risk.
+> AFH | the pilot should lower the nose of the airplane and establish the proper glide attitude
+> AFH | Continuing straight ahead or making a slight turn gives the pilot time to establish a safe landing attitude
+> AFH | This minimizes the risk of injury and usually represents the option with the lowest risk
+? An engine fails during the initial climb. What should the pilot do first?
+= Lower the nose and establish the proper glide attitude
+- Turn back to the runway immediately
+- Raise the nose to gain altitude
+- Extend full flaps
+? After an engine failure at low altitude on takeoff, the option that usually has the lowest risk is
+= landing straight ahead or after a slight turn
+- turning back 180 degrees to the runway
+- holding altitude while restarting the engine
+- circling to look for a better field
+* PA.IX.B.K2a | Best glide speed
+Best glide airspeed gives the greatest forward distance for a given loss of altitude in still air. It occurs at the highest lift-to-drag ratio. Flying faster or slower increases drag.
+> AFH | The best airspeed for gliding is one at which the airplane travels the greatest forward distance for a given loss of altitude in still air
+> AFH | This best glide airspeed occurs at the highest lift-to-drag ratio (L/D)
+> AFH | When gliding at airspeed above or below the best glide airspeed, drag increases
+? Best glide airspeed occurs at
+= the highest lift-to-drag ratio
+- the lowest possible airspeed
+- the highest angle of attack
+- maneuvering speed
+* PA.IX.B.K2a | Weight and glide distance
+Weight does not affect the distance flown in a glide, but a heavier airplane must fly at a higher airspeed to get the same glide ratio.
+> AFH | weight does not affect the distance flown; however, a heavier airplane needs to fly at a higher airspeed to obtain the same glide ratio
+? Compared with a lighter one, a heavier airplane with the same L/D ratio
+= must glide at a higher airspeed to cover the same distance
+- cannot glide as far at any airspeed
+- glides farther at a slower airspeed
+- must glide with flaps extended
+* PA.IX.B.K2c | Wind and glide distance
+With a tailwind the airplane glides farther because of the higher groundspeed. With a headwind it does not glide as far.
+> AFH | With a tailwind, the airplane glides farther because of the higher groundspeed. Conversely, with a headwind, the airplane does not glide as far because of the slower groundspeed
+? A headwind causes an airplane to glide
+= a shorter distance over the ground
+- a longer distance over the ground
+- the same distance over the ground
+- at a lower lift-to-drag ratio
+* PA.IX.B.K1 | Types of emergency landing
+A forced landing is immediate, because further flight is impossible. A precautionary landing is premeditated, when further flight is possible but inadvisable. Ditching is a forced or precautionary landing on water.
+> AFH | Forced landing—an immediate landing, on or off an airport, necessitated by the inability to continue further flight
+> AFH | Precautionary landing—a premeditated landing, on or off an airport, when further flight is possible but inadvisable
+> AFH | Ditching—a forced or precautionary landing on water
+? A premeditated landing made when further flight is possible but inadvisable is a
+= precautionary landing
+- forced landing
+- ditching
+- rejected landing
+* PA.IX.A.K1 | Emergency descent
+Used to descend as rapidly as possible, for example with an uncontrollable fire or sudden loss of cabin pressurization. Establish a bank of about 30 to 45 degrees to maintain positive load factors, and respect VNE, VLE and VFE.
+> AFH | The need for this maneuver may result from an uncontrollable fire, a sudden loss of cabin pressurization
+> AFH | a bank of approximately 30 to 45° should be established to maintain positive load factors
+> AFH | The pilot should not allow the airplane’s airspeed to pass the never-exceed speed (VNE), the maximum landing gear extended speed (VLE), or the maximum flap extended speed (VFE), as applicable
+? When starting an emergency descent, a bank of about 30 to 45 degrees is used to
+= maintain positive load factors on the airplane
+- increase lift
+- cool the engine
+- keep the airspeed above VNE
+* PA.IX.C.K3 | Engine fire in flight
+Unless the AFM/POH says otherwise, first shut off the fuel supply: mixture to idle cut off and fuel selector OFF. If the fire goes out, do not try to restart the engine.
+> AFH | the first step on discovering a fire should be to shut off the fuel supply to the engine by placing the mixture control in the idle cut off position and the fuel selector shutoff valve to the OFF position
+> AFH | If the flames are snuffed out, no attempt should be made to restart the engine
+? Unless the manufacturer directs otherwise, the first step on discovering an in-flight engine fire is to
+= shut off the fuel supply to the engine
+- open the cabin windows
+- enrich the mixture
+- turn on the cabin heater
+* PA.IX.C.K3 | Electrical fire
+The first sign is usually the distinct odor of burning insulation. If the faulty circuit cannot be readily found and flight conditions permit, turn off the battery master and alternator/generator switches.
+> AFH | The initial indication of an electrical fire is usually the distinct odor of burning insulation
+> AFH | the battery master switch and alternator/generator switches should be turned off to remove the possible source of the fire
+? What is usually the first indication of an electrical fire?
+= The odor of burning insulation
+- A drop in oil pressure
+- Thick black smoke from the cowling
+- A rough-running engine
+* PA.IX.C.K5 | A door opens in flight
+Concentrate on flying the airplane. An open cabin door seldom if ever compromises the ability to fly. Do not rush to land, and leave the door alone until you are on the ground.
+> AFH | a cabin door that opens in flight seldom if ever compromises the airplane’s ability to fly
+> AFH | If the door opens after lift-off, do not rush to land
+> AFH | Leave the door alone. Land as soon as practicable, and close the door once safely on the ground
+? A cabin door pops open just after lift-off. The pilot should
+= concentrate on flying the airplane and make a normal pattern and landing
+- release the seat belt and close the door at once
+- land straight ahead immediately
+- dive to increase airflow against the door
+* PA.VIII.E.K3 | Inadvertent flight into IMC
+Recognize and accept the situation, then control the airplane only by using and trusting the flight instruments. The most important concern is to keep the wings level.
+> AFH | the only way to control the airplane safely is by using and trusting the flight instruments
+> AFH | in fact the only concern at this point—is to keep the wings level
+? After inadvertently entering instrument conditions, a VFR pilot's most important concern is to
+= keep the wings level by reference to the flight instruments
+- look outside for ground references
+- descend immediately to find the ground
+- rely on bodily sensations of balance
+* PA.IX.B.K5 | ELT monitoring
+Cospas-Sarsat satellites stopped monitoring 121.5 MHz and 243.0 MHz as of 2009. A registered 406 MHz ELT identifies its owner and narrows the search area.
+> AIM 6-2-4 | As of 2009, the Cospas-Sarsat system terminated monitoring and reception of the 121.5 MHz and 243.0 MHz frequencies
+> AIM 6-2-4 | requires 406 MHz ELTs be registered with the National Oceanic and Atmospheric Administration (NOAA)
+? Satellites of the Cospas-Sarsat system monitor ELT signals on
+= 406 MHz
+- 121.5 MHz
+- 243.0 MHz
+- 122.8 MHz
+* PA.IX.D.K1 | Testing an ELT
+Test a 121.5/243.0 MHz analog ELT only during the first 5 minutes after any hour. Airborne tests are not authorized.
+> AIM 6-2-4 | Analog 121.5/243 MHz ELTs should only be tested during the first 5 minutes after any hour
+> AIM 6-2-4 | Airborne tests are not authorized
+? An analog 121.5 MHz ELT that is not in a shielded facility should be tested only
+= during the first 5 minutes after any hour
+- during the first 30 minutes after sunrise
+- while airborne above 3,000 feet AGL
+- at the last 5 minutes of any hour
