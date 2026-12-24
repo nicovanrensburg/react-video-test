@@ -42,7 +42,7 @@ The app uses Nico DS with the ClearProp skin. The tokens at the top of `public/c
 - One dark theme, 3px corners, 1px hairlines, and 2px corner brackets on the one thing that matters on a screen.
 - Bebas Neue for titles and big numbers, Inter for everything else.
 - Green means understood or correct, amber means needs attention, red means wrong.
-- Motion is 120ms or 200ms on one easing curve, with no bounce or tilt.
+- Motion is 120ms or 200ms on one easing curve. Swiped cards are the exception: they tilt, fly off at the speed of the flick and spring back. All of it is off when the phone asks for reduced motion.
 
 ## Content
 

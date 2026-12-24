@@ -33,9 +33,14 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   await p.tap('#learn'); await p.shot('learn');
   const first = await p.textContent('.live h2');
   await p.swipe(-30, 0); assert.equal(await p.textContent('.live h2'), first); step('a short nudge does nothing');
+  const cdp = await p.context().newCDPSession(p), pt = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y }] });
+  const angle = () => p.evaluate(() => { const m = new DOMMatrix(getComputedStyle(document.querySelector('.live')).transform); return Math.atan2(m.b, m.a) * 57.3; });
+  for (const [y, sign] of [[200, -1], [650, 1]]) { await pt('touchStart', 250, y); for (let i = 1; i <= 6; i++) await pt('touchMove', 250 - 20 * i, y); assert(Math.sign(await angle()) === sign && Math.abs(await angle()) > 3); if (sign < 0) await p.shot('drag');
+    for (let i = 5; i >= 3; i--) await pt('touchMove', 250 - 20 * i, y); await pt('touchEnd'); await p.waitForTimeout(800); assert.equal(await p.textContent('.live h2'), first); assert(Math.abs(await angle()) < .1); }
+  step('a card tilts from where it is held, and pulling it back cancels');
   await p.swipe(-200, 10); let s = await p.state();
   assert.deepEqual(Object.values(s.reviews).map(r => r.status), ['known']); assert.notEqual(await p.textContent('.live h2'), first); step('left marks a card understood');
-  await p.tap('#undo'); assert.equal(await p.textContent('.live h2'), first); assert.deepEqual((await p.state()).reviews, {}); step('undo');
+  await p.tap('#undo'); assert.equal(await p.textContent('.live h2'), first); assert.deepEqual((await p.state()).reviews, {}); step('undo'); await p.waitForTimeout(400); // it flies back in
   await p.swipe(-200, 0);
   const second = await p.textContent('.live h2');
   await p.swipe(200, 10); assert(await p.locator('#sheet[open] .src a').first().isVisible()); await p.shot('learn-more');

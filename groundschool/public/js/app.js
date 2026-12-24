@@ -106,29 +106,73 @@ function openSheet(html, foot, closed) { sheet.innerHTML = `<div class="in">${ht
 sheet.addEventListener('close', () => { const f = onClose; onClose = null; f?.(); });
 sheet.addEventListener('click', e => { if (e.target === sheet || e.target.closest('[data-close]')) sheet.close(); });
 
-/* Follow a finger or mouse on `el`. move(dx, dy) runs while dragging; end(dx, dy, vx, vy) returns true if it used the swipe.
+const calm = matchMedia('(prefers-reduced-motion: reduce)'), clamp = (n, lo, hi) => Math.min(hi, Math.max(lo, n));
+const pose = (x, y, r) => `translate(${x}px,${y}px) rotate(${r}deg)`, SETTLE = 'cubic-bezier(.2,.8,.3,1)';
+// Let go early: a damped spring carries the card home, starting at the speed the finger had. Velocities are px per ms.
+function springBack(el, { x, y, r, vx, vy }) {
+  if (calm.matches) return;
+  const frames = [], v = { x: vx * 1000, y: vy * 1000, r: 0 }, at = { x, y, r }, dt = 1 / 120;
+  for (let n = 0; n < 84; n++) {
+    if (n % 2 === 0) frames.push({ transform: pose(at.x, at.y, at.r) });
+    for (const k in at) { v[k] += (-340 * at[k] - 27 * v[k]) * dt; at[k] += v[k] * dt; }
+  }
+  el.animate([...frames, { transform: 'none' }], { duration: 700 });
+}
+// Let it fly: a copy leaves the screen with the flick's own speed, turning and dropping as it goes, so the next card is usable at once.
+function throwCard(el, d, from) {
+  if (calm.matches) return;
+  const { x, y, r, vx, vy } = from || { x: 0, y: 0, r: 0, vx: 0, vy: 0 };
+  el.getAnimations().forEach(a => a.cancel()); el.style.transform = '';
+  const box = el.getBoundingClientRect(), ghost = el.cloneNode(true), sky = document.createElement('div');
+  ghost.removeAttribute('id'); ghost.querySelectorAll('[id]').forEach(n => n.removeAttribute('id')); ghost.classList.remove('live');
+  const inner = el.querySelector('.scroll');
+  Object.assign(ghost.style, { position: 'absolute', inset: 'auto', left: `${box.left}px`, top: `${box.top}px`, width: `${box.width}px`, height: `${box.height}px`, fontSize: getComputedStyle(el).fontSize });
+  sky.className = 'sky'; sky.inert = true; sky.append(ghost); document.body.append(sky);
+  if (inner) ghost.querySelector('.scroll').scrollTop = inner.scrollTop;
+  const ux = { left: -1, right: 1 }[d] || 0, uy = { up: -1, down: 1 }[d] || 0;
+  const far = ux ? innerWidth / 2 + box.width * .75 : uy < 0 ? box.bottom + 40 : innerHeight - box.top + 40;
+  const speed = clamp(Math.abs(ux ? vx : vy), 1.3, 4), togo = Math.max(80, far - Math.abs(ux ? x : y)), time = from ? clamp(1.7 * togo / speed, 260, 520) : 420;
+  const drift = clamp(ux ? vy : vx, -1.2, 1.2) * time * .5, turn = ux ? (Math.sign(r) || ux) * 16 : (Math.sign(r) || 1) * 7, frames = [];
+  for (let n = 0; n <= 20; n++) {
+    const t = n / 20, go = from ? 1 - (1 - t) ** 1.7 : t ** 1.8, side = drift * go, drop = ux ? 90 * t * t : 0; // a tap has no speed yet, so it gathers some
+    frames.push({ transform: pose(ux ? x + ux * togo * go : x + side, uy ? y + uy * togo * go : y + side + drop, r + turn * go), opacity: t < .7 ? 1 : (1 - t) / .3 });
+  }
+  const done = () => sky.remove();
+  ghost.animate(frames, { duration: time, fill: 'forwards' }).finished.then(done, done);
+}
+
+/* Follow a finger or mouse on `el`. move(dx, dy) runs while dragging; end(dx, dy, vx, vy, from) returns true if it used the swipe.
    `axis: 'x'` leaves vertical movement to the browser so a long card can scroll. */
 function draggable(el, { axis, target = el, move, end }) {
   let p = null;
-  el.addEventListener('pointerdown', e => { if (e.button || p) return; p = { id: e.pointerId, x: e.clientX, y: e.clientY, t: e.timeStamp, on: false }; });
+  el.addEventListener('pointerdown', e => {
+    if (e.button || p) return;
+    const box = target.getBoundingClientRect();
+    p = { id: e.pointerId, x: e.clientX, y: e.clientY, on: false, trail: [], wide: box.width, grip: e.clientY > box.top + box.height * .6 ? -1 : 1 }; // held low, a card tips the other way
+  });
+  const tilt = dx => calm.matches ? 0 : p.grip * 15 * Math.tanh(dx / p.wide * 1.4);
   const onMove = e => {
     if (!p || e.pointerId !== p.id) return;
     const dx = e.clientX - p.x, dy = e.clientY - p.y;
+    p.trail.push([e.timeStamp, e.clientX, e.clientY]); if (p.trail.length > 12) p.trail.shift();
     if (!p.on) {
       if (Math.hypot(dx, dy) < 8) return;
       if (axis === 'x' && Math.abs(dy) > Math.abs(dx)) { p = null; return; }
-      p.on = true; target.classList.remove('back'); try { el.setPointerCapture(p.id); } catch {}
+      p.on = true; target.getAnimations().forEach(a => a.cancel()); target.classList.add('held'); try { el.setPointerCapture(p.id); } catch {}
     }
-    target.style.transform = axis === 'x' ? `translateX(${dx}px)` : `translate(${dx}px,${dy}px)`;
+    target.style.transform = pose(dx, dy, tilt(dx));
     move(dx, dy);
   };
   const onUp = e => {
     if (!p || e.pointerId !== p.id) return;
-    const { on, x, y, t } = p; p = null;
-    if (!on) return;
+    if (!p.on) { p = null; return; }
     addEventListener('click', stop, { capture: true, once: true }); setTimeout(() => removeEventListener('click', stop, true), 50);
-    const dx = e.clientX - x, dy = e.clientY - y, dt = Math.max(1, e.timeStamp - t);
-    if (e.type === 'pointercancel' || !end(dx, dy, dx / dt, dy / dt)) { target.classList.add('back'); target.style.transform = ''; move(0, 0); }
+    // Speed over the last tenth of a second, so a slow drag that ends in a flick still counts as one.
+    const dx = e.clientX - p.x, dy = e.clientY - p.y, near = p.trail.filter(t => e.timeStamp - t[0] < 100), a = near[0], b = near.at(-1), dt = Math.max(8, a ? b[0] - a[0] : 8);
+    const vx = a ? clamp((b[1] - a[1]) / dt, -4, 4) : 0, vy = a ? clamp((b[2] - a[2]) / dt, -4, 4) : 0, from = { x: dx, y: dy, r: tilt(dx), vx, vy };
+    p = null; target.classList.remove('held');
+    const back = Math.hypot(vx, vy) > .3 && vx * dx + vy * dy < 0; // pulled back at the last moment: a change of mind
+    if (e.type === 'pointercancel' || back || !end(dx, dy, vx, vy, from)) { target.style.transform = ''; springBack(target, from); move(0, 0); }
   };
   const stop = e => { e.stopPropagation(); e.preventDefault(); };
   // Claim the touch once a drag starts. Otherwise the browser may read it as a scroll and swallow the next tap.
@@ -188,7 +232,9 @@ function learn(scope) { // null: everything, 'more': cards marked for review, 'r
 
   const face = c => `<div class="scroll"><p class="micro">${esc(areaBy[c.area].name)}</p>${c.id === ten?.hard ? '<span class="flag warn">Needs work</span>' : ''}<h2>${esc(c.title)}</h2><p class="body">${esc(c.body)}</p></div>
     <div class="cite"><span class="soft">Source: ${esc(refs(c))}</span><br><button data-more>Read the FAA text</button></div>`;
-  function draw() {
+  const lift = k => `translateY(${10 * (1 - k)}px) scale(${.95 + .05 * k})`; // the next card rises as the top one leaves
+  let raised = 0;
+  function draw(enter) {
     if (!queue.length) return finished();
     const c = cardBy[queue[0]], n = queue[1] && cardBy[queue[1]];
     busy = false;
@@ -198,25 +244,35 @@ function learn(scope) { // null: everything, 'more': cards marked for review, 'r
       <article class="card live bracket" id="live"><span class="stamp known">I understand</span><span class="stamp more">Learn more</span>${face(c)}</article></div>
      <div class="pair"><button class="btn go" id="known">${arrow('left')} I understand</button><button class="btn more" id="more">Learn more ${arrow('right')}</button></div></div>`);
     $('.under')?.setAttribute('inert', '');
+    if (enter && !calm.matches) {
+      if (enter === 'next') $('#live').animate([{ transform: lift(raised), transformOrigin: '50% 100%' }, { transform: 'none', transformOrigin: '50% 100%' }], { duration: 260, easing: SETTLE });
+      else $('#live').animate([{ transform: pose(enter * innerWidth, 60, enter * 16) }, { transform: 'none' }], { duration: 360, easing: SETTLE });
+      if (enter === 'next') $('.under')?.animate([{ transform: 'translateY(10px) scale(.9)', opacity: 0 }, {}], { duration: 260, easing: SETTLE });
+    }
+    raised = 0;
     const live = $('#live'), k = $('.stamp.known'), m = $('.stamp.more');
-    draggable(live, { axis: 'x', move: dx => { k.style.opacity = Math.min(1, Math.max(0, -dx - 15) / 70); m.style.opacity = Math.min(1, Math.max(0, dx - 15) / 70); },
-      end: (dx, dy, vx) => { if (Math.abs(dx) > 90 || Math.abs(dx) > 35 && Math.abs(vx) > .5) { decide(dx < 0 ? 'known' : 'more'); return true; } } });
+    draggable(live, { axis: 'x', move: dx => { raised = calm.matches ? 0 : Math.min(1, Math.abs(dx) / 160); const u = $('.under'); if (u) { u.style.transition = dx ? 'none' : ''; u.style.transform = dx ? lift(raised) : ''; }
+      k.style.opacity = Math.min(1, Math.max(0, -dx - 15) / 70); m.style.opacity = Math.min(1, Math.max(0, dx - 15) / 70); },
+      end: (dx, dy, vx, vy, from) => { if (Math.abs(dx) > 90 || Math.abs(dx) > 35 && Math.abs(vx) > .5) { decide(dx < 0 ? 'known' : 'more', from); return true; } } });
     $('#known').onclick = () => decide('known'); $('#more').onclick = () => decide('more');
     $('#back').onclick = home; $('#undo').onclick = undo;
     $('.live [data-more]').onclick = () => detail(c, '<button class="btn" data-close>Back to the card</button>');
     const key = e => { if (sheet.open) return; if (e.key === 'ArrowLeft') decide('known'); else if (e.key === 'ArrowRight') decide('more'); };
     addEventListener('keydown', key); leave = () => removeEventListener('keydown', key);
   }
-  function decide(st) {
+  function decide(st, from) {
     if (busy) return; busy = true;
     const id = queue[0], live = $('#live');
     last = { queue: [...queue], done, id, before: S.reviews[id], hard: S.struggle[id] };
     trouble(id, st === 'more' ? 1 : -1); review(id, st); queue.shift();
     if (st === 'known') done++; else queue.splice(Math.min(5, queue.length), 0, id); // comes back a few cards later
-    live.classList.add('fly'); live.style.transform = `translateX(${st === 'known' ? -130 : 130}%)`;
-    setTimeout(() => st === 'known' ? draw() : detail(cardBy[id], '<button class="btn main" data-close>Next card</button>', draw), 200);
+    $(st === 'known' ? '.stamp.known' : '.stamp.more').style.opacity = 1; $(st === 'known' ? '.stamp.more' : '.stamp.known').style.opacity = 0;
+    throwCard(live, st === 'known' ? 'left' : 'right', from);
+    if (st === 'known') { draw('next'); busy = true; setTimeout(() => busy = false, 180); return; } // a double tap must not sort two cards
+    live.style.visibility = 'hidden'; const u = $('.under'); if (u) { u.style.transition = ''; u.style.transform = 'none'; }
+    setTimeout(() => detail(cardBy[id], '<button class="btn main" data-close>Next card</button>', () => draw()), 260);
   }
-  function undo() { if (!last || busy) return; ({ queue, done } = last); trouble(last.id, -Infinity); trouble(last.id, last.hard || 0); unreview(last.id, last.before); last = null; draw(); }
+  function undo() { if (!last || busy) return; const side = status(last.id) === 'more' ? 1 : -1; ({ queue, done } = last); trouble(last.id, -Infinity); trouble(last.id, last.hard || 0); unreview(last.id, last.before); last = null; draw(side); }
   function finished() {
     const pr = scope && scope !== 'more' && !ten;
     show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button></div><h1 style="margin-top:24px">You understand all ${plural(total, 'card')}</h1>
@@ -269,13 +325,14 @@ function testIntro() {
 const remaining = () => Math.max(0, TEST.minutes * 60 - ((S.run.paused || Date.now()) - S.run.start) / 1000);
 const unpause = run => { if (run.paused) run.start += Date.now() - run.paused; run.paused = null; };
 
+let dealing = false; // the next question rises into place, others just appear
 function ask() {
   const run = S.run, i = run.at, it = run.items[i], q = qBy[it?.q];
   if (!q || run.items.some(x => !qBy[x.q])) { S.run = null; save(); toast('The question bank was updated. Please start again.'); return home(); }
   if (run.mode === 'test' && !remaining()) { toast('Time is up'); return finish(); }
   const test = run.mode === 'test', chosen = run.answers[i], opt = Object.fromEntries(DIRS.map((d, k) => [d, it.opts[k]]));
   const feedback = !test || run.feedback, locked = feedback && chosen != null, last = i + 1 === run.items.length;
-  let busy = locked;
+  let busy = locked; const dealt = dealing; dealing = false;
   show(`<div class="stage"><div class="top"><button id="quit">${test ? 'Exit' : 'Close'}</button><span>Question ${i + 1} of ${run.items.length}</span>${test ? '<span id="clock" class="clock"></span>' : '<span style="width:48px"></span>'}</div>
    <div class="track"><i style="width:${100 * i / run.items.length}%"></i></div>
    <div class="ask"><div class="stem panel bracket" id="stem"><span>${esc(q.stem)}</span></div>
@@ -283,13 +340,14 @@ function ask() {
    ${locked ? `<div class="trio" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled'}>Previous</button><button class="btn go" id="why">Source</button><button class="btn" id="next">${last ? 'Finish' : 'Next'}</button></div>`
     : test ? `<div class="pair" style="margin-top:12px"><button class="btn" id="prev" ${i ? '' : 'disabled style="opacity:.35"'}>Previous</button><button class="btn" id="over">Overview</button></div>` : ''}</div>`);
   const box = $('.ask'), stem = $('#stem'), tiles = $$('.ans');
+  if (dealt && !calm.matches) stem.animate([{ transform: 'translateY(10px) scale(.94)', opacity: 0 }, {}], { duration: 260, easing: SETTLE });
   // Long questions step the type down until everything fits: this view must not scroll, because up and down are answers.
   const fit = () => { for (const s of ['', 's1', 's2', 's3', 's4']) { box.className = `ask ${s}`; if (stem.scrollHeight <= stem.clientHeight + 1 && box.scrollHeight <= box.clientHeight + 1) break; } };
   fit(); document.fonts?.ready.then(() => box.isConnected && fit()); addEventListener('resize', fit);
 
   const dir = (dx, dy) => Math.abs(dx) > Math.abs(dy) ? dx > 0 ? 'right' : 'left' : dy > 0 ? 'down' : 'up';
   const heat = d => tiles.forEach(t => t.classList.toggle('hot', t.dataset.d === d));
-  const next = () => { if (!last) { run.at = i + 1; save(); ask(); } else if (test && (!feedback || run.answers.includes(null))) overview(); else finish(); };
+  const next = () => { if (!last) { run.at = i + 1; save(); dealing = true; ask(); } else if (test && (!feedback || run.answers.includes(null))) overview(); else finish(); };
   const mark = () => tiles.forEach(t => { const o = opt[t.dataset.d], right = o === q.correct, wrong = !right && o === run.answers[i];
     t.disabled = true; t.classList.remove('hot', 'picked'); t.classList.toggle('right-one', right); t.classList.toggle('wrong-one', wrong);
     t.setAttribute('aria-label', `${right ? 'Correct answer' : wrong ? 'Your answer, wrong' : 'Not chosen'}: ${o}`); });
@@ -298,19 +356,19 @@ function ask() {
     openSheet(answer(q, run.answers[i], run.answers[i] === q.correct), `<button class="btn main" data-close>${last ? 'Continue' : 'Next question'}</button>`,
       () => { if (S.run !== run) return; unpause(run); save(); next(); });
   }
-  function choose(d) {
+  function choose(d, from) {
     if (busy) return; busy = true; heat(d);
     run.answers[i] = opt[d]; if (feedback) trouble(q.card, opt[d] === q.correct ? -1 : 1); save();
-    stem.classList.add('fly'); stem.style.transform = `translate(${{ left: -120, right: 120 }[d] || 0}%,${{ up: -160, down: 160 }[d] || 0}%)`; stem.style.opacity = 0;
+    throwCard(stem, d, from); stem.style.visibility = 'hidden';
     setTimeout(() => {
       if (!feedback) return next();
       explain();
-    }, 200);
+    }, 240);
   }
   if (locked) { mark(); $('#why').onclick = explain; $('#next').onclick = next; if (run.paused) explain();
     draggable(box, { target: stem, move: () => {}, end: (dx, dy) => { if (Math.hypot(dx, dy) > 60) explain(); } }); } // nothing left to choose, so a swipe reopens the answer
   else draggable(box, { target: stem, move: (dx, dy) => heat(Math.hypot(dx, dy) > 40 ? dir(dx, dy) : null),
-    end: (dx, dy, vx, vy) => { const far = Math.hypot(dx, dy); if (far > 80 || far > 35 && Math.hypot(vx, vy) > .5) { choose(dir(dx, dy)); return true; } } });
+    end: (dx, dy, vx, vy, from) => { const far = Math.hypot(dx, dy); if (far > 80 || far > 35 && Math.hypot(vx, vy) > .5) { choose(dir(dx, dy), from); return true; } } });
   tiles.forEach(t => t.onclick = () => choose(t.dataset.d));
   $('#quit').onclick = () => { if (!test) { S.run = null; save(); } home(); };
   if ($('#prev')) $('#prev').onclick = () => { run.at--; save(); ask(); };
