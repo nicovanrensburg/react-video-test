@@ -3,6 +3,7 @@
 A phone web app for the FAA private pilot airplane knowledge test, built with Laravel.
 
 - **Learn:** swipe left for "I understand", right for "I need to learn more". A right swipe opens the FAA text, and the card comes back a few cards later.
+- **Acronyms:** cards for memory aids such as ARROW, A TOMATO FLAMES and IMSAFE. The letters show and their meanings are covered: say each one, then tap to check. They sit in their own subjects, so they turn up in Learn, Random 10 and the test, and the Acronyms button lists them all.
 - **Random 10:** nine cards you have not seen, plus one you are struggling with (missed questions and "learn more" swipes count towards that; right answers and "I understand" count against). Once every card has been seen the count starts again and progress stays.
 - **Test:** 60 questions in 2 hours, 70% to pass. Each question has four choices, and you swipe up, left, right or down to pick one. The right answer and its FAA quotes appear after each one, with the clock stopped while you read. "Hide answers until the end" runs it like the real exam.
 - **Citations:** every card, question and answer carries word-for-word quotes from its FAA source, with a link.
@@ -57,7 +58,18 @@ php artisan bank:import    # load it; progress is kept
 ```
 
 `compile.py` refuses to write the bank if a quote is not in the source it names. The stored quote, page and link come from the source, not from the author.
-It also warns when a number in a card or answer is missing from the quotes. It cannot judge whether a quote supports the wording around it, so read those by hand.
+An acronym card adds one `@` line and a `+` line for each letter:
+
+```
+* PA.I.B.K1a | ARROW
+@ pilots | Papers to have in the airplane | <page that uses the acronym> | <its https link>
++ A | Airworthiness certificate | AFH | Current Airworthiness Certificate
+```
+
+Use `@ faa | <what it is for>` when the FAA books use the word themselves. `compile.py` checks that they do, that the letters spell the title, and that each letter has its FAA quote.
+A quote written under a question is the one that backs its answer, and the app shows it first.
+
+`compile.py` also warns when a number in a card or answer is missing from the quotes. It cannot judge whether a quote supports the wording around it, so read those by hand.
 
 | Source | Edition |
 | --- | --- |

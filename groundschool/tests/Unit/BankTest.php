@@ -33,6 +33,33 @@ class BankTest extends TestCase
         foreach (self::$bank['questions'] as $question) {
             $this->assertArrayHasKey($question['card'], $cards, $question['stem']);
             $this->assertCount(4, array_unique([$question['correct'], ...$question['wrong']]), $question['stem']);
+            if (isset($question['source']) || isset($cards[$question['card']]['recall'])) {
+                $this->assertArrayHasKey($question['source'] ?? -1, $cards[$question['card']]['sources'], $question['stem']);
+            }
+        }
+    }
+
+    public function test_every_letter_of_an_acronym_points_at_a_quote(): void
+    {
+        $acronyms = array_filter(self::$bank['cards'], fn ($card) => isset($card['recall']));
+        foreach (['ARROW', 'A TOMATO FLAMES', 'IMSAFE', 'PAVE'] as $title) {
+            $this->assertContains($title, array_column($acronyms, 'title'));
+        }
+        foreach ($acronyms as $card) {
+            ['by' => $by, 'use' => $use, 'letters' => $letters] = $card['recall'];
+            $this->assertNotEmpty($use, $card['title']);
+            $this->assertGreaterThan(1, count($letters), $card['title']);
+            foreach ($letters as [$letter, $meaning, $source]) {
+                $this->assertNotSame('', $letter, $card['title']);
+                $this->assertNotEmpty($meaning, $card['title']);
+                $this->assertArrayHasKey($source, $card['sources'], $card['title']);
+            }
+            // A word the FAA books do not use has to say so, and link a page that shows pilots using it.
+            $this->assertSame($by === 'pilots', isset($card['recall']['seen']), $card['title']);
+            if ($by === 'pilots') {
+                $this->assertNotEmpty($card['recall']['seen'][0], $card['title']);
+                $this->assertStringStartsWith('https://', $card['recall']['seen'][1], $card['title']);
+            }
         }
     }
 

@@ -15,6 +15,8 @@ class Card extends Model
 
     protected $guarded = [];
 
+    protected $casts = ['recall' => 'array'];
+
     public function sources(): HasMany
     {
         return $this->hasMany(Source::class)->orderBy('position');

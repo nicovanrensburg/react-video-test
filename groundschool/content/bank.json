@@ -311,7 +311,7 @@
      "title": "§ 61.31 Type rating requirements, additional training, and authorization requirements.",
      "url": "https://www.ecfr.gov/current/title-14/section-61.31",
      "src": "FAR",
-     "text": "an airplane with an engine of more than 200 horsepower"
+     "text": "(an airplane with an engine of more than 200 horsepower)"
     },
     {
      "ref": "14 CFR 61.31",
@@ -915,7 +915,7 @@
      "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
      "url": "https://www.ecfr.gov/current/title-14/section-91.205",
      "src": "FAR",
-     "text": "1) Airspeed indicator. (2) Altimeter. (3) Magnetic direction indicator. (4) Tachometer for each engine. (5) Oil pressure gauge for each engine using pressure system. (6) Temperature gauge for each liquid-cooled engine. (7) Oil temperature gauge for each air-cooled engine."
+     "text": "(1) Airspeed indicator. (2) Altimeter. (3) Magnetic direction indicator. (4) Tachometer for each engine. (5) Oil pressure gauge for each engine using pressure system. (6) Temperature gauge for each liquid-cooled engine. (7) Oil temperature gauge for each air-cooled engine."
     },
     {
      "ref": "14 CFR 91.205",
@@ -970,6 +970,462 @@
      "text": "One spare set of fuses, or three spare fuses of each kind required, that are accessible to the pilot in flight."
     }
    ]
+  },
+  {
+   "id": "47282aac25",
+   "area": "airworthiness",
+   "acs": "PA.I.B.K1a",
+   "acs_text": "Location and expiration dates of required aircraft certificates",
+   "title": "ARROW",
+   "body": "Check that these are on board before you fly. One of them is only for flights outside the United States or airplanes over 12,500 pounds.",
+   "sources": [
+    {
+     "ref": "AFH p. 2-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=41",
+     "src": "AFH",
+     "text": "The pilot needs to determine that the following documents are, as appropriate, on board, attached, or affixed to the airplane"
+    },
+    {
+     "ref": "AFH p. 2-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=41",
+     "src": "AFH",
+     "text": "Current Airworthiness Certificate"
+    },
+    {
+     "ref": "AFH p. 2-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=41",
+     "src": "AFH",
+     "text": "Current Registration Certificate"
+    },
+    {
+     "ref": "AFH p. 2-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=41",
+     "src": "AFH",
+     "text": "Radio station license for flights outside the United States or airplanes greater than 12,500 pounds"
+    },
+    {
+     "ref": "AFH p. 2-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=41",
+     "src": "AFH",
+     "text": "Operating limitations, which may be in the form of an FAA-approved AFM/POH, placards, instrument markings, or any combination thereof"
+    },
+    {
+     "ref": "AFH p. 2-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=41",
+     "src": "AFH",
+     "text": "Current weight and balance data"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Papers to have in the airplane",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "A",
+      "Airworthiness certificate",
+      1
+     ],
+     [
+      "R",
+      "Registration certificate",
+      2
+     ],
+     [
+      "R",
+      "Radio station license, for flights outside the United States",
+      3
+     ],
+     [
+      "O",
+      "Operating limitations: flight manual, placards, instrument markings",
+      4
+     ],
+     [
+      "W",
+      "Weight and balance data",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "1a90e19ad6",
+   "area": "airworthiness",
+   "acs": "PA.I.B.K3",
+   "acs_text": "Equipment requirements for day and night VFR flight, including:",
+   "title": "A TOMATO FLAMES",
+   "body": "What a powered aircraft with a standard airworthiness certificate must have, in working order. The word leaves out shoulder harnesses (small airplanes made after July 18, 1978) and, for hire over water beyond gliding distance of shore, flotation gear and a pyrotechnic signaling device.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "unless that aircraft contains the instruments and equipment specified in those paragraphs (or FAA-approved equivalents) for that type of operation, and those instruments and items of equipment are in operable condition."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(1) Airspeed indicator."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(4) Tachometer for each engine."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(5) Oil pressure gauge for each engine using pressure system."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(8) Manifold pressure gauge for each altitude engine."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(2) Altimeter."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(6) Temperature gauge for each liquid-cooled engine."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(7) Oil temperature gauge for each air-cooled engine."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(9) Fuel gauge indicating the quantity of fuel in each tank."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(10) Landing gear position indicator, if the aircraft has a retractable landing gear."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(11) For small civil airplanes certificated after March 11, 1996, in accordance with part 23 of this chapter, an approved aviation red or aviation white anticollision light system."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(3) Magnetic direction indicator."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(15) An emergency locator transmitter, if required by § 91.207."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(13) An approved safety belt with an approved metal-to-metal latching device, or other approved restraint system for each occupant 2 years of age or older."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(14) For small civil airplanes manufactured after July 18, 1978, an approved shoulder harness or restraint system for each front seat."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(12) If the aircraft is operated for hire over water and beyond power-off gliding distance from shore, approved flotation gear readily available to each occupant and, unless the aircraft is operating under part 121 of this subchapter, at least one pyrotechnic signaling device."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Equipment for VFR by day",
+    "seen": [
+     "Pilot Institute, A-TOMATO-FLAMES",
+     "https://pilotinstitute.com/a-tomato-flames/"
+    ],
+    "letters": [
+     [
+      "A",
+      "Airspeed indicator",
+      1
+     ],
+     [
+      "T",
+      "Tachometer for each engine",
+      2
+     ],
+     [
+      "O",
+      "Oil pressure gauge for each engine that uses a pressure system",
+      3
+     ],
+     [
+      "M",
+      "Manifold pressure gauge for each altitude engine",
+      4
+     ],
+     [
+      "A",
+      "Altimeter",
+      5
+     ],
+     [
+      "T",
+      "Temperature gauge for each liquid-cooled engine",
+      6
+     ],
+     [
+      "O",
+      "Oil temperature gauge for each air-cooled engine",
+      7
+     ],
+     [
+      "F",
+      "Fuel gauge for each tank",
+      8
+     ],
+     [
+      "L",
+      "Landing gear position indicator, if the gear retracts",
+      9
+     ],
+     [
+      "A",
+      "Anticollision lights, on small airplanes certificated after March 11, 1996",
+      10
+     ],
+     [
+      "M",
+      "Magnetic direction indicator (the compass)",
+      11
+     ],
+     [
+      "E",
+      "Emergency locator transmitter, if 91.207 requires one",
+      12
+     ],
+     [
+      "S",
+      "Safety belts",
+      13
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d5c4b02170",
+   "area": "airworthiness",
+   "acs": "PA.XI.A.K3",
+   "acs_text": "Airplane equipment and lighting requirements for night operations.",
+   "title": "FLAPS for night VFR",
+   "body": "You need everything on the day list, plus these. One of them is only for aircraft operated for hire.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(6) One spare set of fuses, or three spare fuses of each kind required, that are accessible to the pilot in flight."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(4) If the aircraft is operated for hire, one electric landing light."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(3) An approved aviation red or aviation white anticollision light system on all U.S.-registered civil aircraft."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "For VFR flight at night, the following instruments and equipment are required: (1) Instruments and equipment specified in paragraph (b) of this section. (2) Approved position lights."
+    },
+    {
+     "ref": "14 CFR 91.205",
+     "title": "§ 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.205",
+     "src": "FAR",
+     "text": "(5) An adequate source of electrical energy for all installed electrical and radio equipment."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "What night VFR adds to the day list",
+    "seen": [
+     "Pilot Institute, A-TOMATO-FLAMES",
+     "https://pilotinstitute.com/a-tomato-flames/"
+    ],
+    "letters": [
+     [
+      "F",
+      "Fuses: one spare set, or three of each kind",
+      0
+     ],
+     [
+      "L",
+      "Landing light, if operated for hire",
+      1
+     ],
+     [
+      "A",
+      "Anticollision light system",
+      2
+     ],
+     [
+      "P",
+      "Position lights",
+      3
+     ],
+     [
+      "S",
+      "Source of electrical energy",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "935badb4ff",
+   "area": "airworthiness",
+   "acs": "PA.I.B.K1b",
+   "acs_text": "Required inspections and airplane logbook documentation",
+   "title": "AV1ATE",
+   "body": "Two of these are only for IFR. One is only for carrying people for hire, or for giving flight instruction for hire in an aircraft the instructor provides.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.409",
+     "title": "§ 91.409 Inspections.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.409",
+     "src": "FAR",
+     "text": "within the preceding 12 calendar months, it has had— (1) An annual inspection"
+    },
+    {
+     "ref": "14 CFR 91.171",
+     "title": "§ 91.171 VOR equipment check for IFR operations.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.171",
+     "src": "FAR",
+     "text": "No person may operate a civil aircraft under IFR using the VOR system of radio navigation unless the VOR equipment of that aircraft— (1) Is maintained, checked, and inspected under an approved procedure; or (2) Has been operationally checked within the preceding 30 days"
+    },
+    {
+     "ref": "14 CFR 91.409",
+     "title": "§ 91.409 Inspections.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.409",
+     "src": "FAR",
+     "text": "no person may operate an aircraft carrying any person (other than a crewmember) for hire, and no person may give flight instruction for hire in an aircraft which that person provides, unless within the preceding 100 hours of time in service the aircraft has received an annual or 100-hour inspection"
+    },
+    {
+     "ref": "14 CFR 91.411",
+     "title": "§ 91.411 Altimeter system and altitude reporting equipment tests and inspections.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.411",
+     "src": "FAR",
+     "text": "No person may operate an airplane, or helicopter, in controlled airspace under IFR unless— (1) Within the preceding 24 calendar months, each static pressure system, each altimeter instrument, and each automatic pressure altitude reporting system has been tested and inspected"
+    },
+    {
+     "ref": "14 CFR 91.413",
+     "title": "§ 91.413 ATC transponder tests and inspections.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.413",
+     "src": "FAR",
+     "text": "within the preceding 24 calendar months, the ATC transponder has been tested and inspected"
+    },
+    {
+     "ref": "14 CFR 91.207",
+     "title": "§ 91.207 Emergency locator transmitters.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.207",
+     "src": "FAR",
+     "text": "must be inspected within 12 calendar months after the last inspection"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Inspections that must be up to date",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "A",
+      "Annual inspection: 12 calendar months",
+      0
+     ],
+     [
+      "V",
+      "VOR check: 30 days, for IFR",
+      1
+     ],
+     [
+      "1",
+      "100-hour inspection, for hire",
+      2
+     ],
+     [
+      "A",
+      "Altimeter and static system: 24 calendar months, for IFR",
+      3
+     ],
+     [
+      "T",
+      "Transponder: 24 calendar months",
+      4
+     ],
+     [
+      "E",
+      "Emergency locator transmitter: 12 calendar months",
+      5
+     ]
+    ]
+   }
   },
   {
    "id": "b1c1ce5226",
@@ -1139,7 +1595,7 @@
      "title": "§ 91.17 Alcohol or drugs.",
      "url": "https://www.ecfr.gov/current/title-14/section-91.17",
      "src": "FAR",
-     "text": "except a medical patient under proper care) to be carried in that aircraft."
+     "text": "(except a medical patient under proper care) to be carried in that aircraft."
     }
    ]
   },
@@ -1746,6 +2202,336 @@
      "text": "To be considered timely, reports must be delivered or postmarked within 10 days of the incident unless that period is extended for good cause."
     }
    ]
+  },
+  {
+   "id": "22de4b8fec",
+   "area": "rules",
+   "acs": "PA.I.D.K1",
+   "acs_text": "Route planning, including consideration of different classes and special use airspace (SUA) and selection of appropriate and available navigation/communication systems and facilities.",
+   "title": "NWKRAFT",
+   "body": "The pilot in command must become familiar with all available information before a flight. Some of these apply to any flight, the others to flights under IFR or away from an airport.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.103",
+     "title": "§ 91.103 Preflight action.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.103",
+     "src": "FAR",
+     "text": "Each pilot in command shall, before beginning a flight, become familiar with all available information concerning that flight."
+    },
+    {
+     "ref": "AIM 5-1-3",
+     "title": "Notice to Airmen (NOTAM) System",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap5_section_1.html",
+     "src": "AIM",
+     "text": "directs pilots to become familiar with all available information concerning a planned flight prior to departure, including NOTAMs."
+    },
+    {
+     "ref": "14 CFR 91.103",
+     "title": "§ 91.103 Preflight action.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.103",
+     "src": "FAR",
+     "text": "For a flight under IFR or a flight not in the vicinity of an airport, weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known traffic delays of which the pilot in command has been advised by ATC"
+    },
+    {
+     "ref": "14 CFR 91.103",
+     "title": "§ 91.103 Preflight action.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.103",
+     "src": "FAR",
+     "text": "For any flight, runway lengths at airports of intended use, and the following takeoff and landing distance information"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "What to know before a flight",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "N",
+      "NOTAMs",
+      1
+     ],
+     [
+      "W",
+      "Weather reports and forecasts",
+      2
+     ],
+     [
+      "K",
+      "Known traffic delays",
+      2
+     ],
+     [
+      "R",
+      "Runway lengths at the airports you will use",
+      3
+     ],
+     [
+      "A",
+      "Alternatives, if you cannot complete the flight",
+      2
+     ],
+     [
+      "F",
+      "Fuel requirements",
+      2
+     ],
+     [
+      "T",
+      "Takeoff and landing distances",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "6ecf121814",
+   "area": "rules",
+   "acs": "PA.II.B.K1",
+   "acs_text": "Passenger briefing requirements, including operation and required use of safety restraint systems.",
+   "title": "SAFETY briefing",
+   "body": "The Pilot's Handbook gives this list for briefing passengers. The last one is a question.",
+   "sources": [
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Brief passengers using the SAFETY list"
+    },
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Seat belts fastened for taxi, takeoff, landing Shoulder harness fastened for takeoff, landing Seat position adjusted and locked in place"
+    },
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Air vents (location and operation) All environmental controls (discussed) Action in case of any passenger discomfort"
+    },
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Fire extinguisher (location and operation)"
+    },
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Exit doors (how to secure; how to open) Emergency evacuation plan Emergency/survival kit (location and contents)"
+    },
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Traffic (scanning, spotting, notifying pilot) Talking, (“sterile flight deck” expectations)"
+    },
+    {
+     "ref": "PHAK p. 2-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=64",
+     "src": "PHAK",
+     "text": "Your questions? (Speak up!)"
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "What to tell your passengers",
+    "letters": [
+     [
+      "S",
+      "Seat belts, shoulder harnesses, seat position",
+      1
+     ],
+     [
+      "A",
+      "Air vents, environmental controls, what to do about discomfort",
+      2
+     ],
+     [
+      "F",
+      "Fire extinguisher: where it is and how it works",
+      3
+     ],
+     [
+      "E",
+      "Exit doors, evacuation plan, survival kit",
+      4
+     ],
+     [
+      "T",
+      "Traffic to spot, and when not to talk",
+      5
+     ],
+     [
+      "Y",
+      "Your questions?",
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "0a20dfd7be",
+   "area": "rules",
+   "acs": "PA.I.D.K2",
+   "acs_text": "Altitude selection accounting for terrain and obstacles, glide distance of airplane, VFR cruising altitudes, and effect of wind.",
+   "title": "NEODD SWEVEN",
+   "body": "For level cruise more than 3,000 feet above the surface and below 18,000 feet MSL. Go by the magnetic course.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.159",
+     "title": "§ 91.159 VFR cruising altitude or flight level.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.159",
+     "src": "FAR",
+     "text": "each person operating an aircraft under VFR in level cruising flight more than 3,000 feet above the surface shall maintain the appropriate altitude or flight level prescribed below"
+    },
+    {
+     "ref": "14 CFR 91.159",
+     "title": "§ 91.159 VFR cruising altitude or flight level.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.159",
+     "src": "FAR",
+     "text": "When operating below 18,000 feet MSL and"
+    },
+    {
+     "ref": "14 CFR 91.159",
+     "title": "§ 91.159 VFR cruising altitude or flight level.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.159",
+     "src": "FAR",
+     "text": "On a magnetic course of zero degrees through 179 degrees, any odd thousand foot MSL altitude + 500 feet (such as 3,500, 5,500, or 7,500)"
+    },
+    {
+     "ref": "14 CFR 91.159",
+     "title": "§ 91.159 VFR cruising altitude or flight level.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.159",
+     "src": "FAR",
+     "text": "On a magnetic course of 180 degrees through 359 degrees, any even thousand foot MSL altitude + 500 feet (such as 4,500, 6,500, or 8,500)."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "VFR cruising altitudes",
+    "seen": [
+     "Infinite Flight community, cruising altitudes",
+     "https://community.infiniteflight.com/t/cruising-altitudes/446448"
+    ],
+    "letters": [
+     [
+      "NE ODD",
+      "Course 0 to 179 degrees: odd thousands plus 500 feet",
+      2
+     ],
+     [
+      "SW EVEN",
+      "Course 180 to 359 degrees: even thousands plus 500 feet",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "b4ba83122f",
+   "area": "rules",
+   "acs": "PA.III.B.K3",
+   "acs_text": "Right-of-way rules.",
+   "title": "BGAAR",
+   "body": "When different categories converge, the one higher on this list has the right-of-way. The rule does not rank the last two against each other. It puts an aircraft in distress ahead of all of them, and one towing or refueling ahead of every other powered aircraft.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.113",
+     "title": "§ 91.113 Right-of-way rules: Except water operations.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.113",
+     "src": "FAR",
+     "text": "An aircraft in distress has the right-of-way over all other air traffic."
+    },
+    {
+     "ref": "14 CFR 91.113",
+     "title": "§ 91.113 Right-of-way rules: Except water operations.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.113",
+     "src": "FAR",
+     "text": "(1) A balloon has the right-of-way over any other category of aircraft"
+    },
+    {
+     "ref": "14 CFR 91.113",
+     "title": "§ 91.113 Right-of-way rules: Except water operations.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.113",
+     "src": "FAR",
+     "text": "(2) A glider has the right-of-way over powered aircraft."
+    },
+    {
+     "ref": "14 CFR 91.113",
+     "title": "§ 91.113 Right-of-way rules: Except water operations.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.113",
+     "src": "FAR",
+     "text": "(3) An airship has the right-of-way over all other powered aircraft, except for an aircraft towing or refueling other aircraft."
+    },
+    {
+     "ref": "14 CFR 1.1",
+     "title": "§ 1.1 General definitions.",
+     "url": "https://www.ecfr.gov/current/title-14/section-1.1",
+     "src": "FAR",
+     "text": "Airplane means an engine-driven fixed-wing aircraft heavier than air"
+    },
+    {
+     "ref": "14 CFR 1.1",
+     "title": "§ 1.1 General definitions.",
+     "url": "https://www.ecfr.gov/current/title-14/section-1.1",
+     "src": "FAR",
+     "text": "Rotorcraft means a heavier-than-air aircraft that depends principally for its support in flight on the lift generated by one or more rotors."
+    },
+    {
+     "ref": "14 CFR 91.113",
+     "title": "§ 91.113 Right-of-way rules: Except water operations.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.113",
+     "src": "FAR",
+     "text": "(4) An aircraft towing or refueling other aircraft has the right-of-way over all other powered aircraft."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Right-of-way between categories",
+    "seen": [
+     "CFI Notebook, right-of-way rules",
+     "https://www.cfinotebook.net/notebook/rules-and-regulations/right-of-way"
+    ],
+    "letters": [
+     [
+      "B",
+      "Balloon: ahead of every other category",
+      1
+     ],
+     [
+      "G",
+      "Glider: ahead of powered aircraft",
+      2
+     ],
+     [
+      "A",
+      "Airship: ahead of other powered aircraft",
+      3
+     ],
+     [
+      "A",
+      "Airplane",
+      4
+     ],
+     [
+      "R",
+      "Rotorcraft",
+      5
+     ]
+    ]
+   }
   },
   {
    "id": "68312eb269",
@@ -2369,6 +3155,338 @@
    ]
   },
   {
+   "id": "a807d94da0",
+   "area": "airspace",
+   "acs": "PA.I.E.K1",
+   "acs_text": "Airspace classes and associated requirements and limitations.",
+   "title": "Airspace, letter by letter",
+   "body": "Each word starts with the letter of its class. Even the last one still has weather minimums.",
+   "sources": [
+    {
+     "ref": "AIM 3-2-2",
+     "title": "Class A Airspace",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html",
+     "src": "AIM",
+     "text": "Generally, that airspace from 18,000 feet MSL up to and including FL 600"
+    },
+    {
+     "ref": "AIM 3-2-3",
+     "title": "Class B Airspace",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html",
+     "src": "AIM",
+     "text": "Generally, that airspace from the surface to 10,000 feet MSL surrounding the nation’s busiest airports in terms of IFR operations or passenger enplanements."
+    },
+    {
+     "ref": "AIM 3-2-4",
+     "title": "Class C Airspace",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html",
+     "src": "AIM",
+     "text": "surrounding those airports that have an operational control tower, are serviced by a radar approach control, and that have a certain number of IFR operations or passenger enplanements."
+    },
+    {
+     "ref": "AIM 3-2-5",
+     "title": "Class D Airspace",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_2.html",
+     "src": "AIM",
+     "text": "Two-way radio communication must be established with the ATC facility providing ATC services prior to entry"
+    },
+    {
+     "ref": "PHAK p. G-7",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=483",
+     "src": "PHAK",
+     "text": "Airspace that is not Class A, Class B, Class C, or Class D, and is controlled airspace."
+    },
+    {
+     "ref": "AIM 3-3-1",
+     "title": "General",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_3.html",
+     "src": "AIM",
+     "text": "Class G airspace (uncontrolled) is that portion of airspace that has not been designated as Class A, Class B, Class C, Class D, or Class E airspace."
+    },
+    {
+     "ref": "14 CFR 91.155",
+     "title": "§ 91.155 Basic VFR weather minimums.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.155",
+     "src": "FAR",
+     "text": "Class G: 1,200 feet or less above the surface (regardless of MSL altitude) For aircraft other than helicopters: Day, except as provided in § 91.155(b) 1 statute mile Clear of clouds."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "One word for each class",
+    "seen": [
+     "Brainscape, airspace flashcards",
+     "https://www.brainscape.com/flashcards/airspace-8550167/packs/14410705"
+    ],
+    "letters": [
+     [
+      "A",
+      "Altitude: 18,000 feet MSL up to FL 600",
+      0
+     ],
+     [
+      "B",
+      "Big: around the busiest airports",
+      1
+     ],
+     [
+      "C",
+      "Crowded: airports with a tower and radar approach control",
+      2
+     ],
+     [
+      "D",
+      "Dialogue: two-way radio contact before you enter",
+      3
+     ],
+     [
+      "E",
+      "Elsewhere: controlled airspace that is not A, B, C or D",
+      4
+     ],
+     [
+      "G",
+      "Go for it: uncontrolled",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "6ef809259d",
+   "area": "airspace",
+   "acs": "PA.I.E.K1",
+   "acs_text": "Airspace classes and associated requirements and limitations.",
+   "title": "3-152",
+   "body": "For Class C, Class D, and Class E below 10,000 feet MSL. Class G below 10,000 feet uses the same numbers at night, with an exception close in the traffic pattern.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.155",
+     "title": "§ 91.155 Basic VFR weather minimums.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.155",
+     "src": "FAR",
+     "text": "Class C 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal. Class D 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal."
+    },
+    {
+     "ref": "14 CFR 91.155",
+     "title": "§ 91.155 Basic VFR weather minimums.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.155",
+     "src": "FAR",
+     "text": "Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal."
+    },
+    {
+     "ref": "14 CFR 91.155",
+     "title": "§ 91.155 Basic VFR weather minimums.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.155",
+     "src": "FAR",
+     "text": "Night, except as provided in § 91.155(b) 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "VFR weather minimums below 10,000 feet",
+    "seen": [
+     "Fly Away Simulation, VFR weather minimums",
+     "https://flyawaysimulation.com/ask/answers/vfr-weather-minimums-cloud-clearance-chart/"
+    ],
+    "letters": [
+     [
+      "3",
+      "3 statute miles visibility",
+      1
+     ],
+     [
+      "1",
+      "1,000 feet above clouds",
+      1
+     ],
+     [
+      "5",
+      "500 feet below clouds",
+      1
+     ],
+     [
+      "2",
+      "2,000 feet horizontally from clouds",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "231bc55a0c",
+   "area": "airspace",
+   "acs": "PA.I.E.K1",
+   "acs_text": "Airspace classes and associated requirements and limitations.",
+   "title": "5-111",
+   "body": "For Class E at or above 10,000 feet MSL. Class G uses the same numbers up there once you are more than 1,200 feet above the surface.",
+   "sources": [
+    {
+     "ref": "14 CFR 91.155",
+     "title": "§ 91.155 Basic VFR weather minimums.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.155",
+     "src": "FAR",
+     "text": "At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal."
+    },
+    {
+     "ref": "14 CFR 91.155",
+     "title": "§ 91.155 Basic VFR weather minimums.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.155",
+     "src": "FAR",
+     "text": "More than 1,200 feet above the surface and at or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "VFR weather minimums at 10,000 feet and above",
+    "seen": [
+     "Fly Away Simulation, VFR weather minimums",
+     "https://flyawaysimulation.com/ask/answers/vfr-weather-minimums-cloud-clearance-chart/"
+    ],
+    "letters": [
+     [
+      "5",
+      "5 statute miles visibility",
+      0
+     ],
+     [
+      "1",
+      "1,000 feet above clouds",
+      0
+     ],
+     [
+      "1",
+      "1,000 feet below clouds",
+      0
+     ],
+     [
+      "1",
+      "1 statute mile horizontally from clouds",
+      0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "3098df9063",
+   "area": "airspace",
+   "acs": "PA.I.E.K3",
+   "acs_text": "Special use airspace (SUA), special flight rules areas (SFRA), temporary flight restrictions (TFR), and other airspace areas.",
+   "title": "MCPRAWN",
+   "body": "Special use airspace is where an activity must be confined because of its nature, or where aircraft that are not part of it are limited.",
+   "sources": [
+    {
+     "ref": "AIM 3-4-1",
+     "title": "General",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "Special use airspace (SUA) consists of that airspace wherein activities must be confined because of their nature, or wherein limitations are imposed upon aircraft operations that are not a part of those activities, or both."
+    },
+    {
+     "ref": "AIM 3-4-5",
+     "title": "Military Operations Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "MOAs consist of airspace of defined vertical and lateral limits established for the purpose of separating certain military training activities from IFR traffic."
+    },
+    {
+     "ref": "AIM 3-4-7",
+     "title": "Controlled Firing Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "its activities are suspended immediately when spotter aircraft, radar, or ground lookout positions indicate an aircraft might be approaching the area."
+    },
+    {
+     "ref": "AIM 3-4-2",
+     "title": "Prohibited Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "Prohibited areas contain airspace of defined dimensions identified by an area on the surface of the earth within which the flight of aircraft is prohibited."
+    },
+    {
+     "ref": "AIM 3-4-3",
+     "title": "Restricted Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "within which the flight of aircraft, while not wholly prohibited, is subject to restrictions."
+    },
+    {
+     "ref": "AIM 3-4-6",
+     "title": "Alert Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "Alert areas are depicted on aeronautical charts to inform nonparticipating pilots of areas that may contain a high volume of pilot training or an unusual type of aerial activity."
+    },
+    {
+     "ref": "AIM 3-4-4",
+     "title": "Warning Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "A warning area is airspace of defined dimensions, extending from three nautical miles outward from the coast of the U.S., that contains activity that may be hazardous to nonparticipating aircraft."
+    },
+    {
+     "ref": "AIM 3-4-8",
+     "title": "National Security Areas",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "Pilots are requested to voluntarily avoid flying through the depicted NSA."
+    },
+    {
+     "ref": "AIM 3-4-1",
+     "title": "General",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap3_section_4.html",
+     "src": "AIM",
+     "text": "SUA areas are depicted on aeronautical charts, except for controlled firing areas (CFA), temporary military operations areas (MOA), and temporary restricted areas."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Kinds of special use airspace",
+    "seen": [
+     "CFI Notebook, special use airspace",
+     "https://www.cfinotebook.net/notebook/national-airspace-system/special-use-airspace"
+    ],
+    "letters": [
+     [
+      "M",
+      "Military operations area: military training, kept apart from IFR traffic",
+      1
+     ],
+     [
+      "C",
+      "Controlled firing area: activity stops when an aircraft approaches",
+      2
+     ],
+     [
+      "P",
+      "Prohibited area: no flight",
+      3
+     ],
+     [
+      "R",
+      "Restricted area: flight is subject to restrictions",
+      4
+     ],
+     [
+      "A",
+      "Alert area: a lot of pilot training, or unusual flying",
+      5
+     ],
+     [
+      "W",
+      "Warning area: possible hazards, from 3 nautical miles off the coast outward",
+      6
+     ],
+     [
+      "N",
+      "National security area: you are asked to avoid it",
+      7
+     ]
+    ]
+   }
+  },
+  {
    "id": "51f4b8c693",
    "area": "airports",
    "acs": "PA.II.D.K3",
@@ -2631,7 +3749,7 @@
      "title": "Visual Glideslope Indicators",
      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
      "src": "AIM",
-     "text": "PAPI) uses light units similar to the VASI but are installed in a single row of either two or four light units."
+     "text": "(PAPI) uses light units similar to the VASI but are installed in a single row of either two or four light units."
     },
     {
      "ref": "AIM 2-1-2",
@@ -3030,6 +4148,125 @@
    ]
   },
   {
+   "id": "f8f6a31f4b",
+   "area": "airports",
+   "acs": "PA.II.D.K3",
+   "acs_text": "Airport markings, signs, and lights.",
+   "title": "Red over white",
+   "body": "\"Red over white, you're alright.\" Each light is white in the upper part of its beam and red in the lower part, so the colors tell you how high you are.",
+   "sources": [
+    {
+     "ref": "AIM 2-1-2",
+     "title": "Visual Glideslope Indicators",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_1.html",
+     "src": "AIM",
+     "text": "Each light unit projects a beam of light having a white segment in the upper part of the beam and red segment in the lower part of the beam."
+    },
+    {
+     "ref": "PHAK p. 14-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=350",
+     "src": "PHAK",
+     "text": "a white segment in the upper part of the beam and a red segment in the lower part of the beam. The lights are arranged so the pilot sees the combination of lights shown in Figure 14-29 to indicate below, on, or above the glidepath."
+    },
+    {
+     "ref": "PHAK p. G-33",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=509",
+     "src": "PHAK",
+     "text": "A pilot on the correct glideslope will see red lights over white lights."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Reading a two-bar VASI",
+    "seen": [
+     "Wikipedia, visual approach slope indicator",
+     "https://en.wikipedia.org/wiki/Visual_approach_slope_indicator"
+    ],
+    "letters": [
+     [
+      "WHITE OVER WHITE",
+      "\"High as a kite\": above the glidepath",
+      1
+     ],
+     [
+      "RED OVER WHITE",
+      "\"Alright\": on the glidepath",
+      2
+     ],
+     [
+      "RED OVER RED",
+      "\"Dead\": below the glidepath",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "7afc715c29",
+   "area": "airports",
+   "acs": "PA.II.D.K3",
+   "acs_text": "Airport markings, signs, and lights.",
+   "title": "Black square, you're there",
+   "body": "The background color tells you what kind of sign it is.",
+   "sources": [
+    {
+     "ref": "AIM 2-3-9",
+     "title": "Location Signs",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html",
+     "src": "AIM",
+     "text": "This sign has a black background with a yellow inscription and yellow border, as shown in FIG 2-3-30. The inscription is the designation of the taxiway on which the aircraft is located."
+    },
+    {
+     "ref": "AIM 2-3-9",
+     "title": "Location Signs",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html",
+     "src": "AIM",
+     "text": "Location signs are used to identify either a taxiway or runway on which the aircraft is located."
+    },
+    {
+     "ref": "AIM 2-3-10",
+     "title": "Direction Signs",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html",
+     "src": "AIM",
+     "text": "Direction signs have a yellow background with a black inscription. The inscription identifies the designation(s) of the intersecting taxiway(s) leading out of the intersection that a pilot would normally be expected to turn onto or hold short of. Each designation is accompanied by an arrow indicating the direction of the turn."
+    },
+    {
+     "ref": "AIM 2-3-8",
+     "title": "Mandatory Instruction Signs",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap2_section_3.html",
+     "src": "AIM",
+     "text": "These signs have a red background with a white inscription and are used to denote: 1. An entrance to a runway or critical area; and 2. Areas where an aircraft is prohibited from entering."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Airport signs by color",
+    "seen": [
+     "AOPA Flight Training, August 2021",
+     "https://www.aopa.org/news-and-media/all-news/2021/august/flight-training-magazine/airport-signage"
+    ],
+    "letters": [
+     [
+      "BLACK",
+      "Location: the taxiway or runway you are on",
+      0
+     ],
+     [
+      "YELLOW",
+      "Direction: taxiways you can turn onto, with arrows",
+      2
+     ],
+     [
+      "RED",
+      "Mandatory: a runway entrance, or an area you may not enter",
+      3
+     ]
+    ]
+   }
+  },
+  {
    "id": "ab3f2c24c1",
    "area": "communications",
    "acs": "PA.III.B.K4",
@@ -3368,6 +4605,151 @@
      "text": "Where there is no tower, FSS, or UNICOM station on the airport, use MULTICOM frequency 122.9 for self-announce procedures."
     }
    ]
+  },
+  {
+   "id": "3616945792",
+   "area": "communications",
+   "acs": "PA.III.A.K2",
+   "acs_text": "Proper radio communication procedures and air traffic control (ATC) phraseology.",
+   "title": "The 4 Ws",
+   "body": "Say them in this order the first time you call a facility.",
+   "sources": [
+    {
+     "ref": "AIM 4-2-3",
+     "title": "Contact Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+     "src": "AIM",
+     "text": "(a) Name of the facility being called"
+    },
+    {
+     "ref": "AIM 4-2-3",
+     "title": "Contact Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+     "src": "AIM",
+     "text": "(b) Your full aircraft identification as filed in the flight plan"
+    },
+    {
+     "ref": "AIM 4-2-3",
+     "title": "Contact Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+     "src": "AIM",
+     "text": "(c) When operating on an airport surface, state your position."
+    },
+    {
+     "ref": "AIM 4-2-3",
+     "title": "Contact Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+     "src": "AIM",
+     "text": "(d) The type of message to follow or your request if it is short"
+    },
+    {
+     "ref": "AIM 4-2-3",
+     "title": "Contact Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+     "src": "AIM",
+     "text": "“Columbia Ground, Cessna Three One Six Zero Foxtrot, south ramp, I-F-R Memphis.”"
+    },
+    {
+     "ref": "AIM 4-2-3",
+     "title": "Contact Procedures",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_2.html",
+     "src": "AIM",
+     "text": "Use the following format: (a) Name of the facility being called; (b) Your full aircraft identification as filed in the flight plan"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Your first radio call",
+    "seen": [
+     "AOPA Flight Training, July 2007",
+     "https://www.aopa.org/news-and-media/all-news/2007/july/flight-training-magazine/talk-radio"
+    ],
+    "letters": [
+     [
+      "W",
+      "Who you are calling: the name of the facility",
+      0
+     ],
+     [
+      "W",
+      "Who you are: your full aircraft identification",
+      1
+     ],
+     [
+      "W",
+      "Where you are: your position, if you are on the airport surface",
+      2
+     ],
+     [
+      "W",
+      "What you want: your request, if it is short",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "eccf09dd43",
+   "area": "communications",
+   "acs": "PA.III.A.K4",
+   "acs_text": "Appropriate use of transponder(s).",
+   "title": "Hi Jack, I can't talk",
+   "body": "\"Hi Jack, I can't talk; there's an emergency.\" Each part of the sentence is one code, in rising order.",
+   "sources": [
+    {
+     "ref": "AIM 4-1-20",
+     "title": "Transponder and ADS-B Out Operation",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+     "src": "AIM",
+     "text": "Only nondiscrete Code 7500 will be decoded as the hijack code."
+    },
+    {
+     "ref": "AIM 6-4-2",
+     "title": "Transponder Operation During Two-way Communications Failure",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_4.html",
+     "src": "AIM",
+     "text": "If an aircraft with a coded radar beacon transponder experiences a loss of two-way radio capability, the pilot should adjust the transponder to reply on Mode A/3, Code 7600."
+    },
+    {
+     "ref": "AIM 6-3-2",
+     "title": "Obtaining Emergency Assistance",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html",
+     "src": "AIM",
+     "text": "If unable to immediately establish communications with an air traffic facility/agency, squawk Mode A/3, Code 7700/Emergency and Mode C."
+    },
+    {
+     "ref": "AIM 4-1-20",
+     "title": "Transponder and ADS-B Out Operation",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+     "src": "AIM",
+     "text": "When making routine code changes, pilots should avoid inadvertent selection of Codes 7500, 7600 or 7700 thereby causing momentary false alarms at automated ground facilities."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Emergency transponder codes",
+    "seen": [
+     "Pilot Institute, squawk codes",
+     "https://pilotinstitute.com/squawk-codes-list/"
+    ],
+    "letters": [
+     [
+      "7500",
+      "\"Hi Jack\": hijacking",
+      0
+     ],
+     [
+      "7600",
+      "\"I can't talk\": radio failure",
+      1
+     ],
+     [
+      "7700",
+      "\"There's an emergency\"",
+      2
+     ]
+    ]
+   }
   },
   {
    "id": "afc09d7687",
@@ -4190,7 +5572,7 @@
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=317",
      "src": "PHAK",
-     "text": "BKN008 OVC012CB, VV003)."
+     "text": "(BKN008 OVC012CB, VV003)."
     },
     {
      "ref": "PHAK p. 13-8",
@@ -4868,6 +6250,213 @@
      "text": "The use of VFR waypoints does not relieve the pilot of any responsibility to comply with the operational requirements of 14 CFR part 91."
     }
    ]
+  },
+  {
+   "id": "e5f84e3e2e",
+   "area": "navigation",
+   "acs": "PA.VI.A.K5a",
+   "acs_text": "Determining heading, speed, and course",
+   "title": "East is least",
+   "body": "Use it to turn a true course into a magnetic course. The other half of the phrase is \"west is best\".",
+   "sources": [
+    {
+     "ref": "PHAK p. 16-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=395",
+     "src": "PHAK",
+     "text": "One method for remembering whether to add or subtract variation is the phrase “east is least (subtract) and west is best (add).”"
+    },
+    {
+     "ref": "PHAK p. 16-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=395",
+     "src": "PHAK",
+     "text": "if variation is west, add; if east, subtract."
+    },
+    {
+     "ref": "PHAK p. 8-24",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=226",
+     "src": "PHAK",
+     "text": "the variation is 14° east. To fly a true course of 180° there, the pilot would have to subtract the variation and fly a magnetic course of 166°."
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Which way to apply variation",
+    "letters": [
+     [
+      "EAST",
+      "Least: subtract the variation",
+      1
+     ],
+     [
+      "WEST",
+      "Best: add the variation",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dd1d34da97",
+   "area": "navigation",
+   "acs": "PA.VI.A.K5a",
+   "acs_text": "Determining heading, speed, and course",
+   "title": "TVMDC",
+   "body": "Work down the letters. The two corrections must be applied in this order.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=227",
+     "src": "PHAK",
+     "text": "The corrections for variation and deviation must be applied in the correct sequence as shown below, starting from the true course desired."
+    },
+    {
+     "ref": "PHAK p. 8-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=227",
+     "src": "PHAK",
+     "text": "True Course (180°) ± Variation (+10°) = Magnetic Course (190°)"
+    },
+    {
+     "ref": "PHAK p. 8-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=227",
+     "src": "PHAK",
+     "text": "Magnetic Course (190°, from step 1) ± Deviation (–2°, from correction card) = Compass Course (188°)"
+    },
+    {
+     "ref": "PHAK p. 8-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=227",
+     "src": "PHAK",
+     "text": "to steer a true course of 180°, the pilot would follow a compass course of 188°."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "From true course to compass course",
+    "seen": [
+     "Wikipedia, heading (navigation)",
+     "https://en.wikipedia.org/wiki/Heading_(navigation)"
+    ],
+    "letters": [
+     [
+      "T",
+      "True course",
+      1
+     ],
+     [
+      "V",
+      "Variation: add or subtract it",
+      1
+     ],
+     [
+      "M",
+      "Magnetic course",
+      1
+     ],
+     [
+      "D",
+      "Deviation, from the compass correction card",
+      2
+     ],
+     [
+      "C",
+      "Compass course: what you steer",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "52dd19bc6c",
+   "area": "navigation",
+   "acs": "PA.VI.D.K1",
+   "acs_text": "Methods to determine position.",
+   "title": "The 5 Cs",
+   "body": "Do them in whatever order the situation calls for.",
+   "sources": [
+    {
+     "ref": "AIM 6-3-2",
+     "title": "Obtaining Emergency Assistance",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html",
+     "src": "AIM",
+     "text": "A pilot in any distress or urgency condition should immediately take the following action, not necessarily in the order listed, to obtain assistance"
+    },
+    {
+     "ref": "PHAK p. 16-34",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=421",
+     "src": "PHAK",
+     "text": "the first thing to do is climb, being mindful of traffic and weather conditions. An increase in altitude increases radio and navigation reception range and also increases radar coverage."
+    },
+    {
+     "ref": "PHAK p. 16-34",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=421",
+     "src": "PHAK",
+     "text": "Communicate with any available facility using frequencies shown on the sectional chart."
+    },
+    {
+     "ref": "AIM 6-1-2",
+     "title": "Emergency Condition- Request Assistance Immediately",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_1.html",
+     "src": "AIM",
+     "text": "An aircraft is in at least an urgency condition the moment the pilot becomes doubtful about position, fuel endurance, weather, or any other condition that could adversely affect flight safety. This is the time to ask for help, not after the situation has developed into a distress condition."
+    },
+    {
+     "ref": "AIM 6-3-2",
+     "title": "Obtaining Emergency Assistance",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap6_section_3.html",
+     "src": "AIM",
+     "text": "After establishing radio contact, comply with advice and instructions received."
+    },
+    {
+     "ref": "PHAK p. 16-34",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=421",
+     "src": "PHAK",
+     "text": "Getting lost in flight is a potentially dangerous situation, especially when low on fuel."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "What to do when you are lost",
+    "seen": [
+     "CFI Notebook, lost aircraft procedures",
+     "https://www.cfinotebook.net/notebook/flight-hazards-and-safety/lost-aircraft-procedures"
+    ],
+    "letters": [
+     [
+      "C",
+      "Climb, for better radio reception and radar coverage",
+      1
+     ],
+     [
+      "C",
+      "Communicate with any available facility",
+      2
+     ],
+     [
+      "C",
+      "Confess that you are lost, and do it early",
+      3
+     ],
+     [
+      "C",
+      "Comply with the advice and instructions you get",
+      4
+     ],
+     [
+      "C",
+      "Conserve fuel",
+      5
+     ]
+    ]
+   }
   },
   {
    "id": "bb74cfeb7c",
@@ -5998,7 +7587,7 @@
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=132",
      "src": "PHAK",
-     "text": "design maneuvering speed” (VA)"
+     "text": "“design maneuvering speed” (VA)"
     }
    ]
   },
@@ -6101,7 +7690,7 @@
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=207",
      "src": "PHAK",
-     "text": "FROM HOT TO COLD, LOOK OUT BELOW.” When the air is warmer than standard, the aircraft is higher than the altimeter indicates."
+     "text": "“FROM HOT TO COLD, LOOK OUT BELOW.” When the air is warmer than standard, the aircraft is higher than the altimeter indicates."
     }
    ]
   },
@@ -6176,7 +7765,7 @@
    "acs": "PA.VI.A.K2",
    "acs_text": "Magnetic compass errors.",
    "title": "Compass acceleration errors",
-   "body": "ANDS: Accelerate North, Decelerate South. On easterly or westerly headings, accelerating shows a turn toward north and decelerating shows a turn toward south.",
+   "body": "On easterly or westerly headings, accelerating shows a turn toward north and decelerating shows a turn toward south. Magnetic dip and inertia cause it.",
    "sources": [
     {
      "ref": "PHAK p. 8-26",
@@ -6191,6 +7780,13 @@
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
      "src": "PHAK",
      "text": "When decelerating on either of these headings, the compass indicates a turn toward south."
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "The magnetic dip and the forces of inertia cause magnetic compass errors when accelerating and decelerating on easterly and westerly headings."
     }
    ]
   },
@@ -6241,6 +7837,339 @@
      "text": "depends upon rigidity in space for its operation."
     }
    ]
+  },
+  {
+   "id": "282676f351",
+   "area": "instruments",
+   "acs": "PA.I.F.K1",
+   "acs_text": "Elements related to performance and limitations by explaining the use of charts, tables, and data to determine performance.",
+   "title": "ICE T",
+   "body": "Start with what the instrument shows and correct it step by step.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=210",
+     "src": "PHAK",
+     "text": "Indicated airspeed (IAS)—the direct instrument reading obtained from the ASI, uncorrected for variations in atmospheric density, installation error, or instrument error."
+    },
+    {
+     "ref": "PHAK p. 8-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=211",
+     "src": "PHAK",
+     "text": "Calibrated airspeed (CAS)—IAS corrected for installation error and instrument error."
+    },
+    {
+     "ref": "PHAK p. 11-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=274",
+     "src": "PHAK",
+     "text": "Equivalent airspeed (EAS)—the ASI reading corrected for position (or installation), for instrument error, and for adiabatic compressible flow for the particular altitude."
+    },
+    {
+     "ref": "PHAK p. 8-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=211",
+     "src": "PHAK",
+     "text": "True airspeed (TAS)—CAS corrected for altitude and nonstandard temperature."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "From indicated to true airspeed",
+    "seen": [
+     "Airhead, mnemonics for pilots",
+     "https://www.airheadatpl.com/blog/12-aviation-mnemonics-for-atpl-students"
+    ],
+    "letters": [
+     [
+      "I",
+      "Indicated: straight from the instrument",
+      0
+     ],
+     [
+      "C",
+      "Calibrated: corrected for installation and instrument error",
+      1
+     ],
+     [
+      "E",
+      "Equivalent: corrected for compressible flow too",
+      2
+     ],
+     [
+      "T",
+      "True: corrected for altitude and nonstandard temperature",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "57a4409e58",
+   "area": "instruments",
+   "acs": "PA.I.G.K1h",
+   "acs_text": "Pitot-static, vacuum/pressure, and associated flight instruments",
+   "title": "Look out below",
+   "body": "Two sayings from the Pilot's Handbook, for two ways the altimeter can fool you.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=206",
+     "src": "PHAK",
+     "text": "“GOING FROM A HIGH TO A LOW, LOOK OUT BELOW.”"
+    },
+    {
+     "ref": "PHAK p. 8-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=206",
+     "src": "PHAK",
+     "text": "if an aircraft is flown from a high pressure area to a low pressure area without adjusting the altimeter, a constant altitude will be displayed"
+    },
+    {
+     "ref": "PHAK p. 8-5",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=207",
+     "src": "PHAK",
+     "text": "“FROM HOT TO COLD, LOOK OUT BELOW.”"
+    },
+    {
+     "ref": "PHAK p. 8-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=206",
+     "src": "PHAK",
+     "text": "When flying into a cooler air mass while maintaining a constant indicated altitude, true altitude is lower."
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "When you are lower than the altimeter says",
+    "letters": [
+     [
+      "HIGH TO LOW",
+      "Pressure: you fly into lower pressure and do not reset the altimeter",
+      0
+     ],
+     [
+      "HOT TO COLD",
+      "Temperature: you fly into colder air",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4fd2a07a21",
+   "area": "instruments",
+   "acs": "PA.VI.A.K2",
+   "acs_text": "Magnetic compass errors.",
+   "title": "ANDS",
+   "body": "It shows up on easterly and westerly headings.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "A mnemonic, or memory jogger, for the effect of acceleration error is the word “ANDS”"
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "The magnetic dip and the forces of inertia cause magnetic compass errors when accelerating and decelerating on easterly and westerly headings."
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "When accelerating on either an easterly or westerly heading, the error appears as a turn indication toward north."
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "When decelerating on either of these headings, the compass indicates a turn toward south."
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Compass error when your speed changes",
+    "letters": [
+     [
+      "AN",
+      "Accelerate: it shows a turn toward north",
+      2
+     ],
+     [
+      "DS",
+      "Decelerate: it shows a turn toward south",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "9a238b5e42",
+   "area": "instruments",
+   "acs": "PA.VI.A.K2",
+   "acs_text": "Magnetic compass errors.",
+   "title": "UNOS",
+   "body": "How far early or late? The handbook's rule of thumb is 15 degrees plus half your latitude.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "One rule of thumb to correct for this leading error is to stop the turn 15 degrees plus half of the latitude"
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "a northerly turn should be stopped prior to arrival at the desired heading."
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "should be allowed to pass the desired heading prior to stopping the turn."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "When to stop a turn by compass",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "UN",
+      "Undershoot north: stop the turn before the heading",
+      1
+     ],
+     [
+      "OS",
+      "Overshoot south: go past the heading, then stop",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "aa41c7d1b5",
+   "area": "instruments",
+   "acs": "PA.VI.A.K2",
+   "acs_text": "Magnetic compass errors.",
+   "title": "VD MONA",
+   "body": "The simplest instrument in the panel, and it can be wrong in all these ways.",
+   "sources": [
+    {
+     "ref": "PHAK p. 8-24",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=226",
+     "src": "PHAK",
+     "text": "The magnetic compass is the simplest instrument in the panel, but it is subject to a number of errors that must be considered."
+    },
+    {
+     "ref": "PHAK p. 8-24",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=226",
+     "src": "PHAK",
+     "text": "In aerial navigation, the difference between true and magnetic directions is called variation."
+    },
+    {
+     "ref": "PHAK p. 8-24",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=226",
+     "src": "PHAK",
+     "text": "These aircraft magnetic fields create a compass error called deviation."
+    },
+    {
+     "ref": "PHAK p. 8-25",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=227",
+     "src": "PHAK",
+     "text": "the angle created by the vertical pull of the Earth's magnetic field in relation to the Earth’s surface increases gradually. This angle is known as the dip angle."
+    },
+    {
+     "ref": "PHAK p. 8-27",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=229",
+     "src": "PHAK",
+     "text": "Oscillation is a combination of all of the errors previously mentioned and results in fluctuation of the compass card in relation to the actual heading direction of the aircraft."
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "The result is a false northerly turn indication."
+    },
+    {
+     "ref": "PHAK p. 8-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=228",
+     "src": "PHAK",
+     "text": "The magnetic dip and the forces of inertia cause magnetic compass errors when accelerating and decelerating on easterly and westerly headings."
+    },
+    {
+     "ref": "PHAK p. 8-27",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=229",
+     "src": "PHAK",
+     "text": "When setting the gyroscopic heading indicator to agree with the magnetic compass, use the average indication between the swings."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Errors of the magnetic compass",
+    "seen": [
+     "CFI Notebook, magnetic compass",
+     "https://www.cfinotebook.net/notebook/avionics-and-instruments/magnetic-compass"
+    ],
+    "letters": [
+     [
+      "V",
+      "Variation: true and magnetic directions differ",
+      1
+     ],
+     [
+      "D",
+      "Deviation: magnetic fields in the aircraft",
+      2
+     ],
+     [
+      "M",
+      "Magnetic dip: Earth's field pulls the needle up or down",
+      3
+     ],
+     [
+      "O",
+      "Oscillation: the card swings about",
+      4
+     ],
+     [
+      "N",
+      "Northerly turning error: a false turn indication",
+      5
+     ],
+     [
+      "A",
+      "Acceleration error, on easterly and westerly headings",
+      6
+     ]
+    ]
+   }
   },
   {
    "id": "b69fb1fb63",
@@ -6490,6 +8419,55 @@
    ]
   },
   {
+   "id": "064047013d",
+   "area": "performance",
+   "acs": "PA.I.F.K2a",
+   "acs_text": "Atmospheric conditions",
+   "title": "High, hot and humid",
+   "body": "All of these raise the density altitude, which means thinner air. Low atmospheric pressure does too.",
+   "sources": [
+    {
+     "ref": "PHAK p. 4-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=91",
+     "src": "PHAK",
+     "text": "High density altitude refers to thin air, while low density altitude refers to dense air."
+    },
+    {
+     "ref": "PHAK p. 4-4",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=91",
+     "src": "PHAK",
+     "text": "The conditions that result in a high density altitude are high elevations, low atmospheric pressures, high temperatures, high humidity, or some combination of these factors."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "When the airplane performs worst",
+    "seen": [
+     "FAA Safety Team pamphlet P-8740-2, Density Altitude",
+     "https://www.faasafety.gov/files/gslac/library/documents/2011/Aug/56396/FAA%20P-8740-02%20DensityAltitude%5Bhi-res%5D%20branded.pdf"
+    ],
+    "letters": [
+     [
+      "HIGH",
+      "High elevation",
+      1
+     ],
+     [
+      "HOT",
+      "High temperature",
+      1
+     ],
+     [
+      "HUMID",
+      "High humidity",
+      1
+     ]
+    ]
+   }
+  },
+  {
    "id": "def2689839",
    "area": "aeromedical",
    "acs": "PA.I.H.K1a",
@@ -6732,7 +8710,7 @@
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=429",
      "src": "PHAK",
-     "text": "somatogravic illusion” of being in a nose-up attitude"
+     "text": "“somatogravic illusion” of being in a nose-up attitude"
     }
    ]
   },
@@ -7063,6 +9041,129 @@
    ]
   },
   {
+   "id": "5b1abace4a",
+   "area": "aeromedical",
+   "acs": "PA.I.H.K1d",
+   "acs_text": "Spatial disorientation",
+   "title": "ICEFLAGS",
+   "body": "The defense is the same for all of them: look at reliable, fixed points on the ground or at the flight instruments.",
+   "sources": [
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "Spatial disorientation from these illusions can be prevented only by visual reference to reliable, fixed points on the ground or to flight instruments."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "An abrupt change from climb to straight and level flight can create the illusion of tumbling backwards."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "An abrupt head movement in a prolonged constant-rate turn that has ceased stimulating the motion sensing system can create the illusion of rotation or movement in an entirely different axis."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "An abrupt upward vertical acceleration, usually by an updraft, can create the illusion of being in a climb."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "Sloping cloud formations, an obscured horizon, a dark scene spread with ground lights and stars, and certain geometric patterns of ground light can create illusions of not being aligned correctly with the actual horizon."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "An abrupt correction of a banked attitude, which has been entered too slowly to stimulate the motion sensing system in the inner ear, can create the illusion of banking in the opposite direction."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "In the dark, a static light will appear to move about when stared at for many seconds."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "An observed loss of altitude during a coordinated constant-rate turn that has ceased stimulating the motion sensing system can create the illusion of being in a descent with the wings level."
+    },
+    {
+     "ref": "AIM 8-1-5",
+     "title": "Illusions in Flight",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap8_section_1.html",
+     "src": "AIM",
+     "text": "A rapid acceleration during takeoff can create the illusion of being in a nose up attitude."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Illusions that cause spatial disorientation",
+    "seen": [
+     "Pilot Institute, ICEFLAGS",
+     "https://pilotinstitute.com/illusions-explained/"
+    ],
+    "letters": [
+     [
+      "I",
+      "Inversion: leveling off abruptly from a climb feels like tumbling backwards",
+      1
+     ],
+     [
+      "C",
+      "Coriolis: a sudden head movement in a long turn feels like rotating on another axis",
+      2
+     ],
+     [
+      "E",
+      "Elevator: an updraft feels like a climb",
+      3
+     ],
+     [
+      "F",
+      "False horizon: sloping clouds or ground lights pass for the horizon",
+      4
+     ],
+     [
+      "L",
+      "Leans: abruptly correcting a slow bank feels like banking the other way",
+      5
+     ],
+     [
+      "A",
+      "Autokinesis: in the dark, a still light seems to move",
+      6
+     ],
+     [
+      "G",
+      "Graveyard spiral: a long turn that loses altitude feels like a wings-level descent",
+      7
+     ],
+     [
+      "S",
+      "Somatogravic: rapid acceleration feels like nose up",
+      8
+     ]
+    ]
+   }
+  },
+  {
    "id": "1412fcc342",
    "area": "adm",
    "acs": "PA.I.H.K4",
@@ -7243,7 +9344,7 @@
    "acs": "PA.I.H.R1",
    "acs_text": "Aeromedical and physiological issues.",
    "title": "IMSAFE",
-   "body": "IMSAFE is a checklist for personal readiness: Illness, Medication, Stress, Alcohol, Fatigue and Emotion.",
+   "body": "A checklist for your own physical and mental readiness.",
    "sources": [
     {
      "ref": "PHAK p. 17-18",
@@ -7257,9 +9358,87 @@
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
      "src": "PHAK",
+     "text": "Illness—Am I sick?"
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "Medication—Am I taking any medicines that might affect my judgment or make me drowsy?"
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "Stress—Am I under psychological pressure from the job? Do I have money, health, or family problems?"
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "Alcohol—Have I been drinking within 8 hours? Within 24 hours?"
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "Fatigue—Am I tired and not adequately rested?"
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "Emotion—Am I emotionally upset?"
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
      "text": "use the IMSAFE checklist to determine physical and mental readiness for flying"
     }
-   ]
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Are you fit to fly?",
+    "letters": [
+     [
+      "I",
+      "Illness: am I sick?",
+      1
+     ],
+     [
+      "M",
+      "Medication: could it affect my judgment or make me drowsy?",
+      2
+     ],
+     [
+      "S",
+      "Stress: am I under pressure from work, money, health or family?",
+      3
+     ],
+     [
+      "A",
+      "Alcohol: have I been drinking within 8 hours? Within 24?",
+      4
+     ],
+     [
+      "F",
+      "Fatigue: am I tired and not rested?",
+      5
+     ],
+     [
+      "E",
+      "Emotion: am I upset?",
+      6
+     ]
+    ]
+   }
   },
   {
    "id": "a547f0fb62",
@@ -7267,8 +9446,50 @@
    "acs": "PA.I.D.R4",
    "acs_text": "External pressures.",
    "title": "PAVE",
-   "body": "PAVE divides the risks of flight into four categories: Pilot in command, Aircraft, enVironment and External pressures.",
+   "body": "Go through each category before every flight.",
    "sources": [
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "pilots have a simple way to remember each category to examine for risk prior to each flight."
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "The pilot must ask, “Am I ready for this trip?” in terms of experience, recency, currency, physical, and emotional condition."
+    },
+    {
+     "ref": "PHAK p. 2-8",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=47",
+     "src": "PHAK",
+     "text": "Is this the right aircraft for the flight?"
+    },
+    {
+     "ref": "PHAK p. 2-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=48",
+     "src": "PHAK",
+     "text": "Weather is a major environmental consideration."
+    },
+    {
+     "ref": "PHAK p. 2-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=48",
+     "src": "PHAK",
+     "text": "Evaluation of terrain is another important component of analyzing the flight environment."
+    },
+    {
+     "ref": "PHAK p. 2-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=48",
+     "src": "PHAK",
+     "text": "External pressures are influences external to the flight that create a sense of pressure to complete a flight—often at the expense of safety."
+    },
     {
      "ref": "PHAK p. 2-8",
      "title": "",
@@ -7276,7 +9497,33 @@
      "src": "PHAK",
      "text": "Pilotin-command (PIC), Aircraft, enVironment, and External pressures (PAVE)"
     }
-   ]
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Where the risks of a flight come from",
+    "letters": [
+     [
+      "P",
+      "Pilot in command: am I ready for this trip?",
+      1
+     ],
+     [
+      "A",
+      "Aircraft: is it the right one for the flight?",
+      2
+     ],
+     [
+      "V",
+      "enVironment, such as weather and terrain",
+      3
+     ],
+     [
+      "E",
+      "External pressures to complete the flight",
+      5
+     ]
+    ]
+   }
   },
   {
    "id": "e9509d903d",
@@ -7284,8 +9531,36 @@
    "acs": "PA.I.H.K4",
    "acs_text": "Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single- Pilot Resource Management (SRM), as appropriate.",
    "title": "DECIDE",
-   "body": "DECIDE: Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, Evaluate the effects.",
+   "body": "If the action does not work out, you go round again.",
    "sources": [
+    {
+     "ref": "PHAK p. 2-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=59",
+     "src": "PHAK",
+     "text": "Problem detection is the first step in the decision-making process."
+    },
+    {
+     "ref": "PHAK p. 2-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=59",
+     "src": "PHAK",
+     "text": "Estimate (the Need To React)"
+    },
+    {
+     "ref": "PHAK p. 2-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=59",
+     "src": "PHAK",
+     "text": "the pilot must determine the desirable outcome and choose a course of action."
+    },
+    {
+     "ref": "PHAK p. 2-20",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=59",
+     "src": "PHAK",
+     "text": "the pilot solves the problem by identifying one or more solutions that lead to a successful outcome."
+    },
     {
      "ref": "PHAK p. 2-18",
      "title": "",
@@ -7298,9 +9573,45 @@
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=59",
      "src": "PHAK",
-     "text": "Problem detection is the first step in the decision-making process."
+     "text": "Finally, after implementing a solution, evaluate the decision to see if it was correct. If the action taken does not provide the desired results, the process may have to be repeated."
     }
-   ]
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Six steps to a decision",
+    "letters": [
+     [
+      "D",
+      "Detect the problem",
+      0
+     ],
+     [
+      "E",
+      "Estimate the need to react",
+      1
+     ],
+     [
+      "C",
+      "Choose a course of action",
+      2
+     ],
+     [
+      "I",
+      "Identify solutions",
+      3
+     ],
+     [
+      "D",
+      "Do the necessary actions",
+      4
+     ],
+     [
+      "E",
+      "Evaluate whether it worked",
+      5
+     ]
+    ]
+   }
   },
   {
    "id": "e452e33142",
@@ -7308,23 +9619,89 @@
    "acs": "PA.I.H.K4",
    "acs_text": "Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single- Pilot Resource Management (SRM), as appropriate.",
    "title": "The 5 Ps",
-   "body": "The 5 Ps are the Plan, the Plane, the Pilot, the Passengers and the Programming, checked at decision points such as preflight, pretakeoff, the midpoint of the flight and pre-descent.",
+   "body": "Go through them at decision points such as preflight, pretakeoff, the midpoint of the flight and pre-descent.",
    "sources": [
     {
      "ref": "PHAK p. 2-13",
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=52",
      "src": "PHAK",
-     "text": "The 5 Ps consist of “the Plan, the Plane, the Pilot, the Passengers, and the Programming.”"
+     "text": "These decision points include preflight, pretakeoff, hourly or at the midpoint of the flight, pre-descent"
+    },
+    {
+     "ref": "PHAK p. 2-14",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=53",
+     "src": "PHAK",
+     "text": "It contains the basic elements of cross-country planning, weather, route, fuel, publications currency, etc."
+    },
+    {
+     "ref": "PHAK p. 2-14",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=53",
+     "src": "PHAK",
+     "text": "The “plane” consists of the usual array of mechanical and cosmetic issues that every aircraft pilot, owner, or operator can identify."
+    },
+    {
+     "ref": "PHAK p. 2-14",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=53",
+     "src": "PHAK",
+     "text": "When dealing with pilot risk, it is always best to consult the “IMSAFE” checklist"
+    },
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "A pilot employing SRM should ensure the passengers are involved in the decision-making and given tasks and duties to keep them busy and involved."
+    },
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "the pilot should plan in advance when and where the programming for approaches, route changes, and airport information gathering should be accomplished, as well as times it should not."
     },
     {
      "ref": "PHAK p. 2-13",
      "title": "",
      "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=52",
      "src": "PHAK",
-     "text": "These decision points include preflight, pretakeoff, hourly or at the midpoint of the flight, pre-descent"
+     "text": "The 5 Ps consist of “the Plan, the Plane, the Pilot, the Passengers, and the Programming.”"
     }
-   ]
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "What to check again as the flight goes on",
+    "letters": [
+     [
+      "P",
+      "Plan: weather, route, fuel",
+      1
+     ],
+     [
+      "P",
+      "Plane: its mechanical and cosmetic condition",
+      2
+     ],
+     [
+      "P",
+      "Pilot: use IMSAFE on yourself",
+      3
+     ],
+     [
+      "P",
+      "Passengers: involve them and give them tasks",
+      4
+     ],
+     [
+      "P",
+      "Programming: plan when to set up the avionics, and when not to",
+      5
+     ]
+    ]
+   }
   },
   {
    "id": "966fc81068",
@@ -7448,6 +9825,235 @@
      "text": "the proper actions can be accomplished, and then the checklist used to quickly ensure all necessary tasks or actions have been completed"
     }
    ]
+  },
+  {
+   "id": "bd9e2699aa",
+   "area": "adm",
+   "acs": "PA.I.H.K4",
+   "acs_text": "Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single- Pilot Resource Management (SRM), as appropriate.",
+   "title": "3P",
+   "body": "A loop you keep repeating for every decision you make.",
+   "sources": [
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "The Perceive, Process, Perform (3P) model for ADM offers a simple, practical, and systematic approach that can be used during all phases of flight."
+    },
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "Perceive the given set of circumstances for a flight"
+    },
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "Process by evaluating their impact on flight safety"
+    },
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "Perform by implementing the best course of action"
+    },
+    {
+     "ref": "PHAK p. 2-15",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=54",
+     "src": "PHAK",
+     "text": "Use the Perceive, Process, Perform, and Evaluate method as a continuous model for every aeronautical decision that you make."
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Risk management at any point in a flight",
+    "letters": [
+     [
+      "P",
+      "Perceive the circumstances of the flight",
+      1
+     ],
+     [
+      "P",
+      "Process: evaluate their impact on safety",
+      2
+     ],
+     [
+      "P",
+      "Perform: carry out the best course of action",
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "id": "e702dccf82",
+   "area": "adm",
+   "acs": "PA.I.H.K4",
+   "acs_text": "Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single- Pilot Resource Management (SRM), as appropriate.",
+   "title": "CARE",
+   "body": "Take each hazard you noticed and ask why you must care about it. The answers here are the handbook's example: a night flight to a business meeting.",
+   "sources": [
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "For each hazard that you perceived in step one, process by using the CARE checklist of: Consequences, Alternatives, Reality, External factors."
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "consider “why must I CARE about these circumstances?”"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "let's evaluate a night flight to attend a business meeting"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Consequences—departing after a full workday creates fatigue and pressure"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Alternatives—delay until morning; reschedule meeting; drive"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Reality —dangers and distractions of fatigue could lead to an accident"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "External pressures—business meeting at destination might influence me"
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Step two of 3P: weigh each hazard",
+    "letters": [
+     [
+      "C",
+      "Consequences: leaving after a full workday brings fatigue and pressure",
+      3
+     ],
+     [
+      "A",
+      "Alternatives: delay until morning, reschedule, or drive",
+      4
+     ],
+     [
+      "R",
+      "Reality: fatigue could lead to an accident",
+      5
+     ],
+     [
+      "E",
+      "External factors: the meeting might influence you",
+      6
+     ]
+    ]
+   }
+  },
+  {
+   "id": "f3e0ae9386",
+   "area": "adm",
+   "acs": "PA.I.H.K4",
+   "acs_text": "Aeronautical Decision-Making (ADM) to include using Crew Resource Management (CRM) or Single- Pilot Resource Management (SRM), as appropriate.",
+   "title": "TEAM",
+   "body": "Once you have weighed a hazard, choose what to do about it.",
+   "sources": [
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Perform risk management by using the TEAM checklist of: Transfer, Eliminate, Accept, Mitigate to deal with each factor."
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Transfer—Should this risk decision be transferred to someone else"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Eliminate—Is there a way to eliminate the hazard?"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Accept—Do the benefits of accepting risk outweigh the costs?"
+    },
+    {
+     "ref": "PHAK p. 2-16",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=55",
+     "src": "PHAK",
+     "text": "Mitigate—What can you do to mitigate the risk?"
+    },
+    {
+     "ref": "PHAK p. 2-18",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=57",
+     "src": "PHAK",
+     "text": "To manage the risk associated with her inexperience and lack of recent flight time, Gayle can: • Transfer the risk entirely by having another pilot act as PIC. • Eliminate the risk by canceling the trip. • Accept the risk and fly anyway. • Mitigate the risk by flying with another pilot."
+    }
+   ],
+   "recall": {
+    "by": "faa",
+    "use": "Step three of 3P: deal with each risk",
+    "letters": [
+     [
+      "T",
+      "Transfer: should someone else make this decision?",
+      1
+     ],
+     [
+      "E",
+      "Eliminate: is there a way to remove the hazard?",
+      2
+     ],
+     [
+      "A",
+      "Accept: do the benefits outweigh the costs?",
+      3
+     ],
+     [
+      "M",
+      "Mitigate: what can you do to reduce the risk?",
+      4
+     ]
+    ]
+   }
   },
   {
    "id": "90f0885662",
@@ -8216,6 +10822,395 @@
    ]
   },
   {
+   "id": "f41221a537",
+   "area": "maneuvers",
+   "acs": "PA.II.D.K4",
+   "acs_text": "Visual indicators for wind.",
+   "title": "Climb into, dive away",
+   "body": "Climb into the wind, dive away from the wind. In a nosewheel airplane the \"climb\" is only for the ailerons: keep the elevator neutral in a headwind.",
+   "sources": [
+    {
+     "ref": "AFH p. 2-19",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=56",
+     "src": "AFH",
+     "text": "When taxiing with a quartering headwind, the wing on the upwind side (the side that the wind is coming from) tends to be lifted by the wind unless the aileron control is held in that direction (upwind aileron UP)."
+    },
+    {
+     "ref": "AFH p. 2-19",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=56",
+     "src": "AFH",
+     "text": "When taxiing with a quartering tailwind, the elevator should be held in the DOWN position, and the upwind aileron, DOWN."
+    },
+    {
+     "ref": "AFH p. 2-20",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=57",
+     "src": "AFH",
+     "text": "The elevator control in nosewheel-type airplanes should be held in the neutral position, while in tailwheel-type airplanes, it should be held in the full aft position to hold the tail down"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Controls for taxiing in wind",
+    "seen": [
+     "Avemco, Mastering Crosswinds",
+     "https://quote.avemco.com/information/blogs/Mastering-Crosswinds.aspx"
+    ],
+    "letters": [
+     [
+      "CLIMB INTO",
+      "Quartering headwind: upwind aileron up",
+      0
+     ],
+     [
+      "DIVE AWAY",
+      "Quartering tailwind: elevator down, upwind aileron down",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dedc1e3a89",
+   "area": "maneuvers",
+   "acs": "PA.II.F.K1a",
+   "acs_text": "Reasons for checking each item",
+   "title": "CIGAR",
+   "body": "A backup for the airplane's own before-takeoff checklist, not a replacement.",
+   "sources": [
+    {
+     "ref": "AFH p. 2-21",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=58",
+     "src": "AFH",
+     "text": "The before-takeoff check is the systematic AFM/POH procedure for checking the engine, controls, systems, instruments, and avionics prior to flight."
+    },
+    {
+     "ref": "AFH p. 2-21",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=58",
+     "src": "AFH",
+     "text": "Flight Controls—checked throughout their entire operating range."
+    },
+    {
+     "ref": "AFH p. 2-22",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=59",
+     "src": "AFH",
+     "text": "Flight Instruments–rechecked and set for the departure."
+    },
+    {
+     "ref": "AFH p. 2-21",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=58",
+     "src": "AFH",
+     "text": "Fuel System—set per the AFM/POH and verified ON and the proper and correct fuel tanks selected."
+    },
+    {
+     "ref": "AFH p. 2-21",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=58",
+     "src": "AFH",
+     "text": "Trim—set for takeoff position"
+    },
+    {
+     "ref": "AFH p. 2-21",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=58",
+     "src": "AFH",
+     "text": "Engine Operation—checked to ensure that temperatures and pressures are in their normal ranges"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Before takeoff",
+    "seen": [
+     "Wikipedia, CIGAR",
+     "https://en.wikipedia.org/wiki/CIGAR_(aviation)"
+    ],
+    "letters": [
+     [
+      "C",
+      "Controls: moved through their entire range",
+      1
+     ],
+     [
+      "I",
+      "Instruments: rechecked and set for departure",
+      2
+     ],
+     [
+      "G",
+      "Gas: on, and the correct tank",
+      3
+     ],
+     [
+      "A",
+      "Attitude: trim set for takeoff",
+      4
+     ],
+     [
+      "R",
+      "Run-up: engine temperatures and pressures normal",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "8b9030e2e4",
+   "area": "maneuvers",
+   "acs": "PA.IV.B.S1",
+   "acs_text": "Complete the appropriate checklist(s).",
+   "title": "GUMPS",
+   "body": "Go through it on the downwind leg. It backs up the airplane's own before-landing checklist.",
+   "sources": [
+    {
+     "ref": "PHAK p. 7-26",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=186",
+     "src": "PHAK",
+     "text": "Fuel placards show any limitations on fuel tank usage, such as “level flight only” and/or “both” for landings and takeoffs."
+    },
+    {
+     "ref": "AFH p. 8-3",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=167",
+     "src": "AFH",
+     "text": "When flying on the downwind leg, the pilot should complete all before-landing checks and extend the landing gear if the airplane is equipped with retractable landing gear."
+    },
+    {
+     "ref": "PHAK p. 7-9",
+     "title": "",
+     "url": "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/faa-h-8083-25c.pdf#page=169",
+     "src": "PHAK",
+     "text": "During a descent from high altitude, the fuel-air mixture must be enriched, or it may become too lean."
+    },
+    {
+     "ref": "AFH p. 9-26",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=197",
+     "src": "AFH",
+     "text": "the propeller control (if equipped) advanced to the full increase revolution per minute (rpm) position"
+    },
+    {
+     "ref": "14 CFR 91.107",
+     "title": "§ 91.107 Use of safety belts, shoulder harnesses, and child restraint systems.",
+     "url": "https://www.ecfr.gov/current/title-14/section-91.107",
+     "src": "FAR",
+     "text": "ensures that each person on board has been notified to fasten his or her safety belt and, if installed, his or her shoulder harness."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Before landing",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "G",
+      "Gas: the tank the placard calls for",
+      0
+     ],
+     [
+      "U",
+      "Undercarriage: landing gear down",
+      1
+     ],
+     [
+      "M",
+      "Mixture: enriched during a descent from high altitude",
+      2
+     ],
+     [
+      "P",
+      "Propeller: full increase rpm, if it has a control",
+      3
+     ],
+     [
+      "S",
+      "Seat belts and shoulder harnesses fastened",
+      4
+     ]
+    ]
+   }
+  },
+  {
+   "id": "7eb5db81c1",
+   "area": "maneuvers",
+   "acs": "PA.IV.N.K1",
+   "acs_text": "A stabilized approach, including energy management concepts.",
+   "title": "Cram, climb, clean, call",
+   "body": "Do the first one smoothly, whatever the word says. Abrupt throttle movements make some engines falter.",
+   "sources": [
+    {
+     "ref": "AFH p. 9-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=182",
+     "src": "AFH",
+     "text": "Abrupt movements of the throttle in some airplanes cause the engine to falter."
+    },
+    {
+     "ref": "AFH p. 9-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=182",
+     "src": "AFH",
+     "text": "full or maximum allowable takeoff power should be applied smoothly, without hesitation, and held until flying speed and controllability are restored."
+    },
+    {
+     "ref": "AFH p. 9-11",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=182",
+     "src": "AFH",
+     "text": "The pilot should anticipate the need for considerable forward elevator pressure to hold the nose level or in a safe climb attitude."
+    },
+    {
+     "ref": "AFH p. 9-12",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=183",
+     "src": "AFH",
+     "text": "it is generally recommended that the flaps be retracted (at least partially) before retracting the landing gear"
+    },
+    {
+     "ref": "AFH p. 9-12",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=183",
+     "src": "AFH",
+     "text": "After a positive rate of climb is established, the landing gear is retracted."
+    },
+    {
+     "ref": "AFH p. 8-4",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=168",
+     "src": "AFH",
+     "text": "A pilot may go around and inform the controller."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Go-around, in order",
+    "seen": [
+     "AOPA, Aviate, then communicate",
+     "https://www.aopa.org/news-and-media/all-news/2025/february/25/training-and-safety-tip-aviate-then-communicate"
+    ],
+    "letters": [
+     [
+      "CRAM",
+      "Full or maximum allowable power, smoothly",
+      1
+     ],
+     [
+      "CLIMB",
+      "Nose level or in a safe climb attitude",
+      2
+     ],
+     [
+      "CLEAN",
+      "Some flap up first, then the gear once climbing",
+      3
+     ],
+     [
+      "CALL",
+      "Tell the controller you are going around",
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "09492e714a",
+   "area": "maneuvers",
+   "acs": "PA.VII.D.K3",
+   "acs_text": "Spin recovery procedure.",
+   "title": "PARE",
+   "body": "For when the manufacturer gives no procedure of its own. When the rotation stops, neutralize the rudder and ease back to level flight.",
+   "sources": [
+    {
+     "ref": "AFH p. 5-24",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=129",
+     "src": "AFH",
+     "text": "In the absence of the manufacturer’s recommended spin recovery procedures and techniques, use the six-step spin recovery procedure"
+    },
+    {
+     "ref": "AFH p. 5-24",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=129",
+     "src": "AFH",
+     "text": "The following discussion explains each of the six steps a pilot should follow for spin recovery: 1. Reduce the power (throttle) to idle."
+    },
+    {
+     "ref": "AFH p. 5-25",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=130",
+     "src": "AFH",
+     "text": "Position the ailerons to neutral."
+    },
+    {
+     "ref": "AFH p. 5-25",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=130",
+     "src": "AFH",
+     "text": "Apply and hold full opposite rudder against the rotation until the rotation stops."
+    },
+    {
+     "ref": "AFH p. 5-25",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=130",
+     "src": "AFH",
+     "text": "Apply positive, brisk, and straight-forward elevator (forward of neutral)."
+    },
+    {
+     "ref": "AFH p. 5-25",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=130",
+     "src": "AFH",
+     "text": "Neutralize the rudder after spin rotation stops."
+    },
+    {
+     "ref": "AFH p. 5-25",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=130",
+     "src": "AFH",
+     "text": "Apply back elevator pressure to return to level flight"
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Spin recovery",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "P",
+      "Power to idle",
+      1
+     ],
+     [
+      "A",
+      "Ailerons neutral",
+      2
+     ],
+     [
+      "R",
+      "Rudder: full, against the rotation",
+      3
+     ],
+     [
+      "E",
+      "Elevator: briskly forward",
+      4
+     ]
+    ]
+   }
+  },
+  {
    "id": "3a388dbfb1",
    "area": "night",
    "acs": "PA.XI.A.K1",
@@ -8383,7 +11378,7 @@
      "title": "",
      "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=222",
      "src": "AFH",
-     "text": "VASI) is available, it should be used."
+     "text": "(VASI) is available, it should be used."
     }
    ]
   },
@@ -8998,6 +11993,163 @@
      "text": "chances for survival are governed by the degree of crew proficiency in emergency procedures and by the availability and effectiveness of water survival equipment."
     }
    ]
+  },
+  {
+   "id": "5ea91ad46a",
+   "area": "emergencies",
+   "acs": "PA.IX.B.K1",
+   "acs_text": "Immediate action items and emergency procedures.",
+   "title": "Aviate, navigate, communicate",
+   "body": "In this order. The Airplane Flying Handbook lists its steps for an engine failure at night the same way.",
+   "sources": [
+    {
+     "ref": "AFH p. 5-27",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=132",
+     "src": "AFH",
+     "text": "A pilot’s most fundamental and important responsibility is to maintain aircraft control."
+    },
+    {
+     "ref": "AFH p. 11-13",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=230",
+     "src": "AFH",
+     "text": "Turn the airplane towards an airport or away from congested areas."
+    },
+    {
+     "ref": "AFH p. 11-13",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=230",
+     "src": "AFH",
+     "text": "Announce the emergency situation to air traffic control (ATC) or Universal Communications (UNICOM)."
+    },
+    {
+     "ref": "AFH p. 11-13",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=230",
+     "src": "AFH",
+     "text": "Maintain positive control of the airplane and establish the best glide configuration and airspeed."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "What comes first in an emergency",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "AVIATE",
+      "Keep control of the airplane",
+      0
+     ],
+     [
+      "NAVIGATE",
+      "Turn toward somewhere safe",
+      1
+     ],
+     [
+      "COMMUNICATE",
+      "Announce the emergency to ATC or on UNICOM",
+      2
+     ]
+    ]
+   }
+  },
+  {
+   "id": "d35eb66635",
+   "area": "emergencies",
+   "acs": "PA.IX.B.K1",
+   "acs_text": "Immediate action items and emergency procedures.",
+   "title": "ABCDE",
+   "body": "The order to work in when the engine quits.",
+   "sources": [
+    {
+     "ref": "AFH p. 9-28",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=199",
+     "src": "AFH",
+     "text": "the nose should be lowered immediately to maintain or accelerate to best glide speed."
+    },
+    {
+     "ref": "AFH p. 3-22",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=83",
+     "src": "AFH",
+     "text": "The best glide airspeed is used to maximize the distance flown."
+    },
+    {
+     "ref": "AFH p. 9-29",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=200",
+     "src": "AFH",
+     "text": "a pilot checks the critical items that might get the engine operating again while selecting a field and planning an approach."
+    },
+    {
+     "ref": "AFH p. 9-29",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=200",
+     "src": "AFH",
+     "text": "Critical items to be checked include the position of the fuel tank selector, the quantity of fuel in the tank selected, the fuel pressure gauge to see if the electric fuel pump is needed, the position of the mixture control, the position of the magneto switch, and the use of carburetor heat."
+    },
+    {
+     "ref": "AFH p. 11-13",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=230",
+     "src": "AFH",
+     "text": "Announce the emergency situation to air traffic control (ATC) or Universal Communications (UNICOM)."
+    },
+    {
+     "ref": "AFH p. 9-28",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=199",
+     "src": "AFH",
+     "text": "From the key point on, the approach is a normal power-off approach."
+    },
+    {
+     "ref": "AFH p. 9-29",
+     "title": "",
+     "url": "https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/airplane_handbook/00_afh_full.pdf#page=200",
+     "src": "AFH",
+     "text": "Many actual emergency landings have been made and later found to be the result of the fuel selector valve being positioned to an empty tank while the other tank had plenty of fuel."
+    }
+   ],
+   "recall": {
+    "by": "pilots",
+    "use": "Engine failure",
+    "seen": [
+     "Wikipedia, list of aviation mnemonics",
+     "https://en.wikipedia.org/wiki/List_of_aviation_mnemonics"
+    ],
+    "letters": [
+     [
+      "A",
+      "Airspeed: best glide",
+      0
+     ],
+     [
+      "B",
+      "Best landing site: pick a field and plan the approach",
+      2
+     ],
+     [
+      "C",
+      "Checklist: fuel, mixture, magnetos, carburetor heat",
+      3
+     ],
+     [
+      "D",
+      "Declare: say you have an emergency",
+      4
+     ],
+     [
+      "E",
+      "Execute: from the key point on, a normal power-off approach",
+      5
+     ]
+    ]
+   }
   }
  ],
  "questions": [
@@ -9431,7 +12583,8 @@
     "Overhauling a magneto",
     "Repairing a propeller blade"
    ],
-   "why": ""
+   "why": "",
+   "source": 2
   },
   {
    "id": "3db86ac961",
@@ -9467,7 +12620,8 @@
     "reported to the nearest Flight Standards office",
     "covered so passengers cannot see it"
    ],
-   "why": ""
+   "why": "",
+   "source": 2
   },
   {
    "id": "b2c6369460",
@@ -9504,6 +12658,58 @@
     "only if passengers are carried"
    ],
    "why": ""
+  },
+  {
+   "id": "34c3cf3d96",
+   "card": "47282aac25",
+   "stem": "Where can a pilot find an airplane's operating limitations?",
+   "correct": "In the approved flight manual, placards and instrument markings",
+   "wrong": [
+    "On the registration certificate",
+    "In the Chart Supplement",
+    "In the last annual inspection entry"
+   ],
+   "why": "",
+   "source": 4
+  },
+  {
+   "id": "905f1fabb6",
+   "card": "1a90e19ad6",
+   "stem": "For VFR flight by day, a landing gear position indicator is required",
+   "correct": "if the aircraft has retractable landing gear",
+   "wrong": [
+    "in every aircraft",
+    "only if passengers are carried for hire",
+    "only if the aircraft was made after July 18, 1978"
+   ],
+   "why": "",
+   "source": 9
+  },
+  {
+   "id": "612a83a603",
+   "card": "d5c4b02170",
+   "stem": "Which of these is required for VFR flight at night, but not by day?",
+   "correct": "Approved position lights",
+   "wrong": [
+    "A fuel gauge for each tank",
+    "A magnetic direction indicator",
+    "A tachometer for each engine"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "b2ec0359c2",
+   "card": "935badb4ff",
+   "stem": "The altimeter and static system test every 24 calendar months is required to fly an airplane",
+   "correct": "under IFR in controlled airspace",
+   "wrong": [
+    "under VFR at any altitude",
+    "at night",
+    "with passengers"
+   ],
+   "why": "",
+   "source": 3
   },
   {
    "id": "6b6d80e485",
@@ -9986,6 +13192,58 @@
    "why": ""
   },
   {
+   "id": "4185ebd0be",
+   "card": "22de4b8fec",
+   "stem": "Which information does 14 CFR 91.103 require for any flight, even one that stays near the airport?",
+   "correct": "Runway lengths and takeoff and landing distances",
+   "wrong": [
+    "Weather reports and forecasts",
+    "Fuel requirements",
+    "Known traffic delays"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "8763f34535",
+   "card": "6ecf121814",
+   "stem": "In the SAFETY briefing, what are passengers asked to do about other traffic?",
+   "correct": "Scan for it, spot it and tell the pilot",
+   "wrong": [
+    "Report it on the radio",
+    "Leave it to air traffic control",
+    "Mention it only after landing"
+   ],
+   "why": "",
+   "source": 5
+  },
+  {
+   "id": "62fb9f30fb",
+   "card": "0a20dfd7be",
+   "stem": "You are cruising VFR on a magnetic course of 270 degrees, more than 3,000 feet above the surface. Which altitude is correct?",
+   "correct": "8,500 feet MSL",
+   "wrong": [
+    "7,500 feet MSL",
+    "8,000 feet MSL",
+    "9,500 feet MSL"
+   ],
+   "why": "180 through 359 degrees: even thousands plus 500 feet.",
+   "source": 3
+  },
+  {
+   "id": "c2d9afc0f5",
+   "card": "b4ba83122f",
+   "stem": "A glider and an airplane are converging at the same altitude. Which has the right-of-way?",
+   "correct": "The glider",
+   "wrong": [
+    "The airplane",
+    "The one on the other's right",
+    "The one that is lower"
+   ],
+   "why": "",
+   "source": 2
+  },
+  {
    "id": "749ffebcce",
    "card": "68312eb269",
    "stem": "Class A airspace in the contiguous United States begins at",
@@ -10334,6 +13592,58 @@
    "why": ""
   },
   {
+   "id": "edde7fe018",
+   "card": "a807d94da0",
+   "stem": "Which class of airspace is uncontrolled?",
+   "correct": "Class G",
+   "wrong": [
+    "Class E",
+    "Class D",
+    "Class C"
+   ],
+   "why": "",
+   "source": 5
+  },
+  {
+   "id": "40dbcfbe72",
+   "card": "6ef809259d",
+   "stem": "Flying VFR above a cloud layer in Class E airspace at 6,000 feet MSL, how far above the clouds must you stay?",
+   "correct": "1,000 feet",
+   "wrong": [
+    "500 feet",
+    "2,000 feet",
+    "1 statute mile"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
+   "id": "1cbcc992cd",
+   "card": "231bc55a0c",
+   "stem": "Cruising VFR at 12,500 feet MSL in Class E airspace, how far horizontally must you stay from clouds?",
+   "correct": "1 statute mile",
+   "wrong": [
+    "1,000 feet",
+    "2,000 feet",
+    "5 statute miles"
+   ],
+   "why": "",
+   "source": 0
+  },
+  {
+   "id": "088e3f7c8c",
+   "card": "3098df9063",
+   "stem": "Which kind of special use airspace is not shown on aeronautical charts?",
+   "correct": "A controlled firing area",
+   "wrong": [
+    "An alert area",
+    "A warning area",
+    "A prohibited area"
+   ],
+   "why": "",
+   "source": 8
+  },
+  {
    "id": "6ecf26adcc",
    "card": "51f4b8c693",
    "stem": "The numbers 9 and 27 on a runway indicate that it is oriented approximately",
@@ -10379,7 +13689,8 @@
     "continue across, then hold on the far side",
     "turn around, because the taxiway is closed"
    ],
-   "why": ""
+   "why": "",
+   "source": 2
   },
   {
    "id": "93405da6e9",
@@ -10694,6 +14005,32 @@
    "why": ""
   },
   {
+   "id": "e19739896f",
+   "card": "f8f6a31f4b",
+   "stem": "On approach, both bars of a two-bar VASI look white. The airplane is",
+   "correct": "above the glidepath",
+   "wrong": [
+    "on the glidepath",
+    "below the glidepath",
+    "left of the runway centerline"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
+   "id": "406a1329a3",
+   "card": "7afc715c29",
+   "stem": "A yellow sign with a black \"C\" and an arrow shows",
+   "correct": "which way to turn for taxiway Charlie",
+   "wrong": [
+    "that you are on taxiway Charlie",
+    "an entrance to a runway",
+    "an area where aircraft may not enter"
+   ],
+   "why": "",
+   "source": 2
+  },
+  {
    "id": "876a6dcc83",
    "card": "ab3f2c24c1",
    "stem": "Automatic Terminal Information Service (ATIS) is the continuous broadcast of recorded information concerning",
@@ -10910,6 +14247,32 @@
    "why": ""
   },
   {
+   "id": "bc509b4c3b",
+   "card": "3616945792",
+   "stem": "What comes first in your initial radio call to a facility?",
+   "correct": "The name of the facility",
+   "wrong": [
+    "Your full aircraft identification",
+    "Your position",
+    "Your request"
+   ],
+   "why": "",
+   "source": 5
+  },
+  {
+   "id": "d21dc125de",
+   "card": "eccf09dd43",
+   "stem": "When changing transponder codes, which ones should a pilot avoid selecting by accident?",
+   "correct": "7500, 7600 and 7700",
+   "wrong": [
+    "0400, 1200 and 2200",
+    "1200, 2700 and 7200",
+    "2200, 2700 and 7200"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
    "id": "9d478ef9a7",
    "card": "afc09d7687",
    "stem": "What are the standard temperature and pressure values for sea level?",
@@ -11051,7 +14414,8 @@
     "Steam and ground fog",
     "Radiation and advection fog"
    ],
-   "why": ""
+   "why": "",
+   "source": 3
   },
   {
    "id": "b6df7d0cdd",
@@ -11796,6 +15160,45 @@
     "only when the VOR receiver has failed"
    ],
    "why": ""
+  },
+  {
+   "id": "3527240ab5",
+   "card": "e5f84e3e2e",
+   "stem": "Where variation is 14 degrees east, a true course of 180 degrees is a magnetic course of",
+   "correct": "166 degrees",
+   "wrong": [
+    "194 degrees",
+    "180 degrees",
+    "174 degrees"
+   ],
+   "why": "",
+   "source": 2
+  },
+  {
+   "id": "e97e5d0bc5",
+   "card": "dd1d34da97",
+   "stem": "The magnetic course is 190 degrees and the correction card shows a deviation of minus 2 degrees. The compass course is",
+   "correct": "188 degrees",
+   "wrong": [
+    "192 degrees",
+    "190 degrees",
+    "180 degrees"
+   ],
+   "why": "",
+   "source": 2
+  },
+  {
+   "id": "dddda3a396",
+   "card": "52dd19bc6c",
+   "stem": "When should a pilot who is unsure of the airplane's position ask for help?",
+   "correct": "As soon as there is doubt about the position",
+   "wrong": [
+    "Once fuel is below 30 minutes",
+    "Only after it has become a distress condition",
+    "After the planned arrival time has passed"
+   ],
+   "why": "",
+   "source": 3
   },
   {
    "id": "681c047fe6",
@@ -12614,6 +16017,71 @@
    "why": ""
   },
   {
+   "id": "6737a23de3",
+   "card": "282676f351",
+   "stem": "Calibrated airspeed corrected for altitude and nonstandard temperature is",
+   "correct": "true airspeed",
+   "wrong": [
+    "groundspeed",
+    "indicated airspeed",
+    "equivalent airspeed"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "e8ffbec00c",
+   "card": "57a4409e58",
+   "stem": "You fly into colder air and keep the same indicated altitude. Your true altitude is",
+   "correct": "lower",
+   "wrong": [
+    "higher",
+    "unchanged",
+    "equal to pressure altitude"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "a84fd0227b",
+   "card": "4fd2a07a21",
+   "stem": "You slow down on a westerly heading. The magnetic compass shows a turn toward",
+   "correct": "south",
+   "wrong": [
+    "north",
+    "east",
+    "northwest"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "ae607a18cc",
+   "card": "9a238b5e42",
+   "stem": "Using the magnetic compass to turn to a heading of north, you should stop the turn",
+   "correct": "before the compass reaches north",
+   "wrong": [
+    "after the compass passes north",
+    "exactly when the compass shows north",
+    "when the compass stops moving"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
+   "id": "e3cfe8a85e",
+   "card": "aa41c7d1b5",
+   "stem": "The compass card is swinging while you set the heading indicator to it. Which reading should you use?",
+   "correct": "The average between the swings",
+   "wrong": [
+    "The highest one",
+    "The lowest one",
+    "The first one"
+   ],
+   "why": "",
+   "source": 7
+  },
+  {
    "id": "449c10a511",
    "card": "b69fb1fb63",
    "stem": "What effect does high density altitude have on aircraft performance?",
@@ -12744,6 +16212,19 @@
     "specific range"
    ],
    "why": ""
+  },
+  {
+   "id": "81d219871f",
+   "card": "064047013d",
+   "stem": "Which conditions together result in a high density altitude?",
+   "correct": "High humidity, high temperature, high elevation",
+   "wrong": [
+    "High pressure, low temperature, low elevation",
+    "Low humidity, high pressure, low elevation",
+    "Low temperature, low humidity, low elevation"
+   ],
+   "why": "",
+   "source": 1
   },
   {
    "id": "84a8503895",
@@ -13082,6 +16563,19 @@
    "why": ""
   },
   {
+   "id": "2374653869",
+   "card": "5b1abace4a",
+   "stem": "An abrupt change from a climb to straight and level flight can create the illusion of",
+   "correct": "tumbling backwards",
+   "wrong": [
+    "banking in the opposite direction",
+    "descending with the wings level",
+    "turning while the wings are level"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
    "id": "e7b1b2f261",
    "card": "1412fcc342",
    "stem": "Approximately what percentage of all aviation accidents are estimated to be related to human factors?",
@@ -13187,7 +16681,8 @@
     "Weather along the route",
     "Weight and balance limits"
    ],
-   "why": ""
+   "why": "",
+   "source": 7
   },
   {
    "id": "98f63d4d98",
@@ -13199,7 +16694,8 @@
     "emergency equipment",
     "en route weather"
    ],
-   "why": ""
+   "why": "",
+   "source": 6
   },
   {
    "id": "00b30e28b9",
@@ -13211,7 +16707,8 @@
     "Determine",
     "Delay"
    ],
-   "why": ""
+   "why": "",
+   "source": 4
   },
   {
    "id": "a5ae5e1c83",
@@ -13223,7 +16720,8 @@
     "Pressure",
     "Procedures manual"
    ],
-   "why": ""
+   "why": "",
+   "source": 6
   },
   {
    "id": "72ccd8c823",
@@ -13308,6 +16806,45 @@
     "a list to be used only after an emergency"
    ],
    "why": ""
+  },
+  {
+   "id": "8648ae1039",
+   "card": "bd9e2699aa",
+   "stem": "In the 3P model, what does the pilot do in the Process step?",
+   "correct": "Evaluate how the circumstances affect flight safety",
+   "wrong": [
+    "Implement the best course of action",
+    "Notice the circumstances of the flight",
+    "File a flight plan"
+   ],
+   "why": "",
+   "source": 2
+  },
+  {
+   "id": "8631424f4b",
+   "card": "e702dccf82",
+   "stem": "In the CARE checklist, which item covers delaying a trip until morning?",
+   "correct": "Alternatives",
+   "wrong": [
+    "Consequences",
+    "Reality",
+    "External factors"
+   ],
+   "why": "",
+   "source": 4
+  },
+  {
+   "id": "244e79ae85",
+   "card": "f3e0ae9386",
+   "stem": "In the Pilot's Handbook example, an inexperienced pilot who flies with another pilot chooses to",
+   "correct": "mitigate the risk",
+   "wrong": [
+    "accept the risk",
+    "eliminate the risk",
+    "ignore the risk"
+   ],
+   "why": "",
+   "source": 5
   },
   {
    "id": "6fe341a215",
@@ -13682,6 +17219,71 @@
    "why": ""
   },
   {
+   "id": "94d67c373b",
+   "card": "f41221a537",
+   "stem": "Taxiing a nosewheel airplane into a headwind, the elevator control should be held",
+   "correct": "neutral",
+   "wrong": [
+    "fully aft",
+    "fully forward",
+    "toward the upwind side"
+   ],
+   "why": "",
+   "source": 2
+  },
+  {
+   "id": "37a60c1772",
+   "card": "dedc1e3a89",
+   "stem": "How should the flight controls be checked before takeoff?",
+   "correct": "Through their entire operating range",
+   "wrong": [
+    "By a small movement of each control",
+    "With the ailerons only",
+    "By looking at them from outside"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
+   "id": "7ab1239995",
+   "card": "8b9030e2e4",
+   "stem": "When should the before-landing checks be completed and retractable landing gear extended?",
+   "correct": "On the downwind leg",
+   "wrong": [
+    "On the base leg",
+    "On final approach",
+    "Over the runway threshold"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
+   "id": "3ffc1a8a8a",
+   "card": "7eb5db81c1",
+   "stem": "In a go-around with retractable landing gear, what is generally retracted first?",
+   "correct": "The flaps, at least partially",
+   "wrong": [
+    "The landing gear",
+    "The gear and all the flaps together",
+    "Nothing, until pattern altitude"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "ba8666e6e2",
+   "card": "09492e714a",
+   "stem": "What is the first step of the Airplane Flying Handbook's spin recovery?",
+   "correct": "Reduce the power to idle",
+   "wrong": [
+    "Apply full opposite rudder",
+    "Move the elevator forward",
+    "Neutralize the rudder"
+   ],
+   "why": "",
+   "source": 1
+  },
+  {
    "id": "2490e5d30a",
    "card": "3a388dbfb1",
    "stem": "What is the most effective way to look for dim objects at night?",
@@ -14040,6 +17642,32 @@
     "the class of airspace"
    ],
    "why": ""
+  },
+  {
+   "id": "dd933abaae",
+   "card": "5ea91ad46a",
+   "stem": "If the engine fails at night, what should a pilot do first?",
+   "correct": "Keep control and set up the best glide",
+   "wrong": [
+    "Announce the emergency on the radio",
+    "Look for the cause of the failure",
+    "Turn on the landing light"
+   ],
+   "why": "",
+   "source": 3
+  },
+  {
+   "id": "56b1659fc6",
+   "card": "d35eb66635",
+   "stem": "Many actual emergency landings were later found to be caused by",
+   "correct": "the fuel selector being on an empty tank while the other had plenty",
+   "wrong": [
+    "a landing gear that would not extend",
+    "a loose spark plug lead",
+    "the airspeed indicator failing"
+   ],
+   "why": "",
+   "source": 6
   }
  ]
 }

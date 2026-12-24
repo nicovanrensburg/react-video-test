@@ -71,7 +71,8 @@ function unreview(id, before) { // undo a swipe
 // ---------- the bank ----------
 let B, cardBy, areaBy, qBy, qByCard;
 const status = id => S.reviews[id]?.status;
-const inArea = k => B.cards.filter(c => c.area === k);
+const within = (c, k) => k === 'acronyms' ? !!c.recall : c.area === k; // 'acronyms' is every card with letters, whatever subject it sits in
+const inArea = k => B.cards.filter(c => within(c, k));
 const unseen = () => B.cards.filter(c => !(S.reviews[c.id]?.at > S.round));
 // A miss or a "learn more" adds one, a right answer or "I understand" takes one away.
 const trouble = (id, by) => { const n = Math.max(0, (S.struggle[id] || 0) + by); if (n) S.struggle[id] = n; else delete S.struggle[id]; };
@@ -94,11 +95,23 @@ function toast(t) { toastEl.textContent = t; toastEl.classList.add('on'); clearT
 
 const LINK = { FAR: 'Open in eCFR', PHAK: 'Open this page of the PDF', AFH: 'Open this page of the PDF', AIM: 'Open in the AIM', ACS: 'Open the FAA document' };
 const NAMES = { PHAK: "Pilot's Handbook of Aeronautical Knowledge, FAA-H-8083-25C", AFH: 'Airplane Flying Handbook, FAA-H-8083-3C', AIM: 'Aeronautical Information Manual', ACS: 'FAA Airman Certification Standards' };
-const sources = c => c.sources.map(s => `<div class="src"><b>${esc(s.ref)}</b>
+// Quotes from the same place share a box. On an acronym card each one is marked with the letters it explains.
+function sources(c, want = () => true, marked = true) {
+  const boxes = {};
+  c.sources.forEach((s, i) => { if (want(i)) (boxes[s.ref + s.url] ??= []).push(i); });
+  const mark = i => { const l = (c.recall?.letters || []).filter(l => l[2] === i).map(l => l[0]); return marked && l.length ? `<b class="for">${esc(l.join(', '))}</b> ` : ''; };
+  return Object.values(boxes).map(l => { const s = c.sources[l[0]]; return `<div class="src"><b>${esc(s.ref)}</b>
   <span class="small soft">${esc(s.src === 'FAR' || s.src === 'AIM' ? s.title : NAMES[s.src])}</span>
-  <blockquote>“${esc(s.text)}”</blockquote>
-  <a href="${esc(s.url)}" target="_blank" rel="noopener">${LINK[s.src] || 'Open source'}</a></div>`).join('');
-const refs = c => [...new Set(c.sources.map(s => s.ref))].join(', ');
+  ${l.map(i => `<blockquote>${mark(i)}“${esc(c.sources[i].text)}”</blockquote>`).join('')}
+  <a href="${esc(s.url)}" target="_blank" rel="noopener">${LINK[s.src] || 'Open source'}</a></div>`; }).join('');
+}
+const refs = c => { const l = [...new Set(c.sources.map(s => s.ref))].map(r => `<span class="ref">${esc(r)}</span>`); return l.length > 4 ? `${l.slice(0, 3).join(', ')} and ${l.length - 3} more` : l.join(', '); };
+// What each letter stands for. Covered, every row is a button that uncovers it. Keys too long for a column go above.
+function letters(c, covered) {
+  const long = Math.max(...c.recall.letters.map(l => l[0].length)), row = (k, m) => `<b>${esc(k)}</b><span>${esc(m)}</span>`;
+  return `<ol class="recall${long > 6 ? ' tall' : ''}" style="--k:${long}">${c.recall.letters.map(([k, m]) => `<li>${covered ? `<button aria-expanded="false">${row(k, m)}</button>` : `<div>${row(k, m)}</div>`}</li>`).join('')}</ol>`;
+}
+const lesson = c => `${c.recall ? letters(c) : ''}<p>${esc(c.body)}</p>${c.recall?.seen ? `<p class="small soft">Pilots made up this memory aid. It is not in the FAA books this app quotes, but what each part stands for is. <a href="${esc(c.recall.seen[1])}" target="_blank" rel="noopener">See it used: ${esc(c.recall.seen[0])}</a></p>` : ''}`;
 const acs = c => `<p class="small soft"><span class="num">${esc(c.acs)}</span> ${esc(c.acs_text)}</p>`;
 
 let onClose = null;
@@ -194,7 +207,7 @@ function home() {
    <div class="modes">
     <button class="btn main" id="learn">Learn</button><button class="btn go" id="test">Take the test</button>
     <button class="btn" id="random">Random 10<small>${plural(unseen().length, 'card')} not seen</small></button><button class="btn" id="practice">Practice 10<small>Quick questions</small></button>
-    ${more ? `<button class="btn more wide" id="review">Review ${plural(more, 'card')}</button>` : ''}
+    <button class="btn${more ? '' : ' wide'}" id="acronyms">Acronyms<small>${count(inArea('acronyms'), 'known')} of ${inArea('acronyms').length} understood</small></button>${more ? `<button class="btn more" id="review">Review<small>${plural(more, 'card')}</small></button>` : ''}
    </div>
    <section><h2>Subjects</h2>
    <ul class="panel rows">${B.areas.map(a => { const c = inArea(a.key), k = count(c, 'known'), m = count(c, 'more');
@@ -204,11 +217,12 @@ function home() {
      `<li class="row"><span>${new Date(a.at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })} <span class="soft">${a.correct} of ${a.total}</span></span><span class="val">${score(a)}% ${flag(score(a))}</span></li>`).join('')}</ul></section>` : ''}
    <section class="about"><h2>Sources</h2>
     <p style="margin-top:8px">Every card and answer carries word-for-word quotes from the Pilot's Handbook of Aeronautical Knowledge (FAA-H-8083-25C), the Airplane Flying Handbook (FAA-H-8083-3C), the AIM, the ACS (FAA-S-ACS-6C) and the regulations in 14 CFR and 49 CFR part 830, with a link to each.</p>
+    <p>Pilots made up most of the acronyms, such as ARROW. Those cards say so and link a page that uses the acronym. What each letter stands for is quoted from the FAA like everything else.</p>
     <p>The questions were written for this app from those sources. They are not real FAA test questions, and this app is not from or endorsed by the FAA. Sources were read in December 2026; regulations change, so check the link before you rely on one.</p>
     ${known + more + S.attempts.length ? '<button class="btn" id="reset" style="margin-top:16px">Erase my progress</button>' : ''}</section>
   </div></div>`);
   const on = (id, f) => { const b = document.getElementById(id); if (b) b.onclick = f; };
-  on('learn', () => learn(null)); on('random', () => learn('random')); on('review', () => learn('more')); on('practice', () => startRun('practice')); on('resume', () => ask());
+  on('learn', () => learn(null)); on('random', () => learn('random')); on('review', () => learn('more')); on('acronyms', acronyms); on('practice', () => startRun('practice')); on('resume', () => ask());
   on('test', () => run?.mode === 'test' ? confirmSheet('Start a new test?', 'Your unfinished test will be discarded.', 'Start new test', () => testIntro()) : testIntro());
   on('reset', () => confirmSheet('Erase your progress?', 'This removes every card you have sorted and every test result.', 'Erase', () => {
     S.reviews = {}; S.attempts = []; S.run = null; S.struggle = {}; S.round = 0; S.outbox = { reviews: [], attempts: [], reset: !!CFG.api }; save(); sync(); home(); }));
@@ -219,19 +233,33 @@ function confirmSheet(title, text, yes, fn) {
   document.getElementById('yes').onclick = () => { sheet.close(); fn(); };
 }
 
+// ---------- acronyms ----------
+function acronyms() { // all of them in one place, to learn as a deck or to look one up
+  const all = inArea('acronyms'), known = count(all, 'known');
+  const mark = c => ({ known: '<span class="flag">Understood</span>', more: '<span class="flag warn">Learn more</span>' })[status(c.id)] || '';
+  const list = by => `<ul class="panel rows">${all.filter(c => c.recall.by === by).map(c => `<li><button data-card="${esc(c.id)}"><b>${esc(c.title)}</b><span>${mark(c)}</span><span class="small soft" style="grid-column:1/-1">${esc(c.recall.use)}</span></button></li>`).join('')}</ul>`;
+  show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button><span>${known} of ${all.length} understood</span></div>
+   <h1 style="margin-top:16px">Acronyms</h1><p style="margin:10px 0 16px">Say what each letter stands for, then tap to check. These cards also turn up in their own subjects and in Random 10.</p>
+   <button class="btn main" id="go">Learn the acronyms</button><button class="btn" id="quiz">Practice 10 questions</button>
+   <section><h2>From the FAA handbooks</h2>${list('faa')}</section>
+   <section><h2>Pilot shorthand</h2><p class="small soft" style="margin-top:6px">Made up by pilots and instructors. What the letters stand for comes from the FAA.</p>${list('pilots')}</section></div></div>`);
+  $('#back').onclick = home; $('#go').onclick = () => learn('acronyms'); $('#quiz').onclick = () => startRun('practice', 'acronyms');
+  $$('[data-card]').forEach(b => b.onclick = () => detail(cardBy[b.dataset.card], '<button class="btn" data-close>Back to the list</button>'));
+}
+
 // ---------- learn ----------
-function learn(scope) { // null: everything, 'more': cards marked for review, 'random': ten at random, otherwise a subject key
+function learn(scope) { // null: everything, 'more': cards marked for review, 'random': ten at random, 'acronyms': every card with letters, otherwise a subject key
   const ten = scope === 'random' ? randomTen() : null, round = S.round;
   const pool = ten ? ten.cards : scope === 'more' ? B.cards.filter(c => status(c.id) === 'more') : scope ? inArea(scope) : B.cards;
   const fresh = pool.filter(c => !status(c.id)), again = shuffle(pool.filter(c => status(c.id) === 'more'));
   let queue = (ten ? pool : [...again, ...fresh]).map(c => c.id);
   if (!queue.length) queue = shuffle(pool).map(c => c.id); // everything understood: go round again
-  const total = queue.length, name = ten ? 'Random 10' : scope === 'more' ? 'Review' : scope ? areaBy[scope].name : 'All subjects';
+  const total = queue.length, out = scope === 'acronyms' ? acronyms : home, name = ten ? 'Random 10' : scope === 'more' ? 'Review' : scope ? areaBy[scope].name : 'All subjects';
   let done = 0, last = null, busy = false;
-  if (!total) return home();
+  if (!total) return out();
 
-  const face = c => `<div class="scroll"><p class="micro">${esc(areaBy[c.area].name)}</p>${c.id === ten?.hard ? '<span class="flag warn">Needs work</span>' : ''}<h2>${esc(c.title)}</h2><p class="body">${esc(c.body)}</p></div>
-    <div class="cite"><span class="soft">Source: ${esc(refs(c))}</span><br><button data-more>Read the FAA text</button></div>`;
+  const face = c => `<div class="scroll"><p class="micro">${esc(areaBy[c.area].name)}</p>${c.id === ten?.hard ? '<span class="flag warn">Needs work</span>' : ''}<h2>${esc(c.title)}</h2>${c.recall ? `<h3>${esc(c.recall.use)}</h3><p class="micro">Say each one, then tap to check</p>${letters(c, true)}` : ''}<p class="body">${esc(c.body)}</p></div>
+    <div class="cite"><span class="soft">${c.recall?.by === 'pilots' ? 'Pilot shorthand. Items from' : 'Source:'} ${refs(c)}</span><div class="acts"><button data-more>Read the FAA text</button>${c.recall ? '<button data-all>Show all</button>' : ''}</div></div>`;
   const lift = k => `translateY(${10 * (1 - k)}px) scale(${.95 + .05 * k})`; // the next card rises as the top one leaves
   let raised = 0;
   function draw(enter) {
@@ -255,10 +283,21 @@ function learn(scope) { // null: everything, 'more': cards marked for review, 'r
       k.style.opacity = Math.min(1, Math.max(0, -dx - 15) / 70); m.style.opacity = Math.min(1, Math.max(0, dx - 15) / 70); },
       end: (dx, dy, vx, vy, from) => { if (Math.abs(dx) > 90 || Math.abs(dx) > 35 && Math.abs(vx) > .5) { decide(dx < 0 ? 'known' : 'more', from); return true; } } });
     $('#known').onclick = () => decide('known'); $('#more').onclick = () => decide('more');
-    $('#back').onclick = home; $('#undo').onclick = undo;
+    $('#back').onclick = out; $('#undo').onclick = undo;
     $('.live [data-more]').onclick = () => detail(c, '<button class="btn" data-close>Back to the card</button>');
+    if (c.recall) uncover(live);
     const key = e => { if (sheet.open) return; if (e.key === 'ArrowLeft') decide('known'); else if (e.key === 'ArrowRight') decide('more'); };
     addEventListener('keydown', key); leave = () => removeEventListener('keydown', key);
+  }
+  function uncover(live) { // tap a letter to see what it stands for, or anywhere on the card for the next one
+    const rows = $$('.recall button', live), all = $('[data-all]', live), covered = b => b.getAttribute('aria-expanded') === 'false';
+    const set = (l, open) => { l.forEach(b => b.setAttribute('aria-expanded', open)); all.textContent = rows.some(covered) ? 'Show all' : 'Cover all'; };
+    all.onclick = () => set(rows, rows.some(covered));
+    live.addEventListener('click', e => {
+      if (e.target.closest('.cite')) return;
+      const hit = e.target.closest('.recall button'), b = hit && covered(hit) ? hit : rows.find(covered);
+      if (b) { set([b], true); b.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' }); }
+    });
   }
   function decide(st, from) {
     if (busy) return; busy = true;
@@ -278,14 +317,14 @@ function learn(scope) { // null: everything, 'more': cards marked for review, 'r
     show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button></div><h1 style="margin-top:24px">You understand all ${plural(total, 'card')}</h1>
      <p style="margin-top:12px">Check it with questions${pr ? ` on ${esc(name.toLowerCase())}` : ''}.</p>
      ${ten ? `<p style="margin:12px 0 16px">${S.round > round ? `You have now seen every card, so the count starts again at ${unseen().length}.` : `${plural(unseen().length, 'card')} not seen yet.`}</p><button class="btn main" id="ten">Another random 10</button>` : ''}
-     <button class="btn${ten ? '' : ' main'}" id="go">Practice questions</button><button class="btn" id="hm">Back to subjects</button></div></div>`);
-    $('#back').onclick = $('#hm').onclick = home; if (ten) $('#ten').onclick = () => learn('random'); $('#go').onclick = () => startRun('practice', pr ? scope : null);
+     <button class="btn${ten ? '' : ' main'}" id="go">Practice questions</button><button class="btn" id="hm">${scope === 'acronyms' ? 'Back to the list' : 'Back to subjects'}</button></div></div>`);
+    $('#back').onclick = $('#hm').onclick = out; if (ten) $('#ten').onclick = () => learn('random'); $('#go').onclick = () => startRun('practice', pr ? scope : null);
   }
   draw();
 }
 function detail(c, foot, closed) {
-  const q = qByCard[c.id]?.[0];
-  openSheet(`<div><p class="micro" style="margin-bottom:6px">${esc(areaBy[c.area].name)}</p><h2 id="sheet-title">${esc(c.title)}</h2></div><p>${esc(c.body)}</p>
+  const q = qByCard[c.id]?.[0], r = c.recall;
+  openSheet(`<div><p class="micro" style="margin-bottom:6px">${esc(areaBy[c.area].name)}</p><h2 id="sheet-title">${esc(c.title)}</h2>${r ? `<h3 style="margin-top:6px">${esc(r.use)}</h3>` : ''}</div>${lesson(c)}
    <h3>What the FAA says</h3>${sources(c)}
    ${q ? `<div><h3>Check yourself</h3><p style="margin-top:6px">${esc(q.stem)}</p><details><summary>Show the answer</summary><p><b>${esc(q.correct)}</b></p>${q.why ? `<p>${esc(q.why)}</p>` : ''}</details></div>` : ''}
    <div><h3>Where it sits in the ACS</h3>${acs(c)}</div>`, foot, closed);
@@ -294,7 +333,7 @@ function detail(c, foot, closed) {
 // ---------- test ----------
 // Share the questions out by subject in proportion to the bank, at least one each, and never two from one card.
 function pick(n, area) {
-  const seen = new Set(), one = shuffle(B.questions).filter(q => (!area || cardBy[q.card].area === area) && !seen.has(q.card) && seen.add(q.card));
+  const seen = new Set(), one = shuffle(B.questions).filter(q => (!area || within(cardBy[q.card], area)) && !seen.has(q.card) && seen.add(q.card));
   if (area || n < B.areas.length) {
     const rank = q => ({ more: 0, known: 2 })[status(q.card)] ?? 1; // practice favours cards you are still learning
     return one.map((q, i) => [rank(q) + i / one.length * 2, q]).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]);
@@ -380,8 +419,13 @@ function ask() {
   leave = () => { clearInterval(timer); removeEventListener('keydown', key); removeEventListener('resize', fit); };
   tick();
 }
-const answer = (q, given, ok) => `<div><h2 id="sheet-title" style="color:var(${ok ? '--accent' : '--danger'})">${ok ? 'Correct' : 'Not quite'}</h2><p style="margin-top:8px">${esc(q.stem)}</p></div>
-  <div class="item" style="padding:0;border:0"><p class="r">${esc(q.correct)}</p>${ok ? '' : `<p class="w">You chose: ${esc(given)}</p>`}</div>${q.why ? `<p>${esc(q.why)}</p>` : ''}<div><h3>${esc(cardBy[q.card].title)}</h3><p style="margin-top:4px">${esc(cardBy[q.card].body)}</p></div><h3>What the FAA says</h3>${sources(cardBy[q.card])}`;
+function answer(q, given, ok) { // an acronym card has many quotes, so the one that backs the answer comes first
+  const c = cardBy[q.card], own = i => i === q.source, more = c.recall && sources(c, i => !own(i));
+  return `<div><h2 id="sheet-title" style="color:var(${ok ? '--accent' : '--danger'})">${ok ? 'Correct' : 'Not quite'}</h2><p style="margin-top:8px">${esc(q.stem)}</p></div>
+  <div class="item" style="padding:0;border:0"><p class="r">${esc(q.correct)}</p>${ok ? '' : `<p class="w">You chose: ${esc(given)}</p>`}</div>${q.why ? `<p>${esc(q.why)}</p>` : ''}
+  ${c.recall ? `<h3>What the FAA says</h3>${sources(c, own, false)}<div><h2 style="font-size:26px">${esc(c.title)}</h2><h3 style="margin-top:4px">${esc(c.recall.use)}</h3></div>${lesson(c)}${more && `<h3>More from the FAA</h3>${more}`}`
+    : `<div><h3>${esc(c.title)}</h3><p style="margin-top:4px">${esc(c.body)}</p></div><h3>What the FAA says</h3>${sources(c)}`}`;
+}
 
 function overview() {
   const run = S.run, blank = run.answers.filter(a => a == null).length;
@@ -408,7 +452,7 @@ function finish() {
   S.run = null; save(); syncSoon();
   const areas = B.areas.map(a => { const l = rows.filter(r => cardBy[r.q.card].area === a.key); return { a, n: l.length, k: l.filter(r => r.ok).length }; }).filter(x => x.n).sort((x, y) => x.k / x.n - y.k / y.n);
   const codes = [...new Map(wrong.map(r => [cardBy[r.q.card].acs, cardBy[r.q.card]])).values()];
-  const item = r => `<div class="item"><h3>${esc(r.q.stem)}</h3><p class="r">${esc(r.q.correct)}</p>${r.ok ? '' : `<p class="w">${r.given == null ? 'You did not answer' : `You chose: ${esc(r.given)}`}</p>`}${r.q.why ? `<p>${esc(r.q.why)}</p>` : ''}${sources(cardBy[r.q.card])}</div>`;
+  const item = r => `<div class="item"><h3>${esc(r.q.stem)}</h3><p class="r">${esc(r.q.correct)}</p>${r.ok ? '' : `<p class="w">${r.given == null ? 'You did not answer' : `You chose: ${esc(r.given)}`}</p>`}${r.q.why ? `<p>${esc(r.q.why)}</p>` : ''}${sources(cardBy[r.q.card], i => r.q.source == null || i === r.q.source, false)}</div>`;
   show(`<div class="page"><div class="wrap"><div class="top"><button id="back">Close</button><span>${test ? `Time used ${clock(seconds)}` : ''}</span></div>
    <div class="panel bracket result${pct >= TEST.pass || !test ? '' : ' fail'}"><p class="micro">${test ? 'Practice knowledge test' : 'Practice'}</p>
     <p class="score${pct >= TEST.pass || !test ? '' : ' fail'}">${Math.floor(pct)}%</p>
@@ -429,7 +473,7 @@ function finish() {
     const r = await fetch(CFG.bank); if (!r.ok) throw new Error(r.status);
     B = await r.json();
   } catch { app.innerHTML = '<p class="loading">The cards could not be loaded. Check your connection and reload the page.</p>'; return; }
-  cardBy = Object.fromEntries(B.cards.map(c => [c.id, c])); areaBy = Object.fromEntries(B.areas.map(a => [a.key, a]));
+  cardBy = Object.fromEntries(B.cards.map(c => [c.id, c])); areaBy = Object.fromEntries(B.areas.map(a => [a.key, a])); areaBy.acronyms = { name: 'Acronyms' };
   qBy = Object.fromEntries(B.questions.map(q => [q.id, q])); qByCard = {}; B.questions.forEach(q => (qByCard[q.card] ??= []).push(q));
   home();
   if (CFG.api) { await sync(); if ($('.home') && !sheet.open) home(); }

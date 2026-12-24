@@ -1,9 +1,9 @@
 /* Drives the running app the way a thumb does, using real touch events, at phone sizes.
    php artisan serve --port=8123 & node tests/Browser/phone.cjs http://localhost:8123 [screenshot dir]
-   PART=flow, PART=fit or PART=random runs one part, so they can run side by side. */
+   PART=flow, random, recall or fit runs one part, so they can run side by side. */
 const { chromium } = require('playwright');
 const assert = require('node:assert');
-const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3], part = process.env.PART;
+const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3], runs = part => !process.env.PART || process.env.PART === part;
 
 (async () => {
   const browser = await chromium.launch();
@@ -25,7 +25,7 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   const step = m => console.log('ok', m);
 
   let p = await open(390, 844);
-  if (part !== 'fit' && part !== 'random') {
+  if (runs('flow')) {
   await p.shot('home');
   assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth)); step('home fits the width');
 
@@ -103,10 +103,9 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
   const errs = p.errors.filter(e => !/ERR_INTERNET_DISCONNECTED|Failed to fetch/.test(e)); assert.deepEqual(errs, []);
 
   }
-  if (part === 'flow') return browser.close();
 
   // Random 10
-  if (part !== 'fit') {
+  if (runs('random')) {
     p = await open(390, 844); await p.route('**/api/state', r => r.abort());
     const cards = await p.evaluate(async () => (await (await fetch('/api/bank')).json()).cards), ids = cards.map(c => c.id), byTitle = Object.fromEntries(cards.map(c => [c.title, c.id]));
     assert.equal(Object.keys(byTitle).length, ids.length);
@@ -143,9 +142,46 @@ const base = process.argv[2] || 'http://localhost:8123', shots = process.argv[3]
     }
     step('a missed test question brings its card back, counted once'); assert.deepEqual(p.errors.filter(e => !/Failed to|ERR_FAILED/.test(e)), []);
   }
-  if (part === 'random') return browser.close();
+
+  // Acronyms
+  if (runs('recall')) {
+    p = await open(390, 844); await p.route('**/api/state', r => r.abort());
+    const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), acronyms = bank.cards.filter(c => c.recall), titles = by => acronyms.filter(c => c.recall.by === by).map(c => c.title);
+    const shown = () => p.$$eval('.live .recall button', l => l.map(b => getComputedStyle(b.querySelector('span')).visibility === 'visible'));
+    assert.match(await p.textContent('#acronyms'), new RegExp(`0 of ${acronyms.length} understood`)); await p.tap('#acronyms'); await p.shot('acronyms');
+    assert.deepEqual(await p.$$eval('.rows', l => l.map(u => [...u.querySelectorAll('b')].map(b => b.textContent))), [titles('faa'), titles('pilots')]); step('every acronym is listed once, the FAA\'s apart from the pilots\'');
+    for (const [title, own] of [['IMSAFE', true], ['ARROW', false]]) {
+      const c = acronyms.find(c => c.title === title); await p.tap(`[data-card="${c.id}"]`);
+      assert.deepEqual(await p.$$eval('#sheet .recall span', l => l.map(s => s.textContent)), c.recall.letters.map(l => l[1])); assert.equal(await p.locator('#sheet .src blockquote').count(), c.sources.length);
+      assert.equal(await p.getByText('Pilots made up this memory aid').count(), own ? 0 : 1); await p.shot(`acronym-${title}`); await p.tap('#sheet [data-close]');
+    }
+    step('one opens with its letters, its quotes and whose it is');
+
+    await p.tap('#go'); assert.equal(await p.textContent('.live h2'), 'ARROW'); assert.deepEqual(await shown(), [false, false, false, false, false]); await p.shot('recall');
+    await p.swipe(-30, 0); assert(!(await shown()).includes(true)); step('letters start covered, and a nudge does not uncover them');
+    await p.tap('.live .recall li:nth-child(3) button'); assert.deepEqual(await shown(), [false, false, true, false, false]);
+    await p.tap('.live h2'); await p.tap('.live .recall li:nth-child(3) button'); assert.deepEqual(await shown(), [true, true, true, false, false]); await p.waitForTimeout(250); await p.shot('recall-some'); step('a tap uncovers that letter, or the next one');
+    await p.tap('.live [data-all]'); assert(!(await shown()).includes(false)); await p.tap('.live [data-all]'); assert(!(await shown()).includes(true)); step('show all and cover all');
+    await p.swipe(-200, 0); assert.equal(await p.textContent('.live h2'), acronyms[1].title); assert(!(await shown()).includes(true));
+    for (let i = 0; i < acronyms[1].recall.letters.length; i++) await p.tap('.live h2'); // more letters than fit: the card scrolls along
+    await p.waitForTimeout(600); assert(!(await shown()).includes(false)); const [row, box] = await Promise.all(['.live .recall li:last-child', '.live .scroll'].map(s => p.locator(s).boundingBox())); assert(row.y + row.height <= box.y + box.height + 1); step('a long one scrolls to each letter');
+    await p.swipe(200, 0); await p.waitForSelector('#sheet[open] .recall'); await p.tap('#sheet [data-close]'); await p.tap('#back');
+    assert.equal(await p.locator('.rows .flag').count(), 2); assert.match(await p.textContent('.top'), new RegExp(`1 of ${acronyms.length} understood`)); step('swipes sort them, and closing goes back to the list');
+
+    await p.tap('#quiz'); const { items } = (await p.state()).run, card = Object.fromEntries(acronyms.map(c => [c.id, c])), q = bank.questions.find(q => q.id === items[0].q);
+    assert.equal(items.length, 10); assert(items.every(it => card[bank.questions.find(q => q.id === it.q).card])); await p.swipe(0, -160); await p.waitForSelector('#sheet[open]');
+    assert.equal(await p.locator('#sheet .src blockquote').first().textContent(), `“${card[q.card].sources[q.source].text}”`); assert.equal(await p.locator('#sheet .src blockquote').count(), card[q.card].sources.length); await p.shot('recall-answer'); step('practice asks about them, and the quote behind the answer comes first');
+
+    // Every one of them fits a narrow phone from side to side
+    p = await open(360, 560); await p.route('**/api/state', r => r.abort()); await p.tap('#acronyms'); await p.tap('#go'); const wide = [];
+    for (const c of acronyms) { assert.equal(await p.textContent('.live h2'), c.title); await p.tap('.live [data-all]');
+      if (await p.evaluate(() => [document.documentElement, ...document.querySelectorAll('.live .scroll, .live .cite, .live .recall b, .live .recall span')].some(e => e.scrollWidth > e.clientWidth + 1))) wide.push(c.title);
+      await p.tap('#known'); await p.waitForTimeout(200); }
+    assert.deepEqual(wide, []); assert.match(await p.textContent('h1'), new RegExp(`all ${acronyms.length} cards`)); step(`all ${acronyms.length} fit a narrow phone`); assert.deepEqual(p.errors.filter(e => !/Failed to|ERR_FAILED/.test(e)), []);
+  }
 
   // Every question must fit on small phones without scrolling
+  if (!runs('fit')) return browser.close();
   const bank = await p.evaluate(async () => (await fetch('/api/bank')).json()), PARTS = 2;
   const check = async (w, h, part) => {
     const page = await open(w, h), qs = bank.questions.filter((_, i) => i % PARTS === part), tight = [];

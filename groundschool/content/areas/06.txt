@@ -296,40 +296,67 @@ Anti-authority, impulsivity, invulnerability, macho and resignation. Recognizing
 - "Not so fast. Think first."
 - "Taking chances is foolish."
 * PA.I.H.R1 | IMSAFE
-IMSAFE is a checklist for personal readiness: Illness, Medication, Stress, Alcohol, Fatigue and Emotion.
+@ faa | Are you fit to fly?
+A checklist for your own physical and mental readiness.
 > PHAK | IMSAFE, which stands for Illness, Medication, Stress, Alcohol, Fatigue, and Emotion
-> PHAK | use the IMSAFE checklist to determine physical and mental readiness for flying
++ I | Illness: am I sick? | PHAK | Illness—Am I sick?
++ M | Medication: could it affect my judgment or make me drowsy? | PHAK | Medication—Am I taking any medicines that might affect my judgment or make me drowsy?
++ S | Stress: am I under pressure from work, money, health or family? | PHAK | Stress—Am I under psychological pressure from the job? Do I have money, health, or family problems?
++ A | Alcohol: have I been drinking within 8 hours? Within 24? | PHAK | Alcohol—Have I been drinking within 8 hours? Within 24 hours?
++ F | Fatigue: am I tired and not rested? | PHAK | Fatigue—Am I tired and not adequately rested?
++ E | Emotion: am I upset? | PHAK | Emotion—Am I emotionally upset?
 ? What does the IMSAFE checklist help a pilot determine?
 = Physical and mental readiness for flying
 - Airworthiness of the aircraft
 - Weather along the route
 - Weight and balance limits
+> PHAK | use the IMSAFE checklist to determine physical and mental readiness for flying
 * PA.I.D.R4 | PAVE
-PAVE divides the risks of flight into four categories: Pilot in command, Aircraft, enVironment and External pressures.
-> PHAK | Pilotin-command (PIC), Aircraft, enVironment, and External pressures (PAVE)
+@ faa | Where the risks of a flight come from
+Go through each category before every flight.
+> PHAK | pilots have a simple way to remember each category to examine for risk prior to each flight
++ P | Pilot in command: am I ready for this trip? | PHAK | The pilot must ask, “Am I ready for this trip?” in terms of experience, recency, currency, physical, and emotional condition
++ A | Aircraft: is it the right one for the flight? | PHAK | Is this the right aircraft for the flight?
++ V | enVironment, such as weather and terrain | PHAK | Weather is a major environmental consideration.
+> PHAK | Evaluation of terrain is another important component of analyzing the flight environment.
++ E | External pressures to complete the flight | PHAK | External pressures are influences external to the flight that create a sense of pressure to complete a flight—often at the expense of safety.
 ? In the PAVE checklist, the letter E stands for
 = external pressures
 - engine performance
 - emergency equipment
 - en route weather
+> PHAK | Pilotin-command (PIC), Aircraft, enVironment, and External pressures (PAVE)
 * PA.I.H.K4 | DECIDE
-DECIDE: Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, Evaluate the effects.
-> PHAK | DECIDE means to Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, and Evaluate the effects of the actions
+@ faa | Six steps to a decision
+If the action does not work out, you go round again.
 > PHAK | Problem detection is the first step in the decision-making process
++ D | Detect the problem | PHAK | Problem detection is the first step in the decision-making process
++ E | Estimate the need to react | PHAK | Estimate (the Need To React)
++ C | Choose a course of action | PHAK | the pilot must determine the desirable outcome and choose a course of action
++ I | Identify solutions | PHAK | the pilot solves the problem by identifying one or more solutions that lead to a successful outcome
++ D | Do the necessary actions | PHAK | DECIDE means to Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, and Evaluate the effects of the actions
++ E | Evaluate whether it worked | PHAK | Finally, after implementing a solution, evaluate the decision to see if it was correct. If the action taken does not provide the desired results, the process may have to be repeated.
 ? What is the first step of the DECIDE model?
 = Detect
 - Decide
 - Determine
 - Delay
+> PHAK | DECIDE means to Detect, Estimate, Choose a course of action, Identify solutions, Do the necessary actions, and Evaluate the effects of the actions
 * PA.I.H.K4 | The 5 Ps
-The 5 Ps are the Plan, the Plane, the Pilot, the Passengers and the Programming, checked at decision points such as preflight, pretakeoff, the midpoint of the flight and pre-descent.
-> PHAK | The 5 Ps consist of “the Plan, the Plane, the Pilot, the Passengers, and the Programming.”
+@ faa | What to check again as the flight goes on
+Go through them at decision points such as preflight, pretakeoff, the midpoint of the flight and pre-descent.
 > PHAK | These decision points include preflight, pretakeoff, hourly or at the midpoint of the flight, pre-descent
++ P | Plan: weather, route, fuel | PHAK | It contains the basic elements of cross-country planning, weather, route, fuel, publications currency, etc.
++ P | Plane: its mechanical and cosmetic condition | PHAK | The “plane” consists of the usual array of mechanical and cosmetic issues that every aircraft pilot, owner, or operator can identify.
++ P | Pilot: use IMSAFE on yourself | PHAK | When dealing with pilot risk, it is always best to consult the “IMSAFE” checklist
++ P | Passengers: involve them and give them tasks | PHAK | A pilot employing SRM should ensure the passengers are involved in the decision-making and given tasks and duties to keep them busy and involved.
++ P | Programming: plan when to set up the avionics, and when not to | PHAK | the pilot should plan in advance when and where the programming for approaches, route changes, and airport information gathering should be accomplished, as well as times it should not
 ? Which is one of the 5 Ps of single-pilot resource management?
 = Programming
 - Propeller
 - Pressure
 - Procedures manual
+> PHAK | The 5 Ps consist of “the Plan, the Plane, the Pilot, the Passengers, and the Programming.”
 * PA.I.H.K4 | Risk matrix
 The most basic risk tool is the risk matrix. It assesses two items: the likelihood of an event and the consequence of that event.
 > PHAK | It assesses two items: the likelihood of an event occurring and the consequence of that event

@@ -78,11 +78,23 @@ section{margin-top:40px}
 .card h2{font-size:38px;line-height:1}
 .card .body{font-size:17px;line-height:1.6}
 .card .cite{padding:12px 20px 6px;border-top:1px solid var(--line-soft);font-size:13px}
+.ref{white-space:nowrap}.acts{display:flex;justify-content:space-between;gap:16px}
 .card .cite button{color:var(--accent);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:0}
 .stamp{position:absolute;top:16px;z-index:2;padding:6px 12px;border:2px solid;border-radius:var(--radius);font-family:var(--display);font-size:26px;line-height:1.1;letter-spacing:.03em;text-transform:uppercase;background:var(--bg);opacity:0;pointer-events:none}
 .stamp.known{right:16px;color:var(--accent)}.stamp.more{left:16px;color:var(--warn)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.trio .btn{padding-inline:6px}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+/* acronyms: say it, then slide the cover off */
+.recall{list-style:none;padding:0;display:grid;gap:4px}
+.recall li>*{display:grid;grid-template-columns:calc(var(--k)*11px + 6px) minmax(0,1fr);gap:0 10px;align-items:center;width:100%;padding:0;text-align:left}
+.recall b{font-family:var(--display);font-weight:400;font-size:28px;line-height:1;letter-spacing:.02em;color:var(--accent)}
+.recall span{position:relative;font-size:15px;line-height:1.35;color:var(--ink-strong)}
+.recall button span{display:flex;align-items:center;min-height:44px;padding:4px 12px}
+.recall button span::after{content:"";position:absolute;inset:2px 0;visibility:visible;background:var(--raised);border:1px solid var(--line-bright);border-radius:var(--radius);transform-origin:100% 50%;transition:transform var(--move)}
+.recall [aria-expanded=false] span{visibility:hidden}.recall [aria-expanded=true] span::after{transform:scaleX(0)}
+.recall div{padding:5px 0}
+.recall.tall li>*{grid-template-columns:minmax(0,1fr);gap:4px 0}.recall.tall b{font-size:22px}.recall.tall button{padding-top:6px}.recall.tall button span{padding-inline:0}
+.for{font-family:var(--display);font-weight:400;font-size:18px;line-height:1;letter-spacing:.03em;color:var(--accent);margin-right:4px}
 
 /* four-way test */
 .ask,.ask *{touch-action:none}
@@ -121,10 +133,11 @@ dialog .in{overflow-y:auto;overscroll-behavior:contain;padding:24px 20px 12px;di
 dialog .foot{padding:12px 20px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:8px}
 .src{display:grid;gap:6px;padding:14px 16px 4px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
 .src blockquote{color:var(--ink-strong);overflow-wrap:anywhere}
+.src blockquote+blockquote{margin-top:6px}
 .src a{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
 #toast{position:fixed;left:16px;right:16px;bottom:calc(90px + env(safe-area-inset-bottom));margin:auto;max-width:340px;text-align:center;background:var(--raised);border:1px solid var(--warn);color:var(--warn);padding:10px 14px;border-radius:var(--radius);opacity:0;pointer-events:none;transition:opacity var(--snap)}
 #toast.on{opacity:1}
 .under{transform:translateY(10px) scale(.95);transform-origin:50% 100%;transition:transform 260ms cubic-bezier(.2,.8,.3,1)}
 .held,.sky>*{box-shadow:0 14px 36px var(--shadow)}.sky{position:fixed;inset:0;z-index:5;overflow:hidden;pointer-events:none}.sky>*{will-change:transform}
 @media(max-height:620px){.card .scroll{padding-top:14px}.card h2{font-size:32px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*,*::after{transition:none!important}}

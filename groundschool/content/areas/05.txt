@@ -621,9 +621,10 @@ Starting a turn from a northerly heading, the compass lags behind the turn. Star
 - east
 - west
 * PA.VI.A.K2 | Compass acceleration errors
-ANDS: Accelerate North, Decelerate South. On easterly or westerly headings, accelerating shows a turn toward north and decelerating shows a turn toward south.
+On easterly or westerly headings, accelerating shows a turn toward north and decelerating shows a turn toward south. Magnetic dip and inertia cause it.
 > PHAK | When accelerating on either an easterly or westerly heading, the error appears as a turn indication toward north
 > PHAK | When decelerating on either of these headings, the compass indicates a turn toward south
+> PHAK | The magnetic dip and the forces of inertia cause magnetic compass errors when accelerating and decelerating on easterly and westerly headings
 ? Accelerating on an easterly or westerly heading makes the magnetic compass indicate a turn toward
 = north
 - south

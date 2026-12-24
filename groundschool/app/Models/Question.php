@@ -15,7 +15,7 @@ class Question extends Model
 
     protected $guarded = [];
 
-    protected $casts = ['wrong' => 'array'];
+    protected $casts = ['wrong' => 'array', 'source' => 'integer'];
 
     public function card(): BelongsTo
     {

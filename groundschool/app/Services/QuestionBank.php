@@ -37,11 +37,12 @@ class QuestionBank
             $this->insert(Card::class, $bank['cards'], fn ($c, $i) => [
                 'id' => $c['id'], 'area_key' => $c['area'], 'position' => $i, 'acs' => $c['acs'],
                 'acs_text' => $c['acs_text'], 'title' => $c['title'], 'body' => $c['body'],
+                'recall' => isset($c['recall']) ? json_encode($c['recall'], JSON_UNESCAPED_UNICODE) : null,
             ]);
             $this->insert(Source::class, $sources, fn ($s) => $s);
             $this->insert(Question::class, $bank['questions'], fn ($q, $i) => [
                 'id' => $q['id'], 'card_id' => $q['card'], 'position' => $i, 'stem' => $q['stem'],
-                'correct' => $q['correct'], 'wrong' => json_encode($q['wrong']), 'why' => $q['why'],
+                'correct' => $q['correct'], 'wrong' => json_encode($q['wrong']), 'why' => $q['why'], 'source' => $q['source'] ?? null,
             ]);
         });
 
@@ -61,11 +62,11 @@ class QuestionBank
                 'sources' => $c->sources->map(fn (Source $s) => [
                     'ref' => $s->ref, 'title' => $s->title, 'url' => $s->url, 'src' => $s->publication, 'text' => $s->text,
                 ]),
-            ]),
+            ] + ($c->recall ? ['recall' => $c->recall] : [])),
             'questions' => Question::orderBy('position')->get()->map(fn (Question $q) => [
                 'id' => $q->id, 'card' => $q->card_id, 'stem' => $q->stem, 'correct' => $q->correct,
                 'wrong' => $q->wrong, 'why' => $q->why,
-            ]),
+            ] + ($q->source === null ? [] : ['source' => $q->source])),
         ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR));
     }
 
