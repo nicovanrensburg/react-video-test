@@ -1,0 +1,365 @@
+## weather | Weather theory | Atmosphere, stability, fronts, fog, icing, storms
+* PA.I.C.K3a | Standard atmosphere
+Standard at sea level is 59 °F (15 °C) and 29.92 inches of mercury. The standard lapse rate is about 3.5 °F or 2 °C per thousand feet up to 36,000 feet.
+> PHAK | The standard atmosphere at sea level is a surface temperature of 59 °F or 15 °C and a surface pressure of 29.92 inches of mercury
+> PHAK | the temperature decreases at the rate of approximately 3.5 °F or 2 °C per thousand feet up to 36,000 feet
+? What are the standard temperature and pressure values for sea level?
+= 15 °C and 29.92 inches of mercury
+- 59 °C and 1013.2 inches of mercury
+- 0 °C and 29.92 inches of mercury
+- 15 °C and 30.92 inches of mercury
+? If the surface temperature is 15 °C and the standard lapse rate applies, the temperature at 5,000 feet above the surface is about
+= 5 °C
+! 5 thousand feet x 2 °C per thousand = 10 °C cooler. 15 - 10 = 5 °C.
+- 0 °C
+- 10 °C
+- -5 °C
+* PA.I.C.K3c | What sets the air in motion
+A major factor in atmospheric motion is the uneven heating of the Earth's surface.
+> PHAK | a major factor is the uneven heating of the Earth’s surface
+? A major factor that sets the atmosphere in motion is
+= uneven heating of the Earth's surface
+- the gravitational pull of the moon
+- changes in relative humidity only
+- friction between cloud layers
+* PA.I.C.K3b | Coriolis and pressure systems
+Coriolis force comes from the rotation of the Earth. In the Northern Hemisphere, air circulates clockwise around a high and counterclockwise around a low.
+> PHAK | The force created by the rotation of the Earth is known as the Coriolis force
+> PHAK | In the Northern Hemisphere, the flow of air from areas of high to low pressure is deflected to the right and produces a clockwise circulation around an area of high pressure
+> PHAK | the air flows toward a low and is deflected to create a counterclockwise or cyclonic circulation
+? In the Northern Hemisphere, wind around a high-pressure system flows
+= clockwise
+- counter-clockwise
+- directly toward the center
+- from south to north
+* PA.I.C.K3b | Isobars
+Isobars are lines of equal pressure. Close spacing shows a steep pressure gradient and strong winds.
+> PHAK | Isobars are lines drawn on the chart to depict lines of equal pressure
+> PHAK | Isobars that are closely spaced indicate a steep pressure gradient and strong winds prevail
+? Closely spaced isobars on a surface chart indicate
+= strong winds
+- light winds
+- stable air
+- a temperature inversion
+* PA.I.C.K3b | Sea and land breezes
+During the day, land heats faster than water. The warmer air over land rises and cooler, denser air moves in from over the water, making an onshore wind called a sea breeze. At night it reverses into a land breeze.
+> PHAK | This causes an onshore wind called a sea breeze
+> PHAK | the warmer air over the water rises and is replaced by the cooler, denser air from the land, creating an offshore wind called a land breeze
+? A sea breeze is
+= an onshore wind
+- an offshore wind
+- a wind parallel to the coast
+- a wind that occurs only at night
+* PA.I.C.K3a | Temperature inversion
+When air temperature rises with altitude, a temperature inversion exists. Inversion layers are commonly shallow layers of smooth, stable air close to the ground, and they can trap pollutants that reduce visibility.
+> PHAK | When the temperature of the air rises with altitude, a temperature inversion exists
+> PHAK | Inversion layers are commonly shallow layers of smooth, stable air close to the ground
+> PHAK | resulting in diminished visibility in the inversion layer
+? In a temperature inversion, temperature
+= increases with altitude
+- decreases with altitude at the standard rate
+- stays constant with altitude
+- decreases faster than the standard rate
+? What air is typical within a low-level inversion layer?
+= Smooth, stable air
+- Turbulent, unstable air
+- Air with excellent visibility
+- Air with strong updrafts
+* PA.I.C.K3d | Dew point
+Dew point is the temperature at which the air can hold no more moisture. When air is cooled to its dew point it is saturated and moisture begins to condense as fog, dew, frost, clouds, rain or snow.
+> PHAK | The dew point, given in degrees, is the temperature at which the air can hold no more moisture
+> PHAK | moisture begins to condense out of the air in the form of fog, dew, frost, clouds, rain, or snow
+? What is meant by the term "dew point"?
+= The temperature at which air can hold no more moisture
+- The temperature at which dew always evaporates
+- The altitude at which clouds form
+- The ratio of water vapor to dry air
+* PA.I.C.K3k | Frost
+On cool, clear, calm nights, surfaces can cool the surrounding air below its dew point. If the temperature is below freezing, the moisture is deposited as frost. Frost disrupts the flow of air over the wing and can drastically reduce lift, so remove it all before flight.
+> PHAK | On cool, clear, calm nights, the temperature of the ground and objects on the surface can cause temperatures of the surrounding air to drop below the dew point
+> PHAK | If the temperature is below freezing, the moisture is deposited in the form of frost
+> PHAK | Frost disrupts the flow of air over the wing and can drastically reduce the production of lift
+> PHAK | An aircraft must be thoroughly cleaned and free of frost prior to beginning a flight
+? Why is frost considered hazardous to flight?
+= It disrupts the airflow over the wing and can drastically reduce lift
+- It adds weight that shifts the center of gravity aft
+- It changes the wing's basic shape and increases lift
+- It cools the engine too quickly
+* PA.I.C.K3j | Radiation fog
+Radiation fog may develop on clear nights with little to no wind, usually in low-lying areas like mountain valleys.
+> PHAK | On clear nights, with relatively little to no wind present, radiation fog may develop
+> PHAK | it forms in low-lying areas like mountain valleys
+? What situation is most conducive to radiation fog?
+= A clear night with little or no wind over low-lying land
+- Moist air moving over a cold ocean current
+- Moist, stable air pushed up a mountain slope
+- Cold, dry air moving over warm water
+* PA.I.C.K3j | Advection and upslope fog
+Advection fog forms when a layer of warm, moist air moves over a cold surface; it needs wind and is common in coastal areas. Upslope fog occurs when moist, stable air is forced up sloping land.
+> PHAK | When a layer of warm, moist air moves over a cold surface, advection fog is likely to occur
+> PHAK | wind is required to form advection fog
+> PHAK | Upslope fog occurs when moist, stable air is forced up sloping land features like a mountain range
+? Which types of fog depend upon wind to exist?
+= Advection and upslope fog
+- Radiation and ice fog
+- Steam and ground fog
+- Radiation and advection fog
+> PHAK | This type of fog also requires wind for formation and continued existence
+* PA.I.C.K3f | Cloud families
+Clouds are grouped by the height of their bases: low, middle, high, and clouds with vertical development. Nimbus means rain-bearing. Lenticular (lens-shaped) clouds form over mountains in strong winds.
+> PHAK | They are classified according to the height of their bases as low, middle, or high clouds, as well as clouds with vertical development
+> PHAK | Nimbus—rain-bearing clouds
+> PHAK | Lenticularus—lens-shaped, formed over mountains in strong winds
+? The word "nimbus," used in naming clouds, means
+= rain-bearing
+- layered
+- heaped
+- lens-shaped
+? Lens-shaped clouds over mountains are associated with
+= strong winds
+- calm, stable conditions
+- radiation fog
+- a stationary front
+* PA.I.C.K3f | Ceiling
+A ceiling is the lowest layer of clouds reported as broken or overcast, or the vertical visibility into an obscuration like fog or haze. Broken is five-eighths to seven-eighths cover; overcast is the entire sky.
+> PHAK | a ceiling is the lowest layer of clouds reported as being broken or overcast, or the vertical visibility into an obscuration like fog or haze
+> PHAK | Clouds are reported as broken when five-eighths to seven-eighths of the sky is covered with clouds
+? For aviation purposes, a ceiling is the
+= lowest broken or overcast layer, or vertical visibility into an obscuration
+- lowest scattered layer
+- highest cloud layer reported
+- height of the freezing level
+* PA.I.C.K3e | Stable vs unstable air
+Stability is the atmosphere's ability to resist vertical motion. Stable air makes vertical movement difficult; in unstable air small vertical movements grow, giving turbulent airflow and convective activity.
+> PHAK | The stability of the atmosphere depends on its ability to resist vertical motion
+> PHAK | In an unstable atmosphere, small vertical air movements tend to become larger, resulting in turbulent airflow and convective activity
+? Which is a characteristic of unstable air?
+= Turbulent airflow and convective activity
+- Smooth air and layered clouds
+- Vertical motion that dies out quickly
+- Temperature that rises with altitude
+* PA.I.C.K3e | Warm fronts
+A warm front is a warm air mass advancing over and replacing colder air. It moves slowly, typically 10 to 25 mph. During passage expect stratiform clouds and drizzle.
+> PHAK | A warm front occurs when a warm mass of air advances and replaces a body of colder air
+> PHAK | Warm fronts move slowly, typically 10 to 25 miles per hour (mph)
+> PHAK | During the passage of a warm front, stratiform clouds are visible and drizzle may be falling
+? Which conditions are typical during passage of a warm front?
+= Stratiform clouds and possible drizzle
+- Towering cumulus and a squall line
+- Clear skies and strong gusts
+- Lenticular clouds and dry air
+* PA.I.C.K3e | Cold fronts
+A cold front is a mass of cold, dense, stable air advancing and replacing warmer air. It moves faster than a warm front, typically 25 to 30 mph. A squall line may form along or ahead of it.
+> PHAK | A cold front occurs when a mass of cold, dense, and stable air advances and replaces a body of warmer air
+> PHAK | Cold fronts move more rapidly than warm fronts, progressing at a rate of 25 to 30 mph
+> PHAK | A continuous line of thunderstorms, or squall line, may form along or ahead of the front
+? Compared with warm fronts, cold fronts usually
+= move more rapidly
+- move more slowly
+- remain stationary
+- produce only drizzle
+* PA.I.C.K3e | Wind shifts and stationary fronts
+Fronts are boundaries between two areas of high pressure, so wind shifts are continually occurring within a front. If two air masses are relatively equal in force the front does not move: that is a stationary front.
+> PHAK | When the forces of two air masses are relatively equal, the boundary or front that separates them remains stationary and influences the local weather for days
+> PHAK | Fronts are the boundaries between two areas of high pressure, and therefore, wind shifts are continually occurring within a front
+? A boundary between two air masses of relatively equal force that does not move is
+= a stationary front
+- an occluded front
+- a warm front
+- a squall line
+* PA.I.C.K3h | Thunderstorm ingredients
+For a thunderstorm to form the air must have sufficient water vapor, an unstable lapse rate and an initial lifting action.
+> PHAK | the air must have sufficient water vapor, an unstable lapse rate, and an initial lifting action to start the storm process
+? What conditions are necessary for the formation of thunderstorms?
+= Sufficient water vapor, an unstable lapse rate, and lifting action
+- Low humidity, stable air, and a lifting force
+- High pressure, stable air, and clear skies
+- A temperature inversion, light wind, and dry air
+* PA.I.C.K3h | Thunderstorm stages
+Life cycle: cumulus stage (lifting begins, continuous updrafts), mature stage (precipitation begins, most violent), dissipating stage (downdrafts take over).
+> PHAK | It begins with the cumulus stage, in which lifting action of the air begins
+> PHAK | the thunderstorm reaches the mature stage, which is the most violent time period of the thunderstorm’s life cycle
+> PHAK | the storm enters the dissipating stage
+? During the life cycle of a thunderstorm, which stage is the most violent?
+= Mature
+- Cumulus
+- Dissipating
+- Anvil
+* PA.I.C.K3h | Thunderstorm avoidance
+Avoid by at least 20 miles any thunderstorm identified as severe or giving an intense radar echo. Do not try to fly under a thunderstorm, even if you can see through to the other side.
+> AIM 7-1-27 | Do avoid by at least 20 miles any thunderstorm identified as severe or giving an intense radar echo
+> AIM 7-1-27 | Don’t attempt to fly under a thunderstorm even if you can see through to the other side
+? A severe thunderstorm, or one giving an intense radar echo, should be avoided by at least
+= 20 miles
+- 5 miles
+- 10 miles
+- 15 miles
+* PA.I.C.K3h | Microbursts
+A microburst is typically less than 1 mile in diameter as it descends and seldom lasts longer than 15 minutes from ground impact to dissipation. Downdrafts can be as strong as 6,000 feet per minute.
+> AIM 7-1-24 | The microburst downdraft is typically less than 1 mile in diameter
+> AIM 7-1-24 | The downdrafts can be as strong as 6,000 feet per minute
+> AIM 7-1-24 | An individual microburst will seldom last longer than 15 minutes from the time it strikes the ground until dissipation
+? An individual microburst seldom lasts longer than how long after it strikes the ground?
+= 15 minutes
+- 2 minutes
+- 45 minutes
+- 1 hour
+? Downdrafts in a microburst may be as strong as
+= 6,000 feet per minute
+- 1,500 feet per minute
+- 3,000 feet per minute
+- 9,000 feet per minute
+* PA.I.C.K3b | Wind shear
+Wind shear is a sudden, drastic change in wind speed and/or direction over a very small area. It can occur at any altitude. Low-level wind shear is commonly associated with frontal passage, thunderstorms, temperature inversions and strong upper level winds.
+> PHAK | Wind shear is a sudden, drastic change in wind speed and/or direction over a very small area
+> PHAK | While wind shear can occur at any altitude
+> PHAK | Low-level wind shear is commonly associated with passing frontal systems, thunderstorms, temperature inversions, and strong upper level winds (greater than 25 knots)
+? Where does wind shear occur?
+= At any altitude
+- Only below 2,000 feet AGL
+- Only inside thunderstorms
+- Only at the tropopause
+* PA.I.C.K3g | Mountain wave
+Wind flowing over mountains runs smoothly up the windward side. On the leeward side, air follows the contour of the terrain down and is increasingly turbulent.
+> PHAK | the air follows the contour of the terrain and is increasingly turbulent
+> PHAK | the wind flows smoothly up the windward side of the mountain
+? As wind flows over a mountain, where is the air increasingly turbulent?
+= On the leeward side
+- On the windward side
+- Directly above the summit only
+- Equally on all sides
+* PA.I.C.K3i | Freezing rain
+Freezing rain occurs when the surface temperature is below freezing: the rain freezes on contact with the cooler surface.
+> PHAK | Freezing rain and freezing drizzle occur when the temperature of the surface is below freezing; the rain freezes on contact with the cooler surface
+? Freezing rain occurs when rain
+= freezes on contact with a surface that is below freezing
+- turns to snow before reaching the ground
+- melts as it passes through a warm surface layer
+- evaporates before reaching the ground
+
+## wxservices | Weather services | METAR, TAF, advisories, briefings
+* PA.I.C.K2a | METAR: what it is
+A METAR is an observation of current surface weather. The routine METAR is transmitted on a regular time interval. A SPECI is a special report that can be issued at any time between routine reports.
+> PHAK | A METAR is an observation of current surface weather reported in a standard international format
+> PHAK | A special METAR (SPECI) can be issued at any time between routine METAR reports
+> PHAK | the routine METAR report that is transmitted on a regular time interval
+? A METAR is
+= an observation of current surface weather
+- a forecast for the next 24 hours
+- a pilot report of conditions aloft
+- a forecast of winds aloft
+* PA.I.C.K2a | METAR: wind
+Wind is five digits: the first three are the true direction it blows from, the last two the speed in knots. G marks gusts.
+> PHAK | The first three digits indicate the direction the true wind is blowing from in tens of degrees
+> PHAK | the last two digits indicate the speed of the wind in knots
+> PHAK | If the winds are gusting, the letter “G” follows the wind speed (G26KT)
+? In a METAR, "14021G26KT" means the wind is
+= from 140 degrees true at 21 knots, gusting to 26 knots
+! Read the group in order: 140 (direction), 21 (speed in knots), G26 (gusts).
+- from 140 degrees magnetic at 21 knots, gusting to 26 knots
+- toward 140 degrees true at 21 knots, gusting to 26 knots
+- from 210 degrees true at 14 knots, gusting to 26 knots
+* PA.I.C.K2a | METAR: sky, temperature, altimeter
+Cloud heights are three digits in hundreds of feet AGL. Temperature and dew point are in Celsius. The altimeter setting is a four-digit group in inches of mercury (A2970).
+> PHAK | The heights of the cloud bases are reported with a three-digit number in hundreds of feet AGL
+> PHAK | the air temperature and dew point are always given in degrees Celsius
+> PHAK | reported as inches of mercury ("Hg) in a four-digit number group (A2970)
+> PHAK | (BKN008 OVC012CB, VV003)
+> PHAK | Ceiling is broken at 800 feet, overcast at 1,200 feet with cumulonimbus clouds
+? A METAR sky condition of "BKN008 OVC012CB" reports a ceiling of
+= 800 feet AGL
+! The ceiling is the lowest broken or overcast layer: BKN008 is broken at 008 hundreds of feet, or 800 feet.
+- 80 feet AGL
+- 1,200 feet AGL
+- 8,000 feet MSL
+? In a METAR, "A2970" means
+= the altimeter setting is 29.70 inches of mercury
+! A is the altimeter group; the four digits 2970 are 29.70 inches of mercury.
+- the density altitude is 2,970 feet
+- the report was issued at 2970 hours
+- the ceiling is 2,970 feet
+* PA.I.C.K2a | Sky cover amounts
+Few is 1/8 to 2/8, scattered 3/8 to 4/8, broken 5/8 to 7/8, overcast 8/8.
+> PHAK | Less than 1∕8 (Clear) 1∕8–2∕8 (Few) ³∕8–4∕8 (Scattered) 5∕8–7∕8 (Broken) 8∕8 or (Overcast)
+? A cloud layer covering five-eighths to seven-eighths of the sky is reported as
+= broken
+- few
+- scattered
+- overcast
+* PA.I.C.K2a | Pilot reports
+ATC facilities are required to solicit PIREPs when ceilings are below 5,000 feet or visibility is at or below five miles.
+> PHAK | If the ceiling is below 5,000 feet, or visibility is at or below five miles, ATC facilities are required to solicit PIREPs from pilots in the area
+? ATC facilities are required to solicit PIREPs when the ceiling is below
+= 5,000 feet
+- 1,000 feet
+- 3,000 feet
+- 10,000 feet
+* PA.I.C.K2c | TAF basics
+A TAF covers a five statute mile radius around an airport, is valid for 24 or 30 hours, and is updated four times a day.
+> PHAK | A TAF is a report established for the five statute mile radius around an airport
+> PHAK | Each TAF is valid for a 24 or 30-hour time period and is updated four times a day at 0000Z, 0600Z, 1200Z, and 1800Z
+? A terminal aerodrome forecast (TAF) covers what area around an airport?
+= A five statute mile radius
+- A 10 nautical mile radius
+- A 25 nautical mile radius
+- A 50 statute mile radius
+? How often is a TAF routinely updated?
+= Four times a day
+- Every hour
+- Twice a day
+- Once a day
+* PA.I.C.K2g | AIRMETs
+AIRMET Sierra covers IFR and mountain obscuration. Tango covers turbulence, strong surface winds and low-level wind shear. Zulu covers icing and freezing levels.
+> PHAK | Sierra is the AIRMET code used to denote IFR and mountain obscuration; Tango is used to denote turbulence, strong surface winds, and low-level wind shear; and Zulu is used to denote icing and freezing levels
+? Which AIRMET covers IFR conditions and mountain obscuration?
+= Sierra
+- Tango
+- Zulu
+- Whiskey
+? Which AIRMET covers icing and freezing levels?
+= Zulu
+- Sierra
+- Tango
+- Alpha
+* PA.I.C.K2g | SIGMETs and convective SIGMETs
+A SIGMET concerns non-convective weather potentially hazardous to all aircraft. A convective SIGMET is issued for severe thunderstorms with surface winds greater than 50 knots, hail at the surface of 3/4 inch or greater, or tornadoes, among others.
+> PHAK | concerning non-convective weather that is potentially hazardous to all aircraft
+> PHAK | severe thunderstorms with surface winds greater than 50 knots, hail at the surface greater than or equal to ¾ inch in diameter, or tornadoes
+? SIGMETs are issued as a warning of weather conditions potentially hazardous to
+= all aircraft
+- light aircraft only
+- heavy aircraft only
+- aircraft on IFR flight plans only
+* PA.I.C.K2e | Winds aloft forecast (FB)
+No winds are forecast within 1,500 feet of station elevation. When the forecast wind speed is calm or less than 5 knots, the group is coded 9900, which means light and variable.
+> PHAK | No winds are forecast when a given level is within 1,500 feet of the station elevation
+> PHAK | When the forecast wind speed is calm, or less than 5 knots, the data group is coded “9900,” which means light and variable
+? In a winds and temperatures aloft forecast, "9900" means
+= winds light and variable
+- winds from 990 degrees at 0 knots
+- winds of 99 knots
+- the forecast is missing
+* PA.I.C.K1 | Types of briefing
+Flight Service offers standard, abbreviated and outlook briefings. Request a standard briefing when you have not received a previous one, an abbreviated to supplement or update, and an outlook when departure is six or more hours away.
+> AIM 7-1-5 | You should request a Standard Briefing any time you are planning a flight and you have not received a previous briefing
+> AIM 7-1-5 | Request an Abbreviated Briefing when you need information to supplement mass disseminated data, update a previous briefing
+> AIM 7-1-5 | You should request an Outlook Briefing whenever your proposed time of departure is six or more hours from the time of the briefing
+? What type of briefing should you request when your departure is six or more hours away?
+= Outlook
+- Standard
+- Abbreviated
+- Inflight
+? Which briefing should you request if you have received no previous weather information?
+= Standard
+- Abbreviated
+- Outlook
+- Supplemental
+* PA.I.C.K4 | Datalink radar is not real time
+Data link weather is near real time, not instantaneous. The radar image can be up to 5 minutes old. Do not use datalinked NEXRAD as your sole means of picking a path through a thunderstorm area.
+> PHAK | It is important to realize that the radar image is not real time and can be up to 5 minutes old
+> AIM 7-1-27 | Don’t use data-linked weather next generation weather radar (NEXRAD) mosaic imagery as the sole means for negotiating a path through a thunderstorm area (tactical maneuvering)
+? How should a pilot use a datalinked NEXRAD radar image in flight?
+= Not as the sole means of negotiating a path through a thunderstorm area
+- To thread between individual thunderstorm cells
+- As a real-time replacement for visual avoidance
+- Only when the display shows no echoes

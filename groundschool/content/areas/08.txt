@@ -1,0 +1,551 @@
+## airworthiness
+* PA.I.B.K1a | ARROW
+@ pilots | Papers to have in the airplane | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+Check that these are on board before you fly. One of them is only for flights outside the United States or airplanes over 12,500 pounds.
+> AFH | The pilot needs to determine that the following documents are, as appropriate, on board, attached, or affixed to the airplane
++ A | Airworthiness certificate | AFH | Current Airworthiness Certificate
++ R | Registration certificate | AFH | Current Registration Certificate
++ R | Radio station license, for flights outside the United States | AFH | Radio station license for flights outside the United States or airplanes greater than 12,500 pounds
++ O | Operating limitations: flight manual, placards, instrument markings | AFH | Operating limitations, which may be in the form of an FAA-approved AFM/POH, placards, instrument markings, or any combination thereof
++ W | Weight and balance data | AFH | Current weight and balance data
+? Where can a pilot find an airplane's operating limitations?
+= In the approved flight manual, placards and instrument markings
+- On the registration certificate
+- In the Chart Supplement
+- In the last annual inspection entry
+> AFH | Operating limitations, which may be in the form of an FAA-approved AFM/POH, placards, instrument markings, or any combination thereof
+* PA.I.B.K3 | A TOMATO FLAMES
+@ pilots | Equipment for VFR by day | Pilot Institute, A-TOMATO-FLAMES | https://pilotinstitute.com/a-tomato-flames/
+What a powered aircraft with a standard airworthiness certificate must have, in working order. The word leaves out shoulder harnesses (small airplanes made after July 18, 1978) and, for hire over water beyond gliding distance of shore, flotation gear and a pyrotechnic signaling device.
+> 91.205 | unless that aircraft contains the instruments and equipment specified in those paragraphs (or FAA-approved equivalents) for that type of operation, and those instruments and items of equipment are in operable condition
++ A | Airspeed indicator | 91.205 | (1) Airspeed indicator.
++ T | Tachometer for each engine | 91.205 | (4) Tachometer for each engine.
++ O | Oil pressure gauge for each engine that uses a pressure system | 91.205 | (5) Oil pressure gauge for each engine using pressure system.
++ M | Manifold pressure gauge for each altitude engine | 91.205 | (8) Manifold pressure gauge for each altitude engine.
++ A | Altimeter | 91.205 | (2) Altimeter.
++ T | Temperature gauge for each liquid-cooled engine | 91.205 | (6) Temperature gauge for each liquid-cooled engine.
++ O | Oil temperature gauge for each air-cooled engine | 91.205 | (7) Oil temperature gauge for each air-cooled engine.
++ F | Fuel gauge for each tank | 91.205 | (9) Fuel gauge indicating the quantity of fuel in each tank.
++ L | Landing gear position indicator, if the gear retracts | 91.205 | (10) Landing gear position indicator, if the aircraft has a retractable landing gear.
++ A | Anticollision lights, on small airplanes certificated after March 11, 1996 | 91.205 | (11) For small civil airplanes certificated after March 11, 1996, in accordance with part 23 of this chapter, an approved aviation red or aviation white anticollision light system.
++ M | Magnetic direction indicator (the compass) | 91.205 | (3) Magnetic direction indicator.
++ E | Emergency locator transmitter, if 91.207 requires one | 91.205 | (15) An emergency locator transmitter, if required by § 91.207.
++ S | Safety belts | 91.205 | (13) An approved safety belt with an approved metal-to-metal latching device, or other approved restraint system for each occupant 2 years of age or older.
+> 91.205 | (14) For small civil airplanes manufactured after July 18, 1978, an approved shoulder harness or restraint system for each front seat.
+> 91.205 | (12) If the aircraft is operated for hire over water and beyond power-off gliding distance from shore, approved flotation gear readily available to each occupant and, unless the aircraft is operating under part 121 of this subchapter, at least one pyrotechnic signaling device.
+? For VFR flight by day, a landing gear position indicator is required
+= if the aircraft has retractable landing gear
+- in every aircraft
+- only if passengers are carried for hire
+- only if the aircraft was made after July 18, 1978
+> 91.205 | (10) Landing gear position indicator, if the aircraft has a retractable landing gear.
+* PA.XI.A.K3 | FLAPS for night VFR
+@ pilots | What night VFR adds to the day list | Pilot Institute, A-TOMATO-FLAMES | https://pilotinstitute.com/a-tomato-flames/
+You need everything on the day list, plus these. One of them is only for aircraft operated for hire.
++ F | Fuses: one spare set, or three of each kind | 91.205 | (6) One spare set of fuses, or three spare fuses of each kind required, that are accessible to the pilot in flight.
++ L | Landing light, if operated for hire | 91.205 | (4) If the aircraft is operated for hire, one electric landing light.
++ A | Anticollision light system | 91.205 | (3) An approved aviation red or aviation white anticollision light system on all U.S.-registered civil aircraft.
++ P | Position lights | 91.205 | For VFR flight at night, the following instruments and equipment are required: (1) Instruments and equipment specified in paragraph (b) of this section. (2) Approved position lights.
++ S | Source of electrical energy | 91.205 | (5) An adequate source of electrical energy for all installed electrical and radio equipment.
+? Which of these is required for VFR flight at night, but not by day?
+= Approved position lights
+- A fuel gauge for each tank
+- A magnetic direction indicator
+- A tachometer for each engine
+> 91.205 | For VFR flight at night, the following instruments and equipment are required: (1) Instruments and equipment specified in paragraph (b) of this section. (2) Approved position lights.
+* PA.I.B.K1b | AV1ATE
+@ pilots | Inspections that must be up to date | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+Two of these are only for IFR. One is only for carrying people for hire, or for giving flight instruction for hire in an aircraft the instructor provides.
++ A | Annual inspection: 12 calendar months | 91.409 | within the preceding 12 calendar months, it has had— (1) An annual inspection
++ V | VOR check: 30 days, for IFR | 91.171 | No person may operate a civil aircraft under IFR using the VOR system of radio navigation unless the VOR equipment of that aircraft— (1) Is maintained, checked, and inspected under an approved procedure; or (2) Has been operationally checked within the preceding 30 days
++ 1 | 100-hour inspection, for hire | 91.409 | no person may operate an aircraft carrying any person (other than a crewmember) for hire, and no person may give flight instruction for hire in an aircraft which that person provides, unless within the preceding 100 hours of time in service the aircraft has received an annual or 100-hour inspection
++ A | Altimeter and static system: 24 calendar months, for IFR | 91.411 | No person may operate an airplane, or helicopter, in controlled airspace under IFR unless— (1) Within the preceding 24 calendar months, each static pressure system, each altimeter instrument, and each automatic pressure altitude reporting system has been tested and inspected
++ T | Transponder: 24 calendar months | 91.413 | within the preceding 24 calendar months, the ATC transponder has been tested and inspected
++ E | Emergency locator transmitter: 12 calendar months | 91.207 | must be inspected within 12 calendar months after the last inspection
+? The altimeter and static system test every 24 calendar months is required to fly an airplane
+= under IFR in controlled airspace
+- under VFR at any altitude
+- at night
+- with passengers
+> 91.411 | No person may operate an airplane, or helicopter, in controlled airspace under IFR unless— (1) Within the preceding 24 calendar months, each static pressure system, each altimeter instrument, and each automatic pressure altitude reporting system has been tested and inspected
+
+## rules
+* PA.I.D.K1 | NWKRAFT
+@ pilots | What to know before a flight | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+The pilot in command must become familiar with all available information before a flight. Some of these apply to any flight, the others to flights under IFR or away from an airport.
+> 91.103 | Each pilot in command shall, before beginning a flight, become familiar with all available information concerning that flight.
++ N | NOTAMs | AIM 5-1-3 | directs pilots to become familiar with all available information concerning a planned flight prior to departure, including NOTAMs
++ W | Weather reports and forecasts | 91.103 | For a flight under IFR or a flight not in the vicinity of an airport, weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known traffic delays of which the pilot in command has been advised by ATC
++ K | Known traffic delays | 91.103 | For a flight under IFR or a flight not in the vicinity of an airport, weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known traffic delays of which the pilot in command has been advised by ATC
++ R | Runway lengths at the airports you will use | 91.103 | For any flight, runway lengths at airports of intended use, and the following takeoff and landing distance information
++ A | Alternatives, if you cannot complete the flight | 91.103 | For a flight under IFR or a flight not in the vicinity of an airport, weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known traffic delays of which the pilot in command has been advised by ATC
++ F | Fuel requirements | 91.103 | For a flight under IFR or a flight not in the vicinity of an airport, weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known traffic delays of which the pilot in command has been advised by ATC
++ T | Takeoff and landing distances | 91.103 | For any flight, runway lengths at airports of intended use, and the following takeoff and landing distance information
+? Which information does 14 CFR 91.103 require for any flight, even one that stays near the airport?
+= Runway lengths and takeoff and landing distances
+- Weather reports and forecasts
+- Fuel requirements
+- Known traffic delays
+> 91.103 | For any flight, runway lengths at airports of intended use, and the following takeoff and landing distance information
+* PA.II.B.K1 | SAFETY briefing
+@ faa | What to tell your passengers
+The Pilot's Handbook gives this list for briefing passengers. The last one is a question.
+> PHAK | Brief passengers using the SAFETY list
++ S | Seat belts, shoulder harnesses, seat position | PHAK | Seat belts fastened for taxi, takeoff, landing Shoulder harness fastened for takeoff, landing Seat position adjusted and locked in place
++ A | Air vents, environmental controls, what to do about discomfort | PHAK | Air vents (location and operation) All environmental controls (discussed) Action in case of any passenger discomfort
++ F | Fire extinguisher: where it is and how it works | PHAK | Fire extinguisher (location and operation)
++ E | Exit doors, evacuation plan, survival kit | PHAK | Exit doors (how to secure; how to open) Emergency evacuation plan Emergency/survival kit (location and contents)
++ T | Traffic to spot, and when not to talk | PHAK | Traffic (scanning, spotting, notifying pilot) Talking, (“sterile flight deck” expectations)
++ Y | Your questions? | PHAK | Your questions? (Speak up!)
+? In the SAFETY briefing, what are passengers asked to do about other traffic?
+= Scan for it, spot it and tell the pilot
+- Report it on the radio
+- Leave it to air traffic control
+- Mention it only after landing
+> PHAK | Traffic (scanning, spotting, notifying pilot) Talking, (“sterile flight deck” expectations)
+* PA.I.D.K2 | NEODD SWEVEN
+@ pilots | VFR cruising altitudes | Infinite Flight community, cruising altitudes | https://community.infiniteflight.com/t/cruising-altitudes/446448
+For level cruise more than 3,000 feet above the surface and below 18,000 feet MSL. Go by the magnetic course.
+> 91.159 | each person operating an aircraft under VFR in level cruising flight more than 3,000 feet above the surface shall maintain the appropriate altitude or flight level prescribed below
+> 91.159 | When operating below 18,000 feet MSL and
++ NE ODD | Course 0 to 179 degrees: odd thousands plus 500 feet | 91.159 | On a magnetic course of zero degrees through 179 degrees, any odd thousand foot MSL altitude + 500 feet (such as 3,500, 5,500, or 7,500)
++ SW EVEN | Course 180 to 359 degrees: even thousands plus 500 feet | 91.159 | On a magnetic course of 180 degrees through 359 degrees, any even thousand foot MSL altitude + 500 feet (such as 4,500, 6,500, or 8,500)
+? You are cruising VFR on a magnetic course of 270 degrees, more than 3,000 feet above the surface. Which altitude is correct?
+= 8,500 feet MSL
+! 180 through 359 degrees: even thousands plus 500 feet.
+- 7,500 feet MSL
+- 8,000 feet MSL
+- 9,500 feet MSL
+> 91.159 | On a magnetic course of 180 degrees through 359 degrees, any even thousand foot MSL altitude + 500 feet (such as 4,500, 6,500, or 8,500)
+* PA.III.B.K3 | BGAAR
+@ pilots | Right-of-way between categories | CFI Notebook, right-of-way rules | https://www.cfinotebook.net/notebook/rules-and-regulations/right-of-way
+When different categories converge, the one higher on this list has the right-of-way. The rule does not rank the last two against each other. It puts an aircraft in distress ahead of all of them, and one towing or refueling ahead of every other powered aircraft.
+> 91.113 | An aircraft in distress has the right-of-way over all other air traffic.
++ B | Balloon: ahead of every other category | 91.113 | (1) A balloon has the right-of-way over any other category of aircraft;
++ G | Glider: ahead of powered aircraft | 91.113 | (2) A glider has the right-of-way over powered aircraft.
++ A | Airship: ahead of other powered aircraft | 91.113 | (3) An airship has the right-of-way over all other powered aircraft, except for an aircraft towing or refueling other aircraft.
++ A | Airplane | 1.1 | Airplane means an engine-driven fixed-wing aircraft heavier than air
++ R | Rotorcraft | 1.1 | Rotorcraft means a heavier-than-air aircraft that depends principally for its support in flight on the lift generated by one or more rotors.
+> 91.113 | (4) An aircraft towing or refueling other aircraft has the right-of-way over all other powered aircraft.
+? A glider and an airplane are converging at the same altitude. Which has the right-of-way?
+= The glider
+- The airplane
+- The one on the other's right
+- The one that is lower
+> 91.113 | (2) A glider has the right-of-way over powered aircraft.
+
+## airspace
+* PA.I.E.K1 | Airspace, letter by letter
+@ pilots | One word for each class | Brainscape, airspace flashcards | https://www.brainscape.com/flashcards/airspace-8550167/packs/14410705
+Each word starts with the letter of its class. Even the last one still has weather minimums.
++ A | Altitude: 18,000 feet MSL up to FL 600 | AIM 3-2-2 | Generally, that airspace from 18,000 feet MSL up to and including FL 600
++ B | Big: around the busiest airports | AIM 3-2-3 | Generally, that airspace from the surface to 10,000 feet MSL surrounding the nation’s busiest airports in terms of IFR operations or passenger enplanements
++ C | Crowded: airports with a tower and radar approach control | AIM 3-2-4 | surrounding those airports that have an operational control tower, are serviced by a radar approach control, and that have a certain number of IFR operations or passenger enplanements
++ D | Dialogue: two-way radio contact before you enter | AIM 3-2-5 | Two-way radio communication must be established with the ATC facility providing ATC services prior to entry
++ E | Elsewhere: controlled airspace that is not A, B, C or D | PHAK | Airspace that is not Class A, Class B, Class C, or Class D, and is controlled airspace.
++ G | Go for it: uncontrolled | AIM 3-3-1 | Class G airspace (uncontrolled) is that portion of airspace that has not been designated as Class A, Class B, Class C, Class D, or Class E airspace.
+> 91.155 | Class G: 1,200 feet or less above the surface (regardless of MSL altitude) For aircraft other than helicopters: Day, except as provided in § 91.155(b) 1 statute mile Clear of clouds.
+? Which class of airspace is uncontrolled?
+= Class G
+- Class E
+- Class D
+- Class C
+> AIM 3-3-1 | Class G airspace (uncontrolled) is that portion of airspace that has not been designated as Class A, Class B, Class C, Class D, or Class E airspace.
+* PA.I.E.K1 | 3-152
+@ pilots | VFR weather minimums below 10,000 feet | Fly Away Simulation, VFR weather minimums | https://flyawaysimulation.com/ask/answers/vfr-weather-minimums-cloud-clearance-chart/
+For Class C, Class D, and Class E below 10,000 feet MSL. Class G below 10,000 feet uses the same numbers at night, with an exception close in the traffic pattern.
+> 91.155 | Class C 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal. Class D 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
++ 3 | 3 statute miles visibility | 91.155 | Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
++ 1 | 1,000 feet above clouds | 91.155 | Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
++ 5 | 500 feet below clouds | 91.155 | Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
++ 2 | 2,000 feet horizontally from clouds | 91.155 | Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
+> 91.155 | Night, except as provided in § 91.155(b) 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
+? Flying VFR above a cloud layer in Class E airspace at 6,000 feet MSL, how far above the clouds must you stay?
+= 1,000 feet
+- 500 feet
+- 2,000 feet
+- 1 statute mile
+> 91.155 | Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal.
+* PA.I.E.K1 | 5-111
+@ pilots | VFR weather minimums at 10,000 feet and above | Fly Away Simulation, VFR weather minimums | https://flyawaysimulation.com/ask/answers/vfr-weather-minimums-cloud-clearance-chart/
+For Class E at or above 10,000 feet MSL. Class G uses the same numbers up there once you are more than 1,200 feet above the surface.
++ 5 | 5 statute miles visibility | 91.155 | At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal.
++ 1 | 1,000 feet above clouds | 91.155 | At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal.
++ 1 | 1,000 feet below clouds | 91.155 | At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal.
++ 1 | 1 statute mile horizontally from clouds | 91.155 | At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal.
+> 91.155 | More than 1,200 feet above the surface and at or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal.
+? Cruising VFR at 12,500 feet MSL in Class E airspace, how far horizontally must you stay from clouds?
+= 1 statute mile
+- 1,000 feet
+- 2,000 feet
+- 5 statute miles
+> 91.155 | At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal.
+* PA.I.E.K3 | MCPRAWN
+@ pilots | Kinds of special use airspace | CFI Notebook, special use airspace | https://www.cfinotebook.net/notebook/national-airspace-system/special-use-airspace
+Special use airspace is where an activity must be confined because of its nature, or where aircraft that are not part of it are limited.
+> AIM 3-4-1 | Special use airspace (SUA) consists of that airspace wherein activities must be confined because of their nature, or wherein limitations are imposed upon aircraft operations that are not a part of those activities, or both.
++ M | Military operations area: military training, kept apart from IFR traffic | AIM 3-4-5 | MOAs consist of airspace of defined vertical and lateral limits established for the purpose of separating certain military training activities from IFR traffic.
++ C | Controlled firing area: activity stops when an aircraft approaches | AIM 3-4-7 | its activities are suspended immediately when spotter aircraft, radar, or ground lookout positions indicate an aircraft might be approaching the area
++ P | Prohibited area: no flight | AIM 3-4-2 | Prohibited areas contain airspace of defined dimensions identified by an area on the surface of the earth within which the flight of aircraft is prohibited.
++ R | Restricted area: flight is subject to restrictions | AIM 3-4-3 | within which the flight of aircraft, while not wholly prohibited, is subject to restrictions
++ A | Alert area: a lot of pilot training, or unusual flying | AIM 3-4-6 | Alert areas are depicted on aeronautical charts to inform nonparticipating pilots of areas that may contain a high volume of pilot training or an unusual type of aerial activity.
++ W | Warning area: possible hazards, from 3 nautical miles off the coast outward | AIM 3-4-4 | A warning area is airspace of defined dimensions, extending from three nautical miles outward from the coast of the U.S., that contains activity that may be hazardous to nonparticipating aircraft.
++ N | National security area: you are asked to avoid it | AIM 3-4-8 | Pilots are requested to voluntarily avoid flying through the depicted NSA.
+? Which kind of special use airspace is not shown on aeronautical charts?
+= A controlled firing area
+- An alert area
+- A warning area
+- A prohibited area
+> AIM 3-4-1 | SUA areas are depicted on aeronautical charts, except for controlled firing areas (CFA), temporary military operations areas (MOA), and temporary restricted areas.
+
+## airports
+* PA.II.D.K3 | Red over white
+@ pilots | Reading a two-bar VASI | Wikipedia, visual approach slope indicator | https://en.wikipedia.org/wiki/Visual_approach_slope_indicator
+"Red over white, you're alright." Each light is white in the upper part of its beam and red in the lower part, so the colors tell you how high you are.
+> AIM 2-1-2 | Each light unit projects a beam of light having a white segment in the upper part of the beam and red segment in the lower part of the beam.
++ WHITE OVER WHITE | "High as a kite": above the glidepath | PHAK | a white segment in the upper part of the beam and a red segment in the lower part of the beam. The lights are arranged so the pilot sees the combination of lights shown in Figure 14-29 to indicate below, on, or above the glidepath.
++ RED OVER WHITE | "Alright": on the glidepath | PHAK | A pilot on the correct glideslope will see red lights over white lights.
++ RED OVER RED | "Dead": below the glidepath | PHAK | a white segment in the upper part of the beam and a red segment in the lower part of the beam. The lights are arranged so the pilot sees the combination of lights shown in Figure 14-29 to indicate below, on, or above the glidepath.
+? On approach, both bars of a two-bar VASI look white. The airplane is
+= above the glidepath
+- on the glidepath
+- below the glidepath
+- left of the runway centerline
+> PHAK | a white segment in the upper part of the beam and a red segment in the lower part of the beam. The lights are arranged so the pilot sees the combination of lights shown in Figure 14-29 to indicate below, on, or above the glidepath.
+* PA.II.D.K3 | Black square, you're there
+@ pilots | Airport signs by color | AOPA Flight Training, August 2021 | https://www.aopa.org/news-and-media/all-news/2021/august/flight-training-magazine/airport-signage
+The background color tells you what kind of sign it is.
++ BLACK | Location: the taxiway or runway you are on | AIM 2-3-9 | This sign has a black background with a yellow inscription and yellow border, as shown in FIG 2-3-30. The inscription is the designation of the taxiway on which the aircraft is located.
+> AIM 2-3-9 | Location signs are used to identify either a taxiway or runway on which the aircraft is located.
++ YELLOW | Direction: taxiways you can turn onto, with arrows | AIM 2-3-10 | Direction signs have a yellow background with a black inscription. The inscription identifies the designation(s) of the intersecting taxiway(s) leading out of the intersection that a pilot would normally be expected to turn onto or hold short of. Each designation is accompanied by an arrow indicating the direction of the turn.
++ RED | Mandatory: a runway entrance, or an area you may not enter | AIM 2-3-8 | These signs have a red background with a white inscription and are used to denote: 1. An entrance to a runway or critical area; and 2. Areas where an aircraft is prohibited from entering.
+? A yellow sign with a black "C" and an arrow shows
+= which way to turn for taxiway Charlie
+- that you are on taxiway Charlie
+- an entrance to a runway
+- an area where aircraft may not enter
+> AIM 2-3-10 | Direction signs have a yellow background with a black inscription. The inscription identifies the designation(s) of the intersecting taxiway(s) leading out of the intersection that a pilot would normally be expected to turn onto or hold short of. Each designation is accompanied by an arrow indicating the direction of the turn.
+
+## communications
+* PA.III.A.K2 | The 4 Ws
+@ pilots | Your first radio call | AOPA Flight Training, July 2007 | https://www.aopa.org/news-and-media/all-news/2007/july/flight-training-magazine/talk-radio
+Say them in this order the first time you call a facility.
++ W | Who you are calling: the name of the facility | AIM 4-2-3 | (a) Name of the facility being called;
++ W | Who you are: your full aircraft identification | AIM 4-2-3 | (b) Your full aircraft identification as filed in the flight plan
++ W | Where you are: your position, if you are on the airport surface | AIM 4-2-3 | (c) When operating on an airport surface, state your position.
++ W | What you want: your request, if it is short | AIM 4-2-3 | (d) The type of message to follow or your request if it is short;
+> AIM 4-2-3 | “Columbia Ground, Cessna Three One Six Zero Foxtrot, south ramp, I-F-R Memphis.”
+? What comes first in your initial radio call to a facility?
+= The name of the facility
+- Your full aircraft identification
+- Your position
+- Your request
+> AIM 4-2-3 | Use the following format: (a) Name of the facility being called; (b) Your full aircraft identification as filed in the flight plan
+* PA.III.A.K4 | Hi Jack, I can't talk
+@ pilots | Emergency transponder codes | Pilot Institute, squawk codes | https://pilotinstitute.com/squawk-codes-list/
+"Hi Jack, I can't talk; there's an emergency." Each part of the sentence is one code, in rising order.
++ 7500 | "Hi Jack": hijacking | AIM 4-1-20 | Only nondiscrete Code 7500 will be decoded as the hijack code
++ 7600 | "I can't talk": radio failure | AIM 6-4-2 | If an aircraft with a coded radar beacon transponder experiences a loss of two-way radio capability, the pilot should adjust the transponder to reply on Mode A/3, Code 7600.
++ 7700 | "There's an emergency" | AIM 6-3-2 | If unable to immediately establish communications with an air traffic facility/agency, squawk Mode A/3, Code 7700/Emergency and Mode C.
+? When changing transponder codes, which ones should a pilot avoid selecting by accident?
+= 7500, 7600 and 7700
+- 0400, 1200 and 2200
+- 1200, 2700 and 7200
+- 2200, 2700 and 7200
+> AIM 4-1-20 | When making routine code changes, pilots should avoid inadvertent selection of Codes 7500, 7600 or 7700 thereby causing momentary false alarms at automated ground facilities.
+
+## navigation
+* PA.VI.A.K5a | East is least
+@ faa | Which way to apply variation
+Use it to turn a true course into a magnetic course. The other half of the phrase is "west is best".
+> PHAK | One method for remembering whether to add or subtract variation is the phrase “east is least (subtract) and west is best (add).”
++ EAST | Least: subtract the variation | PHAK | if variation is west, add; if east, subtract.
++ WEST | Best: add the variation | PHAK | if variation is west, add; if east, subtract.
+? Where variation is 14 degrees east, a true course of 180 degrees is a magnetic course of
+= 166 degrees
+- 194 degrees
+- 180 degrees
+- 174 degrees
+> PHAK | the variation is 14° east. To fly a true course of 180° there, the pilot would have to subtract the variation and fly a magnetic course of 166°.
+* PA.VI.A.K5a | TVMDC
+@ pilots | From true course to compass course | Wikipedia, heading (navigation) | https://en.wikipedia.org/wiki/Heading_(navigation)
+Work down the letters. The two corrections must be applied in this order.
+> PHAK | The corrections for variation and deviation must be applied in the correct sequence as shown below, starting from the true course desired.
++ T | True course | PHAK | True Course (180°) ± Variation (+10°) = Magnetic Course (190°)
++ V | Variation: add or subtract it | PHAK | True Course (180°) ± Variation (+10°) = Magnetic Course (190°)
++ M | Magnetic course | PHAK | True Course (180°) ± Variation (+10°) = Magnetic Course (190°)
++ D | Deviation, from the compass correction card | PHAK | Magnetic Course (190°, from step 1) ± Deviation (–2°, from correction card) = Compass Course (188°)
++ C | Compass course: what you steer | PHAK | Magnetic Course (190°, from step 1) ± Deviation (–2°, from correction card) = Compass Course (188°)
+> PHAK | to steer a true course of 180°, the pilot would follow a compass course of 188°
+? The magnetic course is 190 degrees and the correction card shows a deviation of minus 2 degrees. The compass course is
+= 188 degrees
+- 192 degrees
+- 190 degrees
+- 180 degrees
+> PHAK | Magnetic Course (190°, from step 1) ± Deviation (–2°, from correction card) = Compass Course (188°)
+* PA.VI.D.K1 | The 5 Cs
+@ pilots | What to do when you are lost | CFI Notebook, lost aircraft procedures | https://www.cfinotebook.net/notebook/flight-hazards-and-safety/lost-aircraft-procedures
+Do them in whatever order the situation calls for.
+> AIM 6-3-2 | A pilot in any distress or urgency condition should immediately take the following action, not necessarily in the order listed, to obtain assistance
++ C | Climb, for better radio reception and radar coverage | PHAK | the first thing to do is climb, being mindful of traffic and weather conditions. An increase in altitude increases radio and navigation reception range and also increases radar coverage.
++ C | Communicate with any available facility | PHAK | Communicate with any available facility using frequencies shown on the sectional chart.
++ C | Confess that you are lost, and do it early | AIM 6-1-2 | An aircraft is in at least an urgency condition the moment the pilot becomes doubtful about position, fuel endurance, weather, or any other condition that could adversely affect flight safety. This is the time to ask for help, not after the situation has developed into a distress condition.
++ C | Comply with the advice and instructions you get | AIM 6-3-2 | After establishing radio contact, comply with advice and instructions received.
++ C | Conserve fuel | PHAK | Getting lost in flight is a potentially dangerous situation, especially when low on fuel.
+? When should a pilot who is unsure of the airplane's position ask for help?
+= As soon as there is doubt about the position
+- Once fuel is below 30 minutes
+- Only after it has become a distress condition
+- After the planned arrival time has passed
+> AIM 6-1-2 | An aircraft is in at least an urgency condition the moment the pilot becomes doubtful about position, fuel endurance, weather, or any other condition that could adversely affect flight safety. This is the time to ask for help, not after the situation has developed into a distress condition.
+
+## instruments
+* PA.I.F.K1 | ICE T
+@ pilots | From indicated to true airspeed | Airhead, mnemonics for pilots | https://www.airheadatpl.com/blog/12-aviation-mnemonics-for-atpl-students
+Start with what the instrument shows and correct it step by step.
++ I | Indicated: straight from the instrument | PHAK | Indicated airspeed (IAS)—the direct instrument reading obtained from the ASI, uncorrected for variations in atmospheric density, installation error, or instrument error.
++ C | Calibrated: corrected for installation and instrument error | PHAK | Calibrated airspeed (CAS)—IAS corrected for installation error and instrument error.
++ E | Equivalent: corrected for compressible flow too | PHAK | Equivalent airspeed (EAS)—the ASI reading corrected for position (or installation), for instrument error, and for adiabatic compressible flow for the particular altitude.
++ T | True: corrected for altitude and nonstandard temperature | PHAK | True airspeed (TAS)—CAS corrected for altitude and nonstandard temperature.
+? Calibrated airspeed corrected for altitude and nonstandard temperature is
+= true airspeed
+- groundspeed
+- indicated airspeed
+- equivalent airspeed
+> PHAK | True airspeed (TAS)—CAS corrected for altitude and nonstandard temperature.
+* PA.I.G.K1h | Look out below
+@ faa | When you are lower than the altimeter says
+Two sayings from the Pilot's Handbook, for two ways the altimeter can fool you.
++ HIGH TO LOW | Pressure: you fly into lower pressure and do not reset the altimeter | PHAK | “GOING FROM A HIGH TO A LOW, LOOK OUT BELOW.”
+> PHAK | if an aircraft is flown from a high pressure area to a low pressure area without adjusting the altimeter, a constant altitude will be displayed
++ HOT TO COLD | Temperature: you fly into colder air | PHAK | “FROM HOT TO COLD, LOOK OUT BELOW.”
+? You fly into colder air and keep the same indicated altitude. Your true altitude is
+= lower
+- higher
+- unchanged
+- equal to pressure altitude
+> PHAK | When flying into a cooler air mass while maintaining a constant indicated altitude, true altitude is lower.
+* PA.VI.A.K2 | ANDS
+@ faa | Compass error when your speed changes
+It shows up on easterly and westerly headings.
+> PHAK | A mnemonic, or memory jogger, for the effect of acceleration error is the word “ANDS”
+> PHAK | The magnetic dip and the forces of inertia cause magnetic compass errors when accelerating and decelerating on easterly and westerly headings.
++ AN | Accelerate: it shows a turn toward north | PHAK | When accelerating on either an easterly or westerly heading, the error appears as a turn indication toward north.
++ DS | Decelerate: it shows a turn toward south | PHAK | When decelerating on either of these headings, the compass indicates a turn toward south.
+? You slow down on a westerly heading. The magnetic compass shows a turn toward
+= south
+- north
+- east
+- northwest
+> PHAK | When decelerating on either of these headings, the compass indicates a turn toward south.
+* PA.VI.A.K2 | UNOS
+@ pilots | When to stop a turn by compass | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+How far early or late? The handbook's rule of thumb is 15 degrees plus half your latitude.
+> PHAK | One rule of thumb to correct for this leading error is to stop the turn 15 degrees plus half of the latitude
++ UN | Undershoot north: stop the turn before the heading | PHAK | a northerly turn should be stopped prior to arrival at the desired heading
++ OS | Overshoot south: go past the heading, then stop | PHAK | should be allowed to pass the desired heading prior to stopping the turn
+? Using the magnetic compass to turn to a heading of north, you should stop the turn
+= before the compass reaches north
+- after the compass passes north
+- exactly when the compass shows north
+- when the compass stops moving
+> PHAK | a northerly turn should be stopped prior to arrival at the desired heading
+* PA.VI.A.K2 | VD MONA
+@ pilots | Errors of the magnetic compass | CFI Notebook, magnetic compass | https://www.cfinotebook.net/notebook/avionics-and-instruments/magnetic-compass
+The simplest instrument in the panel, and it can be wrong in all these ways.
+> PHAK | The magnetic compass is the simplest instrument in the panel, but it is subject to a number of errors that must be considered.
++ V | Variation: true and magnetic directions differ | PHAK | In aerial navigation, the difference between true and magnetic directions is called variation.
++ D | Deviation: magnetic fields in the aircraft | PHAK | These aircraft magnetic fields create a compass error called deviation.
++ M | Magnetic dip: Earth's field pulls the needle up or down | PHAK | the angle created by the vertical pull of the Earth's magnetic field in relation to the Earth’s surface increases gradually. This angle is known as the dip angle.
++ O | Oscillation: the card swings about | PHAK | Oscillation is a combination of all of the errors previously mentioned and results in fluctuation of the compass card in relation to the actual heading direction of the aircraft.
++ N | Northerly turning error: a false turn indication | PHAK | The result is a false northerly turn indication.
++ A | Acceleration error, on easterly and westerly headings | PHAK | The magnetic dip and the forces of inertia cause magnetic compass errors when accelerating and decelerating on easterly and westerly headings.
+? The compass card is swinging while you set the heading indicator to it. Which reading should you use?
+= The average between the swings
+- The highest one
+- The lowest one
+- The first one
+> PHAK | When setting the gyroscopic heading indicator to agree with the magnetic compass, use the average indication between the swings.
+
+## performance
+* PA.I.F.K2a | High, hot and humid
+@ pilots | When the airplane performs worst | FAA Safety Team pamphlet P-8740-2, Density Altitude | https://www.faasafety.gov/files/gslac/library/documents/2011/Aug/56396/FAA%20P-8740-02%20DensityAltitude%5Bhi-res%5D%20branded.pdf
+All of these raise the density altitude, which means thinner air. Low atmospheric pressure does too.
+> PHAK | High density altitude refers to thin air, while low density altitude refers to dense air.
++ HIGH | High elevation | PHAK | The conditions that result in a high density altitude are high elevations, low atmospheric pressures, high temperatures, high humidity, or some combination of these factors.
++ HOT | High temperature | PHAK | The conditions that result in a high density altitude are high elevations, low atmospheric pressures, high temperatures, high humidity, or some combination of these factors.
++ HUMID | High humidity | PHAK | The conditions that result in a high density altitude are high elevations, low atmospheric pressures, high temperatures, high humidity, or some combination of these factors.
+? Which conditions together result in a high density altitude?
+= High humidity, high temperature, high elevation
+- High pressure, low temperature, low elevation
+- Low humidity, high pressure, low elevation
+- Low temperature, low humidity, low elevation
+> PHAK | The conditions that result in a high density altitude are high elevations, low atmospheric pressures, high temperatures, high humidity, or some combination of these factors.
+
+## aeromedical
+* PA.I.H.K1d | ICEFLAGS
+@ pilots | Illusions that cause spatial disorientation | Pilot Institute, ICEFLAGS | https://pilotinstitute.com/illusions-explained/
+The defense is the same for all of them: look at reliable, fixed points on the ground or at the flight instruments.
+> AIM 8-1-5 | Spatial disorientation from these illusions can be prevented only by visual reference to reliable, fixed points on the ground or to flight instruments.
++ I | Inversion: leveling off abruptly from a climb feels like tumbling backwards | AIM 8-1-5 | An abrupt change from climb to straight and level flight can create the illusion of tumbling backwards.
++ C | Coriolis: a sudden head movement in a long turn feels like rotating on another axis | AIM 8-1-5 | An abrupt head movement in a prolonged constant-rate turn that has ceased stimulating the motion sensing system can create the illusion of rotation or movement in an entirely different axis.
++ E | Elevator: an updraft feels like a climb | AIM 8-1-5 | An abrupt upward vertical acceleration, usually by an updraft, can create the illusion of being in a climb.
++ F | False horizon: sloping clouds or ground lights pass for the horizon | AIM 8-1-5 | Sloping cloud formations, an obscured horizon, a dark scene spread with ground lights and stars, and certain geometric patterns of ground light can create illusions of not being aligned correctly with the actual horizon.
++ L | Leans: abruptly correcting a slow bank feels like banking the other way | AIM 8-1-5 | An abrupt correction of a banked attitude, which has been entered too slowly to stimulate the motion sensing system in the inner ear, can create the illusion of banking in the opposite direction.
++ A | Autokinesis: in the dark, a still light seems to move | AIM 8-1-5 | In the dark, a static light will appear to move about when stared at for many seconds.
++ G | Graveyard spiral: a long turn that loses altitude feels like a wings-level descent | AIM 8-1-5 | An observed loss of altitude during a coordinated constant-rate turn that has ceased stimulating the motion sensing system can create the illusion of being in a descent with the wings level.
++ S | Somatogravic: rapid acceleration feels like nose up | AIM 8-1-5 | A rapid acceleration during takeoff can create the illusion of being in a nose up attitude.
+? An abrupt change from a climb to straight and level flight can create the illusion of
+= tumbling backwards
+- banking in the opposite direction
+- descending with the wings level
+- turning while the wings are level
+> AIM 8-1-5 | An abrupt change from climb to straight and level flight can create the illusion of tumbling backwards.
+
+## adm
+* PA.I.H.K4 | 3P
+@ faa | Risk management at any point in a flight
+A loop you keep repeating for every decision you make.
+> PHAK | The Perceive, Process, Perform (3P) model for ADM offers a simple, practical, and systematic approach that can be used during all phases of flight.
++ P | Perceive the circumstances of the flight | PHAK | Perceive the given set of circumstances for a flight
++ P | Process: evaluate their impact on safety | PHAK | Process by evaluating their impact on flight safety
++ P | Perform: carry out the best course of action | PHAK | Perform by implementing the best course of action
+> PHAK | Use the Perceive, Process, Perform, and Evaluate method as a continuous model for every aeronautical decision that you make.
+? In the 3P model, what does the pilot do in the Process step?
+= Evaluate how the circumstances affect flight safety
+- Implement the best course of action
+- Notice the circumstances of the flight
+- File a flight plan
+> PHAK | Process by evaluating their impact on flight safety
+* PA.I.H.K4 | CARE
+@ faa | Step two of 3P: weigh each hazard
+Take each hazard you noticed and ask why you must care about it. The answers here are the handbook's example: a night flight to a business meeting.
+> PHAK | For each hazard that you perceived in step one, process by using the CARE checklist of: Consequences, Alternatives, Reality, External factors.
+> PHAK | consider “why must I CARE about these circumstances?”
+> PHAK | let's evaluate a night flight to attend a business meeting
++ C | Consequences: leaving after a full workday brings fatigue and pressure | PHAK | Consequences—departing after a full workday creates fatigue and pressure
++ A | Alternatives: delay until morning, reschedule, or drive | PHAK | Alternatives—delay until morning; reschedule meeting; drive
++ R | Reality: fatigue could lead to an accident | PHAK | Reality —dangers and distractions of fatigue could lead to an accident
++ E | External factors: the meeting might influence you | PHAK | External pressures—business meeting at destination might influence me
+? In the CARE checklist, which item covers delaying a trip until morning?
+= Alternatives
+- Consequences
+- Reality
+- External factors
+> PHAK | Alternatives—delay until morning; reschedule meeting; drive
+* PA.I.H.K4 | TEAM
+@ faa | Step three of 3P: deal with each risk
+Once you have weighed a hazard, choose what to do about it.
+> PHAK | Perform risk management by using the TEAM checklist of: Transfer, Eliminate, Accept, Mitigate to deal with each factor.
++ T | Transfer: should someone else make this decision? | PHAK | Transfer—Should this risk decision be transferred to someone else
++ E | Eliminate: is there a way to remove the hazard? | PHAK | Eliminate—Is there a way to eliminate the hazard?
++ A | Accept: do the benefits outweigh the costs? | PHAK | Accept—Do the benefits of accepting risk outweigh the costs?
++ M | Mitigate: what can you do to reduce the risk? | PHAK | Mitigate—What can you do to mitigate the risk?
+? In the Pilot's Handbook example, an inexperienced pilot who flies with another pilot chooses to
+= mitigate the risk
+- accept the risk
+- eliminate the risk
+- ignore the risk
+> PHAK | To manage the risk associated with her inexperience and lack of recent flight time, Gayle can: • Transfer the risk entirely by having another pilot act as PIC. • Eliminate the risk by canceling the trip. • Accept the risk and fly anyway. • Mitigate the risk by flying with another pilot.
+
+## maneuvers
+* PA.II.D.K4 | Climb into, dive away
+@ pilots | Controls for taxiing in wind | Avemco, Mastering Crosswinds | https://quote.avemco.com/information/blogs/Mastering-Crosswinds.aspx
+Climb into the wind, dive away from the wind. In a nosewheel airplane the "climb" is only for the ailerons: keep the elevator neutral in a headwind.
++ CLIMB INTO | Quartering headwind: upwind aileron up | AFH | When taxiing with a quartering headwind, the wing on the upwind side (the side that the wind is coming from) tends to be lifted by the wind unless the aileron control is held in that direction (upwind aileron UP).
++ DIVE AWAY | Quartering tailwind: elevator down, upwind aileron down | AFH | When taxiing with a quartering tailwind, the elevator should be held in the DOWN position, and the upwind aileron, DOWN.
+? Taxiing a nosewheel airplane into a headwind, the elevator control should be held
+= neutral
+- fully aft
+- fully forward
+- toward the upwind side
+> AFH | The elevator control in nosewheel-type airplanes should be held in the neutral position, while in tailwheel-type airplanes, it should be held in the full aft position to hold the tail down
+* PA.II.F.K1a | CIGAR
+@ pilots | Before takeoff | Wikipedia, CIGAR | https://en.wikipedia.org/wiki/CIGAR_(aviation)
+A backup for the airplane's own before-takeoff checklist, not a replacement.
+> AFH | The before-takeoff check is the systematic AFM/POH procedure for checking the engine, controls, systems, instruments, and avionics prior to flight.
++ C | Controls: moved through their entire range | AFH | Flight Controls—checked throughout their entire operating range.
++ I | Instruments: rechecked and set for departure | AFH | Flight Instruments–rechecked and set for the departure.
++ G | Gas: on, and the correct tank | AFH | Fuel System—set per the AFM/POH and verified ON and the proper and correct fuel tanks selected.
++ A | Attitude: trim set for takeoff | AFH | Trim—set for takeoff position
++ R | Run-up: engine temperatures and pressures normal | AFH | Engine Operation—checked to ensure that temperatures and pressures are in their normal ranges
+? How should the flight controls be checked before takeoff?
+= Through their entire operating range
+- By a small movement of each control
+- With the ailerons only
+- By looking at them from outside
+> AFH | Flight Controls—checked throughout their entire operating range.
+* PA.IV.B.S1 | GUMPS
+@ pilots | Before landing | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+Go through it on the downwind leg. It backs up the airplane's own before-landing checklist.
++ G | Gas: the tank the placard calls for | PHAK | Fuel placards show any limitations on fuel tank usage, such as “level flight only” and/or “both” for landings and takeoffs.
++ U | Undercarriage: landing gear down | AFH | When flying on the downwind leg, the pilot should complete all before-landing checks and extend the landing gear if the airplane is equipped with retractable landing gear.
++ M | Mixture: enriched during a descent from high altitude | PHAK | During a descent from high altitude, the fuel-air mixture must be enriched, or it may become too lean.
++ P | Propeller: full increase rpm, if it has a control | AFH | the propeller control (if equipped) advanced to the full increase revolution per minute (rpm) position
++ S | Seat belts and shoulder harnesses fastened | 91.107 | ensures that each person on board has been notified to fasten his or her safety belt and, if installed, his or her shoulder harness.
+? When should the before-landing checks be completed and retractable landing gear extended?
+= On the downwind leg
+- On the base leg
+- On final approach
+- Over the runway threshold
+> AFH | When flying on the downwind leg, the pilot should complete all before-landing checks and extend the landing gear if the airplane is equipped with retractable landing gear.
+* PA.IV.N.K1 | Cram, climb, clean, call
+@ pilots | Go-around, in order | AOPA, Aviate, then communicate | https://www.aopa.org/news-and-media/all-news/2025/february/25/training-and-safety-tip-aviate-then-communicate
+Do the first one smoothly, whatever the word says. Abrupt throttle movements make some engines falter.
+> AFH | Abrupt movements of the throttle in some airplanes cause the engine to falter.
++ CRAM | Full or maximum allowable power, smoothly | AFH | full or maximum allowable takeoff power should be applied smoothly, without hesitation, and held until flying speed and controllability are restored.
++ CLIMB | Nose level or in a safe climb attitude | AFH | The pilot should anticipate the need for considerable forward elevator pressure to hold the nose level or in a safe climb attitude.
++ CLEAN | Some flap up first, then the gear once climbing | AFH | it is generally recommended that the flaps be retracted (at least partially) before retracting the landing gear
+> AFH | After a positive rate of climb is established, the landing gear is retracted.
++ CALL | Tell the controller you are going around | AFH | A pilot may go around and inform the controller.
+? In a go-around with retractable landing gear, what is generally retracted first?
+= The flaps, at least partially
+- The landing gear
+- The gear and all the flaps together
+- Nothing, until pattern altitude
+> AFH | it is generally recommended that the flaps be retracted (at least partially) before retracting the landing gear
+* PA.VII.D.K3 | PARE
+@ pilots | Spin recovery | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+For when the manufacturer gives no procedure of its own. When the rotation stops, neutralize the rudder and ease back to level flight.
+> AFH | In the absence of the manufacturer’s recommended spin recovery procedures and techniques, use the six-step spin recovery procedure
++ P | Power to idle | AFH | The following discussion explains each of the six steps a pilot should follow for spin recovery: 1. Reduce the power (throttle) to idle.
++ A | Ailerons neutral | AFH | Position the ailerons to neutral.
++ R | Rudder: full, against the rotation | AFH | Apply and hold full opposite rudder against the rotation until the rotation stops.
++ E | Elevator: briskly forward | AFH | Apply positive, brisk, and straight-forward elevator (forward of neutral).
+> AFH | Neutralize the rudder after spin rotation stops.
+> AFH | Apply back elevator pressure to return to level flight
+? What is the first step of the Airplane Flying Handbook's spin recovery?
+= Reduce the power to idle
+- Apply full opposite rudder
+- Move the elevator forward
+- Neutralize the rudder
+> AFH | The following discussion explains each of the six steps a pilot should follow for spin recovery: 1. Reduce the power (throttle) to idle.
+
+## emergencies
+* PA.IX.B.K1 | Aviate, navigate, communicate
+@ pilots | What comes first in an emergency | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+In this order. The Airplane Flying Handbook lists its steps for an engine failure at night the same way.
++ AVIATE | Keep control of the airplane | AFH | A pilot’s most fundamental and important responsibility is to maintain aircraft control.
++ NAVIGATE | Turn toward somewhere safe | AFH | Turn the airplane towards an airport or away from congested areas.
++ COMMUNICATE | Announce the emergency to ATC or on UNICOM | AFH | Announce the emergency situation to air traffic control (ATC) or Universal Communications (UNICOM).
+? If the engine fails at night, what should a pilot do first?
+= Keep control and set up the best glide
+- Announce the emergency on the radio
+- Look for the cause of the failure
+- Turn on the landing light
+> AFH | Maintain positive control of the airplane and establish the best glide configuration and airspeed.
+* PA.IX.B.K1 | ABCDE
+@ pilots | Engine failure | Wikipedia, list of aviation mnemonics | https://en.wikipedia.org/wiki/List_of_aviation_mnemonics
+The order to work in when the engine quits.
++ A | Airspeed: best glide | AFH | the nose should be lowered immediately to maintain or accelerate to best glide speed
+> AFH | The best glide airspeed is used to maximize the distance flown.
++ B | Best landing site: pick a field and plan the approach | AFH | a pilot checks the critical items that might get the engine operating again while selecting a field and planning an approach
++ C | Checklist: fuel, mixture, magnetos, carburetor heat | AFH | Critical items to be checked include the position of the fuel tank selector, the quantity of fuel in the tank selected, the fuel pressure gauge to see if the electric fuel pump is needed, the position of the mixture control, the position of the magneto switch, and the use of carburetor heat.
++ D | Declare: say you have an emergency | AFH | Announce the emergency situation to air traffic control (ATC) or Universal Communications (UNICOM).
++ E | Execute: from the key point on, a normal power-off approach | AFH | From the key point on, the approach is a normal power-off approach.
+? Many actual emergency landings were later found to be caused by
+= the fuel selector being on an empty tank while the other had plenty
+- a landing gear that would not extend
+- a loose spark plug lead
+- the airspeed indicator failing
+> AFH | Many actual emergency landings have been made and later found to be the result of the fuel selector valve being positioned to an empty tank while the other tank had plenty of fuel.

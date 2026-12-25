@@ -1,0 +1,518 @@
+## rules | Flight rules | Part 91 responsibilities, right-of-way, fuel, altitudes
+* PA.I.B.K1e | Final authority
+The pilot in command is directly responsible for, and is the final authority as to, the operation of the aircraft. In an in-flight emergency requiring immediate action you may deviate from any rule of Part 91 to the extent required, and must send a written report to the Administrator only upon request.
+> 91.3 | The pilot in command of an aircraft is directly responsible for, and is the final authority as to, the operation of that aircraft
+> 91.3 | In an in-flight emergency requiring immediate action, the pilot in command may deviate from any rule of this part to the extent required to meet that emergency
+> 91.3 | shall, upon the request of the Administrator, send a written report of that deviation to the Administrator
+? Who is the final authority as to the operation of an aircraft?
+= The pilot in command
+- The aircraft owner
+- Air traffic control
+- The flight instructor of record
+? A pilot deviates from a Part 91 rule during an in-flight emergency. When must a written report be sent to the Administrator?
+= Upon the request of the Administrator
+- Within 24 hours in every case
+- Within 7 days in every case
+- Never, if no one was injured
+* PA.I.D.K1 | Preflight action
+Before a flight you must become familiar with all available information. For any flight that includes runway lengths at airports of intended use and takeoff and landing distance information. For a flight not in the vicinity of an airport it also includes weather reports and forecasts, fuel requirements, alternatives and known traffic delays.
+> 91.103 | Each pilot in command shall, before beginning a flight, become familiar with all available information concerning that flight
+> 91.103 | weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known traffic delays
+> 91.103 | For any flight, runway lengths at airports of intended use, and the following takeoff and landing distance information
+? Preflight action for a flight away from the vicinity of an airport must specifically include
+= weather reports and forecasts, fuel requirements, and alternatives if the flight cannot be completed
+- filing a VFR flight plan with Flight Service
+- a call to each control tower along the route
+- a written navigation log for each leg
+* PA.II.B.K1 | Safety belts and passengers
+Before takeoff each person must be briefed on how to fasten and unfasten the belt (and shoulder harness, if installed), and must be notified to fasten it before taxi, takeoff and landing. Occupants must have an approved seat or berth and be secured during movement on the surface, takeoff and landing.
+> 91.107 | briefed on how to fasten and unfasten that person's safety belt and, if installed, shoulder harness
+> 91.107 | has been notified to fasten his or her safety belt and, if installed, his or her shoulder harness
+> 91.107 | during movement on the surface, takeoff, and landing
+? Passengers' safety belts are required to be fastened
+= during movement on the surface, takeoff, and landing
+- during takeoff and landing only
+- during the entire flight
+- only when turbulence is expected
+* PA.II.B.K1 | Crewmember safety belts
+During takeoff and landing, and while en route, required flight crewmembers must be at their stations with the safety belt fastened. The shoulder harness, if fitted, is required during takeoff and landing.
+> 91.105 | During takeoff and landing, and while en route, each required flight crewmember shall
+> 91.105 | Keep the safety belt fastened while at the crewmember station
+> 91.105 | during takeoff and landing, keep his or her shoulder harness fastened while at his or her assigned duty station
+? Required flight crewmembers must keep safety belts fastened at their stations
+= during takeoff and landing, and while en route
+- during takeoff and landing only
+- only when passengers are aboard
+- only below 10,000 feet MSL
+* PA.I.H.K2 | Alcohol: 8 hours and 0.04
+No one may act as a crewmember within 8 hours after consuming alcohol, while under its influence, or with an alcohol concentration of 0.04 or greater.
+> 91.17 | Within 8 hours after the consumption of any alcoholic beverage
+> 91.17 | While having an alcohol concentration of 0.04 or greater in a blood or breath specimen
+? A person may not act as a crewmember of a civil aircraft within how long after consuming alcohol?
+= 8 hours
+- 4 hours
+- 12 hours
+- 24 hours
+? What blood or breath alcohol concentration prohibits acting as a crewmember?
+= 0.04 or greater
+- 0.02 or greater
+- 0.06 or greater
+- 0.08 or greater
+* PA.I.H.K2 | Intoxicated passengers
+Except in an emergency, you may not carry a person who appears intoxicated, or who shows signs of being under the influence of drugs, unless that person is a medical patient under proper care.
+> 91.17 | Except in an emergency, no pilot of a civil aircraft may allow a person who appears to be intoxicated
+> 91.17 | (except a medical patient under proper care) to be carried in that aircraft
+? A person obviously under the influence of drugs may be carried aboard an aircraft
+= only if a medical patient under proper care, or in an emergency
+- if a second pilot is aboard
+- if seated in the rear with a belt fastened
+- under no circumstances
+* PA.III.B.K3 | Converging traffic
+When aircraft of the same category converge at about the same altitude (not head-on), the aircraft to the other's right has the right-of-way.
+> 91.113 | When aircraft of the same category are converging at approximately the same altitude (except head-on, or nearly so), the aircraft to the other's right has the right-of-way
+? Two airplanes are converging at the same altitude, not head-on. Which has the right-of-way?
+= The airplane to the other's right
+- The airplane to the other's left
+- The faster airplane
+- The airplane that calls first on the radio
+* PA.III.B.K3 | Head-on and overtaking
+Head-on, each pilot alters course to the right. When overtaking, the overtaken aircraft has the right-of-way and the overtaking pilot alters course to the right and passes well clear.
+> 91.113 | When aircraft are approaching each other head-on, or nearly so, each pilot of each aircraft shall alter course to the right
+> 91.113 | Each aircraft that is being overtaken has the right-of-way and each pilot of an overtaking aircraft shall alter course to the right to pass well clear
+? Two aircraft are approaching each other head-on. What should each pilot do?
+= Alter course to the right
+- Alter course to the left
+- Climb 500 feet
+- Hold course and flash the landing light
+? How should a pilot overtake a slower aircraft in flight?
+= Alter course to the right and pass well clear
+- Alter course to the left and pass well clear
+- Pass directly above it
+- Pass directly below it
+* PA.III.B.K3 | Distress, balloons and towing
+An aircraft in distress has the right-of-way over all other air traffic. When categories differ, a balloon has it over any other category, and an aircraft towing or refueling others has it over all other powered aircraft.
+> 91.113 | An aircraft in distress has the right-of-way over all other air traffic
+> 91.113 | A balloon has the right-of-way over any other category of aircraft
+> 91.113 | An aircraft towing or refueling other aircraft has the right-of-way over all other powered aircraft
+? Which aircraft has the right-of-way over all other air traffic?
+= An aircraft in distress
+- A balloon
+- An aircraft towing a glider
+- A military aircraft on a training route
+? An airplane towing a glider converges with a single-engine airplane that is not in distress. Who has the right-of-way?
+= The airplane towing the glider
+- The single-engine airplane, if it is on the right
+- The single-engine airplane, because it is faster
+- Neither; both must turn left
+* PA.III.B.K3 | Landing traffic
+Of two or more aircraft approaching to land, the one at the lower altitude has the right-of-way, but it may not use this rule to cut in front of or overtake another on final.
+> 91.113 | the aircraft at the lower altitude has the right-of-way, but it shall not take advantage of this rule to cut in front of another which is on final approach to land or to overtake that aircraft
+? Two airplanes are approaching the same airport to land. Which has the right-of-way?
+= The airplane at the lower altitude, provided it does not cut in front of or overtake the other
+- The airplane at the higher altitude
+- The larger airplane
+- The airplane that is on the other's left
+* PA.I.D.K2 | Minimum safe altitudes: anywhere and congested
+Anywhere: high enough to make an emergency landing without undue hazard if a power unit fails. Over congested areas: 1,000 feet above the highest obstacle within a horizontal radius of 2,000 feet.
+> 91.119 | An altitude allowing, if a power unit fails, an emergency landing without undue hazard to persons or property on the surface
+> 91.119 | an altitude of 1,000 feet above the highest obstacle within a horizontal radius of 2,000 feet of the aircraft
+? Except for takeoff and landing, the minimum safe altitude over a congested area is
+= 1,000 feet above the highest obstacle within a horizontal radius of 2,000 feet
+- 500 feet above the highest obstacle within a horizontal radius of 1,000 feet
+- 1,000 feet above the surface, regardless of obstacles
+- 2,000 feet above the highest obstacle within a horizontal radius of 1,000 feet
+* PA.I.D.K2 | Minimum safe altitudes: other than congested
+Over other than congested areas: 500 feet above the surface. Over open water or sparsely populated areas: no closer than 500 feet to any person, vessel, vehicle or structure.
+> 91.119 | An altitude of 500 feet above the surface, except over open water or sparsely populated areas
+> 91.119 | may not be operated closer than 500 feet to any person, vessel, vehicle, or structure
+? Over a sparsely populated area, an airplane may not be operated closer to any person, vessel, vehicle or structure than
+= 500 feet
+- 200 feet
+- 1,000 feet
+- 2,000 feet
+* PA.I.D.K3c | VFR fuel reserves
+For VFR in an airplane you need fuel to the first point of intended landing plus 30 minutes by day or 45 minutes at night, at normal cruising speed, considering wind and forecast weather.
+> 91.151 | there is enough fuel to fly to the first point of intended landing and, assuming normal cruising speed— (1) During the day, to fly after that for at least 30 minutes; or (2) At night, to fly after that for at least 45 minutes
+? What is the VFR fuel reserve requirement for an airplane during the day?
+= Enough to fly to the first point of intended landing, plus 30 minutes at normal cruising speed
+- Enough to fly to the first point of intended landing, plus 45 minutes at normal cruising speed
+- Enough to fly to the destination and return
+- Enough to fly to the first point of intended landing, plus 20 minutes at normal cruising speed
+? What is the VFR fuel reserve requirement for an airplane at night?
+= 45 minutes at normal cruising speed
+- 30 minutes at normal cruising speed
+- 60 minutes at normal cruising speed
+- 20 minutes at normal cruising speed
+* PA.I.D.K2 | VFR cruising altitudes
+In level cruise more than 3,000 feet above the surface and below 18,000 feet MSL: magnetic course 0 to 179 degrees uses odd thousands plus 500 feet; 180 to 359 degrees uses even thousands plus 500 feet.
+> 91.159 | When operating below 18,000 feet MSL
+> 91.159 | in level cruising flight more than 3,000 feet above the surface
+> 91.159 | On a magnetic course of zero degrees through 179 degrees, any odd thousand foot MSL altitude + 500 feet (such as 3,500, 5,500, or 7,500)
+> 91.159 | On a magnetic course of 180 degrees through 359 degrees, any even thousand foot MSL altitude + 500 feet (such as 4,500, 6,500, or 8,500)
+? Which VFR cruising altitude is appropriate for a magnetic course of 185 degrees, more than 3,000 feet above the surface?
+= 6,500 feet MSL
+! 185 degrees is in the 180 to 359 range: even thousand plus 500 feet. Only 6,500 fits.
+- 5,500 feet MSL
+- 6,000 feet MSL
+- 7,500 feet MSL
+? Which VFR cruising altitude is appropriate for a magnetic course of 135 degrees, more than 3,000 feet above the surface?
+= 7,500 feet MSL
+! 135 degrees is in the 0 to 179 range: odd thousand plus 500 feet. Only 7,500 fits.
+- 6,500 feet MSL
+- 7,000 feet MSL
+- 8,500 feet MSL
+? VFR cruising altitudes are based on
+= magnetic course
+- magnetic heading
+- true course
+- true heading
+* PA.VI.A.K6 | Speed limits
+Below 10,000 feet MSL the limit is 250 knots indicated. At or below 2,500 feet above the surface within 4 nautical miles of the primary airport of Class C or D airspace, it is 200 knots unless ATC authorizes otherwise.
+> 91.117 | no person may operate an aircraft below 10,000 feet MSL at an indicated airspeed of more than 250 knots
+> 91.117 | at or below 2,500 feet above the surface within 4 nautical miles of the primary airport of a Class C or Class D airspace area at an indicated airspeed of more than 200 knots
+> 91.117 | in the airspace underlying a Class B airspace area designated for an airport or in a VFR corridor designated through such a Class B airspace area, at an indicated airspeed of more than 200 knots
+? What is the maximum indicated airspeed below 10,000 feet MSL, unless otherwise authorized?
+= 250 knots
+- 200 knots
+- 230 knots
+- 288 knots
+? In airspace underlying Class B airspace, the maximum indicated airspeed is
+= 200 knots
+- 156 knots
+- 230 knots
+- 250 knots
+* PA.I.G.K1h | Altimeter settings
+Below 18,000 feet MSL, set the altimeter to the current reported setting of a station along the route and within 100 nautical miles of the aircraft. At or above 18,000 feet MSL, set 29.92 inches.
+> 91.121 | The current reported altimeter setting of a station along the route and within 100 nautical miles of the aircraft
+> 91.121 | At or above 18,000 feet MSL, to 29.92" Hg
+? At what altitude should the altimeter be set to 29.92 when climbing to cruise?
+= 18,000 feet MSL
+- 14,500 feet MSL
+- 10,000 feet MSL
+- 24,000 feet MSL
+* PA.I.G.K1l | Supplemental oxygen
+At cabin pressure altitudes above 12,500 up to and including 14,000 feet, the required flight crew must use oxygen for the part of the flight that lasts more than 30 minutes. Above 14,000 feet they use it the entire time. Above 15,000 feet each occupant must be provided with oxygen.
+> 91.211 | At cabin pressure altitudes above 12,500 feet (MSL) up to and including 14,000 feet (MSL) unless the required minimum flight crew is provided with and uses supplemental oxygen for that part of the flight at those altitudes that is of more than 30 minutes duration
+> 91.211 | At cabin pressure altitudes above 14,000 feet (MSL) unless the required minimum flight crew is provided with and uses supplemental oxygen during the entire flight time at those altitudes
+> 91.211 | At cabin pressure altitudes above 15,000 feet (MSL) unless each occupant of the aircraft is provided with supplemental oxygen
+? When must each occupant be provided with supplemental oxygen?
+= Above a cabin pressure altitude of 15,000 feet MSL
+- Above a cabin pressure altitude of 12,500 feet MSL
+- Above a cabin pressure altitude of 14,000 feet MSL
+- Above a cabin pressure altitude of 18,000 feet MSL
+? The required flight crew must use supplemental oxygen for any time spent above a cabin pressure altitude of
+= 14,000 feet MSL
+- 10,000 feet MSL
+- 12,500 feet MSL
+- 15,000 feet MSL
+* PA.II.D.K5 | Aircraft lights
+Lighted position lights are required from sunset to sunrise (Alaska has its own rule).
+> 91.209 | During the period from sunset to sunrise
+> 91.209 | Operate an aircraft unless it has lighted position lights
+? Except in Alaska, during what period must lighted position lights be displayed?
+= Sunset to sunrise
+- End of evening civil twilight to beginning of morning civil twilight
+- 1 hour after sunset to 1 hour before sunrise
+- 30 minutes before sunset to 30 minutes after sunrise
+* PA.VII.D.K1 | Aerobatic flight
+Aerobatic flight is prohibited below 1,500 feet above the surface, when flight visibility is less than 3 statute miles, over congested areas or open air assemblies, and in certain controlled airspace.
+> 91.303 | Below an altitude of 1,500 feet above the surface
+> 91.303 | When flight visibility is less than 3 statute miles
+> 91.303 | Over any congested area of a city, town, or settlement
+? No person may operate an aircraft in aerobatic flight when the flight visibility is less than
+= 3 statute miles
+- 1 statute mile
+- 5 statute miles
+- 7 statute miles
+? What is the lowest altitude permitted for aerobatic flight?
+= 1,500 feet above the surface
+- 500 feet above the surface
+- 1,000 feet above the surface
+- 3,000 feet above the surface
+* PA.VII.D.K1 | Parachutes for steep maneuvers
+Carrying anyone other than a crewmember, intentional maneuvers beyond 60 degrees of bank or 30 degrees nose-up or nose-down relative to the horizon require each occupant to wear an approved parachute, subject to listed exceptions.
+> 91.307 | Unless each occupant of the aircraft is wearing an approved parachute, no pilot of a civil aircraft carrying any person (other than a crewmember) may execute any intentional maneuver that exceeds— (1) A bank of 60 degrees relative to the horizon; or (2) A nose-up or nose-down attitude of 30 degrees relative to the horizon
+? With passengers aboard, an approved parachute is generally required for intentional banks exceeding
+= 60 degrees
+- 30 degrees
+- 45 degrees
+- 90 degrees
+* PA.II.B.K4 | Dropping objects
+A pilot in command may not allow an object to be dropped that creates a hazard to persons or property. Dropping is not prohibited if reasonable precautions are taken to avoid injury or damage.
+> 91.15 | No pilot in command of a civil aircraft may allow any object to be dropped from that aircraft in flight that creates a hazard to persons or property
+> 91.15 | does not prohibit the dropping of any object if reasonable precautions are taken to avoid injury or damage to persons or property
+? Objects may be dropped from an aircraft in flight
+= if reasonable precautions are taken to avoid injury or damage to persons or property
+- only over open water
+- only with prior ATC approval
+- under no circumstances
+* PA.III.B.K3 | Operating near other aircraft
+You may not operate so close to another aircraft as to create a collision hazard, and formation flight requires arrangement with the pilot in command of each aircraft.
+> 91.111 | No person may operate an aircraft so close to another aircraft as to create a collision hazard
+> 91.111 | No person may operate an aircraft in formation flight except by arrangement with the pilot in command of each aircraft in the formation
+? Formation flight is permitted
+= by arrangement with the pilot in command of each aircraft in the formation
+- only with an ATC clearance
+- only when carrying no more than one passenger
+- only in Class G airspace
+* PA.III.A.K2 | Deviating from a clearance
+Once you have a clearance, you may not deviate from it without an amended clearance unless there is an emergency or a TCAS resolution advisory. If given priority in an emergency, submit a detailed report within 48 hours if ATC requests it.
+> 91.123 | no pilot in command may deviate from that clearance unless an amended clearance is obtained, an emergency exists, or the deviation is in response to a traffic alert and collision avoidance system resolution advisory
+> 91.123 | is given priority by ATC in an emergency, shall submit a detailed report of that emergency within 48 hours to the manager of that ATC facility, if requested by ATC
+? A pilot is given priority by ATC in an emergency. If ATC requests it, a detailed report must be submitted within
+= 48 hours
+- 24 hours
+- 10 days
+- 7 days
+* PA.III.A.K8 | Immediate NTSB notification
+The operator must immediately notify the nearest NTSB office of an aircraft accident and of listed serious incidents, including flight control system malfunction or failure, in-flight fire, and inability of a required flight crewmember to perform because of injury or illness.
+> 830.5 | shall immediately, and by the most expeditious means available, notify the nearest National Transportation Safety Board (NTSB) office
+> 830.5 | Flight control system malfunction or failure
+> 830.5 | Inability of any required flight crewmember to perform normal flight duties as a result of injury or illness
+> 830.5 | In-flight fire
+? Which incident requires immediate notification to the nearest NTSB office?
+= A flight control system malfunction or failure
+- A flat tire after landing
+- A hard landing with no damage
+- A radio failure in Class D airspace
+* PA.III.A.K8 | NTSB reports: 10 days
+The operator must file the report within 10 days after an accident, or after 7 days if an overdue aircraft is still missing. A report on an incident is filed only as requested.
+> 830.15 | within 10 days after an accident, or after 7 days if an overdue aircraft is still missing
+> 830.15 | A report on an incident for which immediate notification is required by § 830.5(a) shall be filed only as requested by an authorized representative of the Board
+? The operator of an aircraft involved in an accident must file an accident report within
+= 10 days
+- 48 hours
+- 7 days
+- 30 days
+* PA.III.A.K8 | Wreckage
+Until the NTSB takes custody, wreckage may be moved only as necessary: to remove persons injured or trapped, to protect the wreckage from further damage, or to protect the public from injury.
+> 830.10 | may not be disturbed or moved except to the extent necessary: (1) To remove persons injured or trapped; (2) To protect the wreckage from further damage; or (3) To protect the public from injury
+? Aircraft wreckage may be moved before the NTSB takes custody only
+= to remove injured or trapped persons, protect the wreckage from further damage, or protect the public from injury
+- with the permission of local law enforcement
+- after 48 hours have passed
+- if the owner signs a release
+
+## airspace | Airspace | Classes, weather minimums, special use areas
+* PA.I.E.K1 | Class A
+Class A is generally from 18,000 feet MSL up to and including FL600. Operations are under IFR, with an ATC clearance received before entering.
+> PHAK | Class A airspace is generally the airspace from 18,000 feet mean sea level (MSL) up to and including flight level (FL) 600
+> 91.135 | must conduct that operation under instrument flight rules (IFR)
+> 91.135 | Operations may be conducted only under an ATC clearance received prior to entering the airspace
+? Class A airspace in the contiguous United States begins at
+= 18,000 feet MSL
+- 10,000 feet MSL
+- 14,500 feet MSL
+- 24,000 feet MSL
+* PA.I.E.K1 | Class B entry
+Class B needs an ATC clearance before you operate in it. The pilot in command generally holds at least a private certificate, with specific exceptions for student, recreational and sport pilots who have met listed training requirements.
+> 91.131 | The operator must receive an ATC clearance from the ATC facility having jurisdiction for that area before operating an aircraft in that area
+> 91.131 | The pilot in command holds at least a private pilot certificate
+? What is required before a VFR pilot may enter Class B airspace?
+= An ATC clearance from the facility having jurisdiction
+- Two-way radio contact only
+- A filed VFR flight plan
+- A discrete transponder code only
+* PA.I.E.K1 | Class B equipment
+Operating in Class B requires an operable two-way radio, an operable transponder with altitude reporting and ADS-B Out equipment.
+> 91.131 | An operable two-way radio capable of communications with ATC on appropriate frequencies for that Class B airspace area
+> 91.225 | Class B and Class C airspace areas
+> 91.215 | All aircraft in Class A, Class B, and Class C airspace areas
+? What equipment is required for VFR flight in Class B airspace, unless otherwise authorized?
+= Two-way radio, altitude-reporting transponder, and ADS-B Out
+- Two-way radio and VOR receiver only
+- Two-way radio only
+- Transponder and distance measuring equipment
+* PA.VI.B.K4 | The 30-mile Mode C veil
+An altitude-reporting transponder is needed in all airspace within 30 nautical miles of a listed (Class B primary) airport from the surface up to 10,000 feet MSL, with an exception for aircraft not certificated with an engine-driven electrical system.
+> 91.215 | in all airspace within 30 nautical miles of an airport listed in appendix D, section 1 of this part from the surface upward to 10,000 feet MSL
+? The altitude-reporting transponder requirement around a listed Class B primary airport applies within
+= 30 nautical miles, from the surface to 10,000 feet MSL
+- 10 nautical miles, from the surface to 4,000 feet AGL
+- 20 nautical miles, from 1,200 feet AGL to 10,000 feet MSL
+- 30 nautical miles, from the surface to 18,000 feet MSL
+* PA.VI.B.K4 | Transponder and ADS-B at altitude
+Within the contiguous 48 states, an altitude-reporting transponder is required at and above 10,000 feet MSL, excluding airspace at and below 2,500 feet above the surface. ADS-B Out is also required in Class E at and above 10,000 feet MSL with the same exclusion.
+> 91.215 | at and above 10,000 feet MSL, excluding the airspace at and below 2,500 feet above the surface
+> 91.225 | Class E airspace within the 48 contiguous states and the District of Columbia at and above 10,000 feet MSL, excluding the airspace at and below 2,500 feet above the surface
+? In the contiguous 48 states, ADS-B Out is required in Class E airspace at and above
+= 10,000 feet MSL, excluding airspace at and below 2,500 feet above the surface
+- 14,500 feet MSL, with no exclusion
+- 1,200 feet AGL, with no exclusion
+- 3,000 feet AGL, excluding airspace over water
+* PA.I.E.K1 | Class C dimensions and entry
+Class C is usually a 5 NM radius surface area up to 4,000 feet above the airport and a 10 NM radius shelf no lower than 1,200 feet up to 4,000 feet above the airport. Two-way radio communication must be established before entry and maintained inside.
+> AIM | consists of a 5 NM radius core surface area that extends from the surface up to 4,000 feet above the airport elevation, and a 10 NM radius shelf area that extends no lower than 1,200 feet up to 4,000 feet above the airport elevation
+> 91.130 | must establish two-way radio communications with the ATC facility
+? What is the usual radius of the Class C surface area?
+= 5 nautical miles
+- 4 nautical miles
+- 10 nautical miles
+- 20 nautical miles
+? What must be done before entering Class C airspace?
+= Establish two-way radio communications with the ATC facility providing services
+- Obtain a specific ATC clearance using the words "cleared into"
+- File a VFR flight plan
+- Request a special VFR clearance
+* PA.I.E.K1 | Radio contact: "established"
+If the controller answers with your aircraft callsign, radio communications are established and you can enter Class C. If they answer without your callsign ("aircraft calling, standby"), they are not established.
+> AIM | If the controller responds to a radio call with, “(aircraft callsign) standby,” radio communications have been established and the pilot can enter the Class C airspace
+? You call approach before entering Class C airspace. Which reply establishes two-way communications?
+= "Cessna 12345, standby"
+- "Aircraft calling approach, standby"
+- "Last caller, remain outside"
+- No reply within 1 minute
+* PA.I.E.K1 | Class D
+Class D generally extends from the surface to 2,500 feet above the airport elevation around airports with an operational control tower. Two-way radio communication is required before entry.
+> AIM | Class D airspace extends upward from the surface to 2,500 feet above the airport elevation (charted in MSL) surrounding those airports that have an operational control tower
+> 91.129 | Each person must establish two-way radio communications with the ATC facility
+? Class D airspace generally extends from the surface up to
+= 2,500 feet above the airport elevation
+- 1,200 feet above the airport elevation
+- 4,000 feet above the airport elevation
+- 10,000 feet MSL
+* PA.I.E.K1 | Class E floors
+In most areas the Class E base is 1,200 feet AGL; in many others it is the surface or 700 feet AGL. Where no base is charted it begins at 14,500 feet MSL. It extends up to, but not including, 18,000 feet MSL.
+> PHAK | In most areas, the Class E airspace base is 1,200 feet AGL
+> PHAK | In many other areas, the Class E airspace base is either the surface or 700 feet AGL
+> PHAK | In areas where charts do not depict a class E base, class E begins at 14,500 feet MSL
+> PHAK | Class E airspace typically extends up to, but not including, 18,000 feet MSL
+? Where charts do not depict a Class E base, Class E airspace begins at
+= 14,500 feet MSL
+- 1,200 feet AGL
+- 10,000 feet MSL
+- 18,000 feet MSL
+* PA.I.E.K2 | Magenta and blue vignettes
+On the chart, a magenta vignette marks Class E beginning at 700 feet AGL, and a blue vignette marks Class E beginning at 1,200 feet AGL.
+> AIM | begins at either 700 feet AGL (charted as magenta vignette) or 1200 feet AGL (charted as blue vignette)
+? A magenta vignette on a sectional chart shows that the Class E floor is
+= 700 feet AGL
+- the surface
+- 1,200 feet AGL
+- 14,500 feet MSL
+* PA.I.E.K1 | VFR minimums: Class B
+In Class B you need 3 statute miles of flight visibility and must remain clear of clouds.
+> 91.155 | Class B 3 statute miles Clear of Clouds
+? What are the basic VFR weather minimums in Class B airspace?
+= 3 statute miles and clear of clouds
+- 1 statute mile and clear of clouds
+- 3 statute miles, 500 below, 1,000 above, 2,000 horizontal
+- 5 statute miles, 1,000 below, 1,000 above, 1 mile horizontal
+* PA.I.E.K1 | VFR minimums: Classes C, D and low E
+Class C, Class D, and Class E below 10,000 feet MSL: 3 statute miles, 500 feet below, 1,000 feet above and 2,000 feet horizontal from clouds.
+> 91.155 | Class C 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal
+> 91.155 | Class D 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal
+> 91.155 | Class E: Less than 10,000 feet MSL 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal
+? The required distance from clouds for VFR flight in Class D airspace is
+= 500 feet below, 1,000 feet above, 2,000 feet horizontal
+- 1,000 feet below, 500 feet above, 2,000 feet horizontal
+- 1,000 feet below, 1,000 feet above, 1 statute mile horizontal
+- clear of clouds
+? What flight visibility is required for VFR in Class E airspace below 10,000 feet MSL?
+= 3 statute miles
+- 1 statute mile
+- 5 statute miles
+- 2 statute miles
+* PA.I.E.K1 | VFR minimums: Class E up high
+At or above 10,000 feet MSL in Class E: 5 statute miles, 1,000 feet below, 1,000 feet above and 1 statute mile horizontal.
+> 91.155 | At or above 10,000 feet MSL 5 statute miles 1,000 feet below. 1,000 feet above. 1 statute mile horizontal
+? VFR flight in Class E airspace at 11,500 feet MSL requires
+= 5 statute miles, 1,000 feet below, 1,000 feet above, 1 statute mile horizontal
+- 3 statute miles, 500 feet below, 1,000 feet above, 2,000 feet horizontal
+- 5 statute miles, 500 feet below, 1,000 feet above, 2,000 feet horizontal
+- 3 statute miles and clear of clouds
+* PA.I.E.K1 | VFR minimums: Class G low
+Airplanes in Class G at 1,200 feet or less above the surface: by day 1 statute mile and clear of clouds; at night 3 statute miles with 500 below, 1,000 above and 2,000 horizontal (a traffic pattern exception exists).
+> 91.155 | Class G: 1,200 feet or less above the surface (regardless of MSL altitude) For aircraft other than helicopters: Day, except as provided in § 91.155(b) 1 statute mile Clear of clouds. Night, except as provided in § 91.155(b) 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal
+? During the day in Class G airspace at 1,200 feet AGL or below, an airplane needs
+= 1 statute mile and clear of clouds
+- 3 statute miles and clear of clouds
+- 1 statute mile, 500 below, 1,000 above, 2,000 horizontal
+- 3 statute miles, 500 below, 1,000 above, 2,000 horizontal
+* PA.I.E.K1 | VFR minimums: Class G higher
+More than 1,200 feet above the surface but below 10,000 feet MSL in Class G: 1 statute mile by day or 3 at night, with 500 below, 1,000 above and 2,000 horizontal.
+> 91.155 | More than 1,200 feet above the surface but less than 10,000 feet MSL Day 1 statute mile 500 feet below. 1,000 feet above. 2,000 feet horizontal. Night 3 statute miles 500 feet below. 1,000 feet above. 2,000 feet horizontal
+? In Class G airspace by day, at 2,000 feet AGL and below 10,000 feet MSL, minimum flight visibility is
+= 1 statute mile
+- 2 statute miles
+- 3 statute miles
+- 5 statute miles
+* PA.I.E.K4 | Special VFR
+With an ATC clearance, clear of clouds and at least 1 statute mile of flight visibility, special VFR lets you operate below basic VFR minimums in surface-area airspace below 10,000 feet MSL. Between sunset and sunrise, the pilot must meet instrument flight requirements and the aircraft must be equipped for IFR.
+> 91.157 | Special VFR operations may only be conducted— (1) With an ATC clearance; (2) Clear of clouds
+> 91.157 | below 10,000 feet MSL within the airspace contained by the upward extension of the lateral boundaries of the controlled airspace designated to the surface for an airport
+> 91.157 | when flight visibility is at least 1 statute mile
+> 91.157 | between sunrise and sunset
+? What are the minimum weather conditions for an airplane under special VFR by day?
+= 1 statute mile flight visibility and clear of clouds
+- 1 statute mile and 500 feet below clouds
+- 3 statute miles and clear of clouds
+- 3 statute miles and a 1,000-foot ceiling
+? A private pilot without an instrument rating may be cleared for special VFR
+= only between sunrise and sunset
+- at any time with a clearance
+- only between sunset and sunrise
+- only when accompanied by another pilot
+* PA.I.E.K1 | 1,000-foot ceiling rule
+Except under special VFR, you may not operate beneath the ceiling under VFR within the lateral boundaries of surface-area controlled airspace when the ceiling is less than 1,000 feet.
+> 91.155 | no person may operate an aircraft beneath the ceiling under VFR within the lateral boundaries of controlled airspace designated to the surface for an airport when the ceiling is less than 1,000 feet
+? Without a special VFR clearance, VFR flight beneath the ceiling in a surface area requires a ceiling of at least
+= 1,000 feet
+- 500 feet
+- 800 feet
+- 1,500 feet
+* PA.I.E.K3 | Prohibited and restricted areas
+Flight is prohibited in a prohibited area. In a restricted area it is not wholly prohibited but is subject to restrictions. You need permission from the using or controlling agency.
+> AIM | within which the flight of aircraft is prohibited
+> AIM | within which the flight of aircraft, while not wholly prohibited, is subject to restrictions
+> 91.133 | unless that person has the permission of the using or controlling agency, as appropriate
+? When may a VFR pilot fly through an active restricted area?
+= With permission of the using or controlling agency
+- At any time, using extra caution
+- When above 1,200 feet AGL
+- After filing a VFR flight plan
+* PA.I.E.K3 | Military operations areas
+A MOA separates certain military training from IFR traffic. VFR pilots may fly there but should exercise extreme caution when military activity is being conducted.
+> AIM | MOAs consist of airspace of defined vertical and lateral limits established for the purpose of separating certain military training activities from IFR traffic
+> AIM | Pilots operating under VFR should exercise extreme caution while flying within a MOA when military activity is being conducted
+? What action should a pilot take when operating under VFR in an active MOA?
+= Exercise extreme caution
+- Obtain a clearance before entering
+- Fly only at odd thousand-foot altitudes
+- Squawk 7700
+* PA.I.E.K3 | Warning and alert areas
+Warning areas extend from 3 NM outward from the coast and contain activity that may be hazardous to nonparticipants. Alert areas may contain a high volume of pilot training or an unusual type of aerial activity.
+> AIM | extending from three nautical miles outward from the coast of the U.S., that contains activity that may be hazardous to nonparticipating aircraft
+> AIM | areas that may contain a high volume of pilot training or an unusual type of aerial activity
+? An area charted because of a high volume of pilot training is
+= an alert area
+- a warning area
+- a prohibited area
+- a restricted area
+* PA.I.E.K3 | Military training routes
+Routes with no segment above 1,500 feet AGL are identified by four number characters, such as IR1206 or VR1207.
+> AIM | MTRs with no segment above 1,500 feet AGL must be identified by four number characters; e.g., IR1206, VR1207
+? A military training route labeled VR1207 has
+= no segment above 1,500 feet AGL
+- at least one segment above 1,500 feet AGL
+- only segments above 10,000 feet MSL
+- a floor of 1,207 feet MSL
+* PA.I.E.K3 | Temporary flight restrictions
+TFRs are issued by NOTAM. Reasons include protecting persons and property near a surface hazard, providing a safe environment for disaster relief aircraft, and preventing unsafe congestion of sightseeing aircraft. Check NOTAMs during planning.
+> 91.137 | designating an area within which temporary flight restrictions apply and specifying the hazard or condition requiring their imposition
+> 91.137 | Provide a safe environment for the operation of disaster relief aircraft
+> 91.137 | Prevent an unsafe congestion of sightseeing and other aircraft above an incident or event which may generate a high degree of public interest
+> AIM | should check appropriate NOTAMs during flight planning
+? How are temporary flight restrictions in the vicinity of disaster areas issued?
+= By Notice to Airmen (NOTAM)
+- By advisory circular
+- On the next sectional chart only
+- By airworthiness directive
+* PA.I.E.K2 | Noise-sensitive areas
+Pilots are requested to maintain a minimum altitude of 2,000 feet above the surface of areas such as national parks and wildlife refuges.
+> AIM | Pilots are requested to maintain a minimum altitude of 2,000 feet above the surface of the following
+? Pilots are requested to fly over national parks and wildlife refuges no lower than
+= 2,000 feet above the surface
+- 500 feet above the surface
+- 1,000 feet above the surface
+- 3,000 feet above the surface

@@ -1,0 +1,561 @@
+## certification
+* PA.I.A.K1 | Logbook entries
+You must log the training and experience used to meet the requirements for a certificate, rating or flight review, and the recent experience the rules require.
+> 61.51 | Each person must document and record the following time in a manner acceptable to the Administrator:
+> 61.51 | Training and aeronautical experience used to meet the requirements for a certificate, rating, or flight review of this part.
+> 61.51 | The aeronautical experience required for meeting the recent flight experience requirements of this part.
+? What flight time must a pilot document and record?
+= Time used to meet the requirements for a certificate, rating, flight review or recent flight experience
+- All flight time, including time as a passenger
+- Only time flown with an instructor
+- Only cross-country and night time
+
+## rules
+* PA.I.B.K1a | Careless or reckless operation
+No one may operate an aircraft in a careless or reckless manner that endangers another person's life or property.
+> 91.13 | No person may operate an aircraft in a careless or reckless manner so as to endanger the life or property of another.
+? Operating an aircraft in a way that endangers the life or property of another is
+= careless or reckless operation, which the regulations prohibit
+- allowed when the pilot is alone in the aircraft
+- allowed below 1,200 feet AGL
+- prohibited only in controlled airspace
+
+* PA.I.D.K5 | What a VFR flight plan contains
+A VFR flight plan includes the aircraft identification and type, the pilot in command's full name and address, and the point and proposed time of departure.
+> 91.153 | each person filing a VFR flight plan shall include in it the following information:
+> 91.153 | The aircraft identification number and, if necessary, its radio call sign.
+> 91.153 | The full name and address of the pilot in command
+> 91.153 | The point and proposed time of departure.
+? Whose full name and address goes on a VFR flight plan for a single aircraft?
+= The pilot in command
+- The registered owner of the aircraft
+- The oldest passenger
+- The flight instructor of record
+
+* PA.VI.D.K2 | Unsure of a clearance
+If you are uncertain of an ATC clearance, ask ATC to clarify it immediately.
+> 91.123 | When a pilot is uncertain of an ATC clearance, that pilot shall immediately request clarification from ATC.
+? A pilot who is uncertain of an ATC clearance must
+= immediately request clarification from ATC
+- follow what seems most likely and report it later
+- squawk 7600 and continue
+- return to the departure airport
+
+* PA.I.D.K5 | Safety reporting program
+The FAA's voluntary Aviation Safety Reporting Program can waive certain disciplinary actions for people who file timely reports of potentially unsafe incidents. Timely means delivered or postmarked within 10 days.
+> AIM 7-7-1 | The FAA has established a voluntary Aviation Safety Reporting Program
+> AIM 7-7-1 | the program provides for the waiver of certain disciplinary actions against persons, including pilots and air traffic controllers, who file timely written reports concerning potentially unsafe incidents.
+> AIM 7-7-1 | To be considered timely, reports must be delivered or postmarked within 10 days of the incident unless that period is extended for good cause.
+? To be timely, an Aviation Safety Reporting Program report must normally be delivered or postmarked within
+= 10 days of the incident
+- 24 hours of the incident
+- 30 days of the incident
+- 90 days of the incident
+
+## airspace
+* PA.I.E.K3 | Special VFR clearance
+With a clearance, you may operate in special VFR conditions in most Class D and E surface areas and some Class B and C surface areas, traffic permitting. You must stay clear of clouds.
+> AIM 4-4-6 | A VFR pilot may request and be given a clearance to enter, leave, or operate within most Class D and Class E surface areas and some Class B and Class C surface areas in special VFR conditions, traffic permitting
+> AIM 4-4-6 | All special VFR flights must remain clear of clouds.
+? What cloud clearance applies to a special VFR flight?
+= Remain clear of clouds
+- 500 feet below, 1,000 feet above and 2,000 feet horizontal
+- 1,000 feet in all directions
+- 1 statute mile horizontal
+
+* PA.I.D.K6 | If you are intercepted
+An interceptor rocks its wings from slightly above and ahead, normally on your left, then turns slowly to the desired heading. It means follow me. By day an airplane answers by rocking its wings and following. Try to contact ATC on the local frequency or on guard, 121.5 MHz.
+> AIM 5-6-14 | DAY-Rocking wings from a position slightly above and ahead of, and normally to the left of, the intercepted aircraft and, after acknowledgement, a slow level turn, normally to the left, on to the desired heading.
+> AIM 5-6-14 | You have been intercepted. Follow me.
+> AIM 5-6-14 | DAY-Rocking wings and following.
+> AIM 5-6-13 | aviators are expected to contact air traffic control without delay (if able) on the local operating frequency or on VHF/UHF guard.
+> AIM 5-6-13 | VHF/UHF guard frequencies (121.5 or 243.0 MHz).
+? By day, an intercepting aircraft ahead and to your left rocks its wings, then makes a slow level turn. This means
+= you have been intercepted, follow me
+- you may proceed on course
+- land immediately straight ahead
+- your radio has failed
+? By day, how should the pilot of an intercepted airplane show that the follow signal is understood?
+= Rock the wings and follow
+- Turn 180 degrees and descend
+- Flash the landing light three times and hold course
+- Lower the flaps and slow down
+
+## airports
+* PA.II.D.K1 | Chart Supplement
+Besides airport information, the Chart Supplement U.S. contains special notices, FAA and National Weather Service telephone numbers, VFR waypoints and a list of VOR receiver checkpoints.
+> PHAK | In addition to airport information, each Chart Supplement U.S. contains information such as special notices, Federal Aviation Administration (FAA) and National Weather Service (NWS) telephone numbers
+> PHAK | visual flight rules (VFR) waypoints, a listing of very high frequency (VHF) omnidirectional range (VOR) receiver checkpoints
+? Where can a pilot find airport information, special notices and a listing of VOR receiver checkpoints?
+= The Chart Supplement U.S.
+- The airplane flight manual
+- The Airman Certification Standards
+- The Terminal Aerodrome Forecast
+
+* PA.III.A.K9 | Runway entrance lights
+Red in-pavement runway entrance lights face you at the hold line. When lit, there is high speed traffic on the runway or an aircraft on final approach within the activation area.
+> AIM 2-1-6 | unidirectional light fixtures that are parallel to and focused along the taxiway centerline and directed toward the pilot at the hold line.
+> AIM 2-1-6 | When activated, the red lights indicate that there is high speed traffic on the runway or there is an aircraft on final approach within the activation area.
+? Illuminated red runway entrance lights indicate
+= high speed traffic on the runway or an aircraft on final approach
+- that the taxiway is closed for construction
+- the location of the runway holding bay
+- that you are cleared to cross without delay
+
+* PA.III.A.K9 | Takeoff hold lights
+Lit red takeoff hold lights tell an aircraft in position for takeoff, or already rolling, that takeoff is unsafe because the runway is occupied or about to be.
+> AIM 2-1-6 | Illuminated red lights provide a signal, to an aircraft in position for takeoff or rolling, that it is unsafe to takeoff because the runway is occupied or about to be occupied by another aircraft or ground vehicle.
+? You are lined up for takeoff and red in-pavement lights ahead of you illuminate. They signal that
+= it is unsafe to take off because the runway is occupied or about to be
+- you have been cleared for an immediate takeoff
+- fewer than 1,000 feet of runway remain
+- the runway edge lights have failed
+
+* PA.II.E.K4 | Wind cone, wind sock and wind tee
+The large end of a wind cone or wind sock points into the wind. So does the large end, or cross bar, of a wind tee.
+> AIM 4-3-4 | The large end of the wind cone/wind sock points into the wind as does the large end (cross bar) of the wind tee.
+? Which end of a wind sock points into the wind?
+= The large end
+- The small end
+- Either end, depending on wind speed
+- Neither, because it lies across the wind
+
+* PA.II.E.K4 | Tetrahedron
+A tetrahedron shows landing direction. Its small end points in the direction of landing. Do not use it as a wind indicator.
+> AIM 4-3-4 | The small end of the tetrahedron points in the direction of landing. Pilots are cautioned against using a tetrahedron for any purpose other than as an indicator of landing direction.
+? The small end of a tetrahedron points
+= in the direction of landing
+- toward the nearest taxiway
+- toward the wind sock
+- to magnetic north
+
+* PA.II.D.K6a | Airport hot spots
+Airport diagrams can mark a runway or taxiway intersection as a "hot spot", outlined in red and labeled, for example, HS1.
+> PHAK | taxiway, runway/runway intersection and is also designated as a “hot spot” on the airport diagram.
+> PHAK | The area outlined in red is a designated “hot spot” (HS1).
+? On the airport diagram shown in the Pilot's Handbook, an area outlined in red and labeled HS1 is a
+= hot spot
+- helicopter landing site
+- hazardous storage area
+- high speed taxiway
+
+## communications
+* PA.III.A.K1 | CTAF
+The Common Traffic Advisory Frequency is for airport advisory practices at an airport without an operating control tower. It may be a UNICOM, MULTICOM, FSS or tower frequency.
+> AIM 4-1-9 | A CTAF is a frequency designated for the purpose of carrying out airport advisory practices while operating to or from an airport without an operating control tower.
+> AIM 4-1-9 | The CTAF may be a UNICOM, MULTICOM, FSS, or tower frequency and is identified in appropriate aeronautical publications.
+? What is the CTAF used for?
+= Airport advisory practices at an airport without an operating control tower
+- Obtaining IFR clearances at tower-controlled airports
+- Emergency calls only
+- Receiving recorded ATIS information
+
+* PA.III.A.K1 | MULTICOM 122.9
+Where an airport has no tower, FSS or UNICOM, self-announce on the MULTICOM frequency, 122.9.
+> AIM 4-1-9 | Where there is no tower, FSS, or UNICOM station on the airport, use MULTICOM frequency 122.9 for self-announce procedures.
+? An airport has no tower, FSS or UNICOM. On which frequency should you self-announce?
+= 122.9
+- 121.5
+- 122.2
+- 123.45
+
+## weather
+* PA.I.C.K3h | Steam fog and ice fog
+Steam fog, or sea smoke, forms when cold, dry air moves over warm water. Low-level turbulence and icing are commonly associated with it. Ice fog occurs when it is much below freezing and water vapor forms directly into ice crystals.
+> PHAK | Steam fog, or sea smoke, forms when cold, dry air moves over warm water.
+> PHAK | Low-level turbulence and icing are commonly associated with steam fog.
+> PHAK | Ice fog occurs in cold weather when the temperature is much below freezing and water vapor forms directly into ice crystals.
+? What commonly comes with steam fog?
+= Low-level turbulence and icing
+- Hail and tornadoes
+- Smooth air and rising temperatures
+- Mountain waves
+? Fog that forms when cold, dry air moves over warm water is
+= steam fog
+- upslope fog
+- radiation fog
+- ice fog
+
+* PA.I.C.K3f | Occluded fronts
+An occluded front occurs when a fast-moving cold front catches up with a slow-moving warm front. Warm front weather prevails as it approaches, followed immediately by cold front weather.
+> PHAK | An occluded front occurs when a fast-moving cold front catches up with a slow-moving warm front.
+> PHAK | As the occluded front approaches, warm front weather prevails but is immediately followed by cold front weather.
+? A fast-moving cold front that catches up with a slow-moving warm front creates
+= an occluded front
+- a stationary front
+- a temperature inversion
+- a sea breeze
+
+* PA.I.C.K3g | Squall lines
+A squall line is a continuous line of thunderstorms that may form along or ahead of a cold front. These storms are intense and move quickly. Trying to fly below one is hazardous.
+> PHAK | A continuous line of thunderstorms, or squall line, may form along or ahead of the front.
+> PHAK | Squall lines present a serious hazard to pilots as squall-type thunderstorms are intense and move quickly.
+> PHAK | Trying to fly below a line of thunderstorms or a squall line is hazardous
+? Where may a squall line form in relation to a cold front?
+= Along or ahead of the front
+- Only well behind the front
+- Only above 18,000 feet
+- Only over warm ocean water
+
+* PA.I.C.K3a | Relative humidity
+Relative humidity is the water vapor in the air as a percentage of the maximum the air can hold. Saturated air, at 100 percent, cannot hold any more.
+> PHAK | refers to the amount of water vapor contained in the atmosphere and is expressed as a percentage of the maximum amount of water vapor the air can hold.
+> PHAK | saturated air, which cannot hold any more water vapor, has a relative humidity of 100 percent.
+? Air that cannot hold any more water vapor has a relative humidity of
+= 100 percent
+- 0 percent
+- 50 percent
+- 80 percent
+
+## wxservices
+* PA.I.C.K2d | Graphical Forecasts for Aviation (GFA)
+The GFA website gives a complete picture of weather that may affect flight in the continental United States. It shows observations, forecasts and warnings from 14 hours in the past to 15 hours in the future.
+> AIM 7-1-4 | The GFA website is intended to provide the necessary aviation weather information to give users a complete picture of the weather that may affect flight in the continental United States (CONUS).
+> AIM 7-1-4 | The website includes observational data, forecasts, and warnings that can be viewed from 14 hours in the past to 15 hours in the future
+? The GFA website shows observations, forecasts and warnings from
+= 14 hours in the past to 15 hours in the future
+- the present to 6 hours in the future
+- 24 hours in the past to the present
+- 2 days in the past to 7 days in the future
+? Which area do the Graphical Forecasts for Aviation cover?
+= The continental United States
+- Within 5 miles of a single airport
+- Only the airspace above 18,000 feet
+- Only the North Atlantic
+
+* PA.I.C.K2b | Front symbols on a surface analysis chart
+On a surface analysis chart, a warm front is red, a cold front blue, a stationary front red and blue, and an occluded front purple.
+> PHAK | Symbols for surface fronts and other significant lines shown on the surface analysis chart Warm front (red)* Cold front (blue)* Stationary front (red/blue)* Occluded front (purple)*
+? On a surface analysis chart, a cold front is shown in
+= blue
+- red
+- purple
+- alternating red and blue
+? On a surface analysis chart, what does a purple front line represent?
+= An occluded front
+- A stationary front
+- A warm front
+- A cold front
+
+## navigation
+* PA.VI.A.K1 | Sectional chart scale
+Sectional charts are the most common charts used by pilots today. The scale is 1:500,000, so 1 inch is 6.86 nautical miles, or about 8 statute miles.
+> PHAK | Sectional charts are the most common charts used by pilots today.
+> PHAK | The charts have a scale of 1:500,000 (1 inch = 6.86 nautical miles (NM) or approximately 8 statute miles (SM))
+? On a sectional chart, 1 inch represents about
+= 6.86 nautical miles
+- 13.7 nautical miles
+- 3.4 nautical miles
+- 50 nautical miles
+
+* PA.VI.A.K1 | Latitude and longitude
+Parallels of latitude run east and west and measure degrees north or south of the equator. Meridians of longitude run from the North Pole to the South Pole and are measured east and west from the Prime Meridian.
+> PHAK | Circles parallel to the equator (lines running east and west) are parallels of latitude. They are used to measure degrees of latitude north (N) or south (S) of the equator.
+> PHAK | Meridians of longitude are drawn from the North Pole to the South Pole and are at right angles to the Equator.
+> PHAK | is used as the zero line from which measurements are made in degrees east (E) and west (W) to 180°.
+? Lines of latitude are used to measure degrees
+= north or south of the equator
+- east or west of the Prime Meridian
+- of magnetic variation
+- above or below sea level
+? Meridians of longitude run
+= from the North Pole to the South Pole
+- east and west, parallel to the equator
+- along lines of equal magnetic variation
+- along lines of equal pressure
+
+* PA.VI.A.K5b | Wind correction angle
+The wind correction angle counteracts wind drift to hold the desired course. It is given in degrees right or left of the true course.
+> PHAK | This is the wind correction angle (WCA) and is expressed in terms of degrees right or left of the TC.
+> PHAK | Establishing a wind correction angle that counteracts wind drift and maintains the desired course.
+? The purpose of a wind correction angle is to
+= counteract wind drift and maintain the desired course
+- correct for magnetic variation
+- correct for compass deviation
+- increase groundspeed
+
+* PA.VI.B.K2 | VFR waypoints
+VFR waypoints supplement visual navigation in aircraft with area navigation receivers. They do not relieve you of any part 91 responsibility.
+> AIM 1-1-17 | VFR waypoints provide VFR pilots with a supplementary tool to assist with position awareness while navigating visually in aircraft equipped with area navigation receivers.
+> AIM 1-1-17 | The use of VFR waypoints does not relieve the pilot of any responsibility to comply with the operational requirements of 14 CFR part 91.
+? VFR waypoints should be used
+= as a supplementary tool while navigating visually
+- in place of looking outside
+- only on IFR flight plans
+- only when the VOR receiver has failed
+
+## aerodynamics
+* PA.V.A.K2e | Rate and radius of turn
+At a given airspeed, a steeper bank increases the rate of turn. At a given bank, a higher airspeed makes the radius larger because the airplane turns at a slower rate.
+> AFH | the rate of turn at a given airspeed increases as the angle of bank is increased.
+> AFH | at a given angle of bank, a higher airspeed makes the radius of turn larger because the airplane turns at a slower rate.
+? With the bank angle held constant, flying faster makes the turn
+= larger in radius and slower in rate
+- smaller in radius and faster in rate
+- larger in radius and faster in rate
+- the same in radius and rate
+
+* PA.VII.A.K1 | Slow flight warnings
+In slow flight, any further increase in angle of attack or load factor, or reduction in power, results in a stall warning. Controls are less effective, and larger elevator movements are needed.
+> AFH | During slow flight, any further increase in angle of attack, increase in load factor, or reduction in power, will result in a stall warning
+> AFH | The elevator control is less responsive and larger control movements are necessary to retain control of the airplane.
+? In slow flight, reducing power or increasing load factor will result in
+= a stall warning
+- a higher airspeed
+- a more responsive elevator
+- a shorter radius of turn only
+
+## systems
+* PA.I.G.K1f | Fuses and circuit breakers
+Both protect circuits and equipment from electrical overload. A circuit breaker can be manually reset. A fuse has to be replaced.
+> PHAK | Fuses or circuit breakers are used in the electrical system to protect the circuits and equipment from electrical overload.
+> PHAK | Circuit breakers have the same function as a fuse but can be manually reset, rather than replaced
+? How does a circuit breaker differ from a fuse?
+= It can be manually reset rather than replaced
+- It stores electricity for engine starting
+- It converts alternating current to direct current
+- It protects only the ignition system
+
+* PA.I.G.K1f | Master switch
+The master switch turns the electrical system on or off. It supplies every electrical equipment circuit except the ignition system.
+> PHAK | The electrical system is turned on or off with a master switch.
+> PHAK | Turning the master switch to the ON position provides electrical energy to all the electrical equipment circuits except the ignition system.
+? Which system does NOT get its electrical energy through the master switch?
+= The ignition system
+- The position lights
+- The radio equipment
+- The stall warning system
+
+* PA.I.G.K1f | Alternator or generator failure
+The battery provides power for starting and a limited supply if the alternator or generator fails. On an ammeter, a full-scale minus deflection indicates a malfunction of the alternator or generator.
+> PHAK | Electrical energy stored in a battery provides a source of electrical power for starting the engine and a limited supply of electrical power for use in the event the alternator or generator fails.
+> PHAK | A full-scale minus deflection indicates a malfunction of the alternator/generator.
+? A full-scale minus deflection of the ammeter indicates
+= a malfunction of the alternator or generator
+- a fully charged battery
+- a malfunction of the regulator
+- normal operation after engine start
+
+* PA.I.G.K1d | Why tricycle gear?
+Tricycle gear allows more forceful braking without nosing over, gives better forward visibility on the ground and tends to prevent ground looping. The center of gravity is ahead of the main wheels.
+> PHAK | It allows more forceful application of the brakes during landings at high speeds without causing the aircraft to nose over.
+> PHAK | It permits better forward visibility for the pilot during takeoff, landing, and taxiing.
+> PHAK | It tends to prevent ground looping (swerving) by providing more directional stability during ground operation since the aircraft’s center of gravity (CG) is forward of the main wheels.
+? Tricycle landing gear tends to prevent ground looping because
+= the center of gravity is forward of the main wheels
+- the nosewheel carries most of the weight
+- the main wheels cannot brake independently
+- the propeller is farther from the ground
+
+* PA.I.G.K1i | Cabin heat
+In the system the Pilot's Handbook describes, outside air is ducted through a shroud around the muffler, where exhaust heat warms it for the cabin. Exhaust contains large amounts of carbon monoxide, so the exhaust system must be free of cracks.
+> PHAK | For cabin heat, outside air is drawn into the air inlet and is ducted through a shroud around the muffler.
+> PHAK | Exhaust gases contain large amounts of carbon monoxide, which is odorless and colorless.
+> PHAK | the exhaust system must be in good condition and free of cracks.
+? Cabin heat that comes from a shroud around the muffler makes which condition especially important?
+= An exhaust system in good condition and free of cracks
+- A fully charged battery
+- A rich fuel-air mixture
+- A clean pitot tube
+
+* PA.I.G.K1j | Deicing boots and weeping wings
+Inflatable deicing boots are rubber sheets bonded to the leading edge. A weeping wing pumps antifreeze solution out through small holes in the leading edge.
+> PHAK | Inflatable deicing boots consist of a rubber sheet bonded to the leading edge of the airfoil.
+> PHAK | An antifreeze solution is pumped to the leading edge and weeps out through the holes.
+? Inflatable deicing boots are located on
+= the leading edge of the airfoil
+- the trailing edge of the flaps
+- the propeller spinner
+- the main wheels
+
+## instruments
+* PA.I.F.K1 | Vacuum system
+A typical vacuum system has an engine-driven pump, relief valve, air filter, gauge and tubing. The Airplane Flying Handbook gives a typical reading of 4.8 to 5.2 inches of mercury at 2,000 rpm.
+> PHAK | A typical vacuum system consists of an engine-driven vacuum pump, relief valve, air filter, gauge, and tubing necessary to complete the connections.
+> AFH | shows an acceptable level of vacuum, which is typically between 4.8 and 5.2 inches of mercury ("Hg) at 2,000 rpm.
+? What drives the vacuum pump in a typical vacuum system?
+= The engine
+- The aircraft battery
+- Ram air from the pitot tube
+- The static port
+
+* PA.VIII.A.K1b | Attitude indicator
+The horizon bar represents the true horizon. It is fixed to the gyro and stays in a horizontal plane while the aircraft pitches and banks around it. The gyro relies on rigidity in space.
+> PHAK | The horizon bar represents the true horizon. This bar is fixed to the gyro and remains in a horizontal plane as the aircraft is pitched or banked
+> PHAK | depends upon rigidity in space for its operation.
+? The gyro in the attitude indicator depends on which property?
+= Rigidity in space
+- Magnetic attraction
+- Impact pressure
+- Static pressure
+? On an attitude indicator, the horizon bar represents
+= the true horizon
+- the aircraft's wings
+- the desired course
+- the runway centerline
+
+## aeromedical
+* PA.I.H.K1g | Stress
+Stress is the body's response to the demands placed on it. Acute stress is short term and chronic stress is long term. Performance generally rises with the onset of stress, peaks, then falls off rapidly once stress exceeds your ability to cope.
+> PHAK | Stress is the body’s response to physical and psychological demands placed upon it.
+> PHAK | Stress falls into two broad categories: acute (short term) and chronic (long term).
+> PHAK | Performance generally increases with the onset of stress, peaks, and then begins to fall off rapidly as stress levels exceed a person’s ability to cope.
+? How does increasing stress generally affect performance?
+= Performance increases, peaks, then falls off rapidly
+- Performance falls steadily from the start
+- Performance increases without limit
+- Performance does not change
+
+## adm
+* PA.II.B.K2 | Using checklists
+A checklist is a memory aid that helps ensure critical items are not overlooked. It need not be a "do list": you can take the actions first, then use the checklist to confirm they are done.
+> AFH | The checklist is a memory aid and helps to ensure that critical items necessary for the safe operation of aircraft are not overlooked or forgotten.
+> AFH | the proper actions can be accomplished, and then the checklist used to quickly ensure all necessary tasks or actions have been completed
+? The Airplane Flying Handbook describes a checklist as
+= a memory aid that helps ensure critical items are not overlooked
+- a substitute for knowing the airplane
+- a document needed only for practical tests
+- a list to be used only after an emergency
+
+## maneuvers
+* PA.II.A.K3b | Draining the fuel sumps
+Drain each fuel tank sump during preflight and after refueling. Check the sample for grade and color, water, dirt and odor.
+> AFH | Each fuel tank sump should be drained during preflight and after refueling.
+> AFH | Sufficient fuel should be drained from the fuel strainer quick drain and from each fuel tank sump to check for fuel grade/color, water, dirt, and odor.
+? When should each fuel tank sump be drained?
+= During preflight and after refueling
+- Only at the annual inspection
+- Only when the engine runs rough
+- Once a week
+
+* PA.IV.E.K2 | Short-field takeoff
+Start from the very beginning of the takeoff area. VX gives the greatest gain in altitude for a given distance over the ground.
+> AFH | Taking off from a short field requires the takeoff to be started from the very beginning of the takeoff area.
+> AFH | VX is the speed at which the airplane achieves the greatest gain in altitude for a given distance over the ground.
+? Where should a short-field takeoff roll begin?
+= At the very beginning of the takeoff area
+- At the runway midpoint
+- At the first taxiway intersection
+- Beyond the displaced threshold
+
+* PA.IV.B.K2 | Approach in gusts
+In turbulent conditions, use a power-on approach slightly above normal approach speed. Pilots often add one-half of the gust factor. With a normal speed of 70 knots and wind gusts of 15 knots, 77 knots is appropriate.
+> AFH | For landing in turbulent conditions, the pilot should use a power-on approach at an airspeed slightly above the normal approach speed.
+> AFH | Pilots often use the normal approach speed plus one-half of the wind gust factors in turbulent conditions. If the normal speed is 70 knots, and the wind gusts are 15 knots, an increase of airspeed to 77 knots is appropriate.
+? Normal approach speed is 70 knots and the wind gusts are 15 knots. By the one-half gust factor method, about what approach speed is appropriate?
+= 77 knots
+! 15 ÷ 2 = 7.5 and 70 + 7.5 = 77.5. The Airplane Flying Handbook gives 77 knots.
+- 63 knots
+- 70 knots
+- 85 knots
+
+* PA.V.B.K4 | Rectangular course
+The rectangular course replicates the airport traffic pattern. Hold a constant altitude, airspeed and distance from the ground references.
+> AFH | The maneuver is accomplished to replicate the airport traffic pattern that an airplane typically maneuvers while landing.
+> AFH | While performing the rectangular course maneuver, the pilot should maintain a constant altitude, airspeed, and distance from the ground references.
+? The rectangular course maneuver replicates
+= the airport traffic pattern
+- a holding pattern
+- an instrument approach
+- a spin entry
+
+* PA.VIII.E.K2 | Spiral dive recovery
+In a spiral dive, airspeed and G-load can rise rapidly. First reduce power to idle, then apply some forward elevator to unload the wing before rolling the wings level. Pulling back while rolling can damage the airframe.
+> AFH | is a descending turn during which airspeed and G-load can increase rapidly
+> AFH | Reduce power (throttle) to idle. Immediately reduce power to idle to slow the rate of acceleration.
+> AFH | Prior to rolling the wings level, it is important to unload the G-load on the airplane
+> AFH | This response can create aerodynamic loads capable of causing airframe structural damage and/or failure.
+? What is the first step in recovering from a spiral dive?
+= Reduce power to idle
+- Pull back rapidly on the yoke
+- Add full power
+- Extend the flaps
+
+* PA.XII.A.K1 | After landing: shut down and secure
+Always use the airplane's own shutdown checklist. A flight is not complete until the engine is shut down and the airplane is secured. Then do a walk around, looking for oil, fuel and hydraulic leaks and damage.
+> AFH | The pilot should always use the procedures in the airplane’s AFM/POH shutdown checklist for shutting down the engine and securing the airplane.
+> AFH | A flight is not complete until the engine is shut down and the airplane is secured.
+> AFH | This includes a walk around to inspect the general condition of the aircraft.
+> AFH | Inspect near and around the cowling for signs of oil or fuel streaks
+> AFH | Inspect landing gear and tires for damage and brakes for any leaking hydraulic fluid.
+? According to the Airplane Flying Handbook, a flight is not complete until
+= the engine is shut down and the airplane is secured
+- the airplane clears the runway
+- the tower closes the flight plan
+- the passengers have left the airport
+
+* PA.XII.A.K1 | Filling the tanks before storage
+If the airplane is going to be inactive, fill the fuel tanks. This keeps water condensation from forming inside.
+> AFH | If the airplane is going to be inactive, it is a good operating practice to fill the fuel tanks to prevent water condensation from forming inside the tank.
+? Why fill the fuel tanks of an airplane that is going to be inactive?
+= To prevent water condensation from forming inside the tanks
+- To keep the tires from going flat
+- To raise the octane of the fuel
+- To keep the center of gravity forward
+
+## night
+* PA.XI.A.K4 | Equipment for night flight
+Carry at least one reliable flashlight on every night flight, with spare batteries readily available. White light is used for the preflight visual inspection.
+> AFH | At least one reliable flashlight is recommended as standard equipment on all night flights.
+> AFH | It is also recommended to have a spare set of batteries for the flashlight readily available.
+> AFH | The white light is used while performing the preflight visual inspection
+? Which flashlight color is used for the preflight visual inspection at night?
+= White
+- Red
+- Green
+- Blue
+
+## emergencies
+* PA.IX.B.K2b | Minimum sink speed
+Minimum sink speed keeps the airplane in the air the longest. It is slower than best glide speed, and it covers less distance.
+> AFH | Minimum sink speed is used to maximize the time that the airplane remains in flight.
+> AFH | Minimum sink speed occurs at a lower airspeed than the best glide speed.
+> AFH | Flight at the minimum sink airspeed results in less distance traveled.
+? Compared with best glide speed, minimum sink speed gives
+= more time in flight but less distance
+- more distance but less time in flight
+- more time and more distance
+- less time and less distance
+
+* PA.IX.B.K3 | Touchdown speed in an emergency landing
+Touch down at the lowest possible controllable airspeed. Doubling the groundspeed quadruples the destructive energy.
+> AFH | doubling the groundspeed means quadrupling the total destructive energy and vice versa.
+> AFH | the actual touchdown during an emergency landing be made at the lowest possible controllable airspeed, using all available aerodynamic devices.
+? If groundspeed at touchdown doubles, the total destructive energy
+= quadruples
+- doubles
+- stays the same
+- triples
+
+* PA.IX.C.K2e | Split flaps
+In a split flap condition one flap moves and the other does not. It shows as a pronounced roll toward the wing with the least flap deflection. Counter it with opposite aileron, and fly the approach faster than normal.
+> AFH | is one in which one flap deploys or retracts while the other remains in position.
+> AFH | The problem is indicated by a pronounced roll toward the wing with the least flap deflection when wing flaps are extended/retracted.
+> AFH | The roll encountered in a split flap situation is countered with opposite aileron.
+> AFH | The approach to landing with a split flap condition should be flown at a higher than normal airspeed.
+? You extend the flaps and the airplane rolls sharply to the left. If this is a split flap condition, which wing has less flap deflection?
+= The left wing
+- The right wing
+- Both have the same deflection
+- Neither has any deflection
+
+* PA.IX.C.K2a | Losing electrical power
+If you expect a complete loss of electrical power, shed all but the most necessary equipment, tell ATC immediately and ask for radar vectors to the nearest suitable airport. If the flaps are electric, expect a no-flap landing.
+> AFH | Shed all but the most necessary electrically-driven equipment.
+> AFH | notify ATC of the situation immediately. Request radar vectors for a landing at the nearest suitable airport.
+> AFH | Expect to make a no-flap landing and anticipate a manual landing gear extension.
+? You expect a complete in-flight loss of electrical power soon. You should
+= shed nonessential electrical equipment and notify ATC immediately
+- turn on all equipment to test the battery
+- wait until power is lost, then call ATC
+- extend full flaps and continue to the destination
+
+* PA.IX.D.K3a | Survival equipment
+For flight over uninhabited land, take survival equipment suited to the climate and terrain, and know how to use it. For a forced landing at sea, survival depends on crew proficiency and effective water survival equipment.
+> AIM 6-2-6 | For flight over uninhabited land areas, it is wise to take and know how to use survival equipment for the type of climate and terrain.
+> AIM 6-2-6 | chances for survival are governed by the degree of crew proficiency in emergency procedures and by the availability and effectiveness of water survival equipment.
+? Survival equipment for flight over uninhabited land should be chosen for
+= the type of climate and terrain
+- the lowest possible weight only
+- the airplane's cruising speed
+- the class of airspace

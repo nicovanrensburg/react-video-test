@@ -1,0 +1,354 @@
+## certification | Pilot certification & privileges | Certificates, medicals, currency and limits
+* PA.I.A.K4 | Documents you must carry
+To act as a required pilot you need your pilot certificate, a photo ID and the appropriate medical certificate (or other acceptable documentation) in your physical possession or readily accessible in the aircraft.
+> 61.3 | Has in the person's physical possession or readily accessible in the aircraft when exercising the privileges of that pilot certificate
+> 61.3 | Has a photo identification that is in that person's physical possession or readily accessible in the aircraft
+> 61.3 | holds the appropriate medical certificate issued under part 67 of this chapter, or other documentation acceptable to the FAA, that is in that person's physical possession or readily accessible in the aircraft
+? Which items must a private pilot have in physical possession or readily accessible in the aircraft?
+= Pilot certificate, photo identification, and medical certificate or other acceptable documentation
+- Pilot logbook, photo identification, and flight review endorsement
+- Pilot certificate, logbook, and knowledge test report
+- Medical certificate, logbook, and aircraft rental agreement
+* PA.I.A.K1 | Flight review
+A flight review is at least 1 hour of flight training and 1 hour of ground training. You may not act as pilot in command unless you have completed one since the beginning of the 24th calendar month before the month you fly, apart from the exceptions listed in the rule.
+> 61.56 | a flight review consists of a minimum of 1 hour of flight training and 1 hour of ground training
+> 61.56 | since the beginning of the 24th calendar month before the month in which that pilot acts as pilot in command
+? What is the minimum content of a flight review?
+= 1 hour of flight training and 1 hour of ground training
+- 1 hour of flight training only
+- 2 hours of flight training and 1 hour of ground training
+- 3 takeoffs and landings and 1 hour of ground training
+? A pilot completed a flight review on August 8 of this year. Assuming no exceptions apply, when is the next one due?
+= By the end of August, 24 calendar months later
+- On August 8, exactly 24 months later
+- By the end of August, 12 calendar months later
+- On December 31 of the following year
+* PA.I.A.K1 | Carrying passengers by day
+To act as pilot in command with passengers aboard, you need three takeoffs and three landings within the preceding 90 days, made as sole manipulator of the controls and in the same category, class and type (if a class or type rating is required).
+> 61.57 | made at least three takeoffs and three landings within the preceding 90 days
+> 61.57 | The person acted as the sole manipulator of the flight controls
+> 61.57 | The required takeoffs and landings were performed in an aircraft of the same category, class, and type (if a class or type rating is required)
+? To act as pilot in command carrying passengers, the pilot must have made three takeoffs and three landings within the preceding
+= 90 days
+- 30 days
+- 60 days
+- 120 days
+* PA.I.A.K1 | Carrying passengers at night
+The night passenger rule covers the period from 1 hour after sunset to 1 hour before sunrise. The three takeoffs and three landings must be made in that same window within the preceding 90 days, and the landings must be to a full stop.
+> 61.57 | within the preceding 90 days that person has made at least three takeoffs and three landings to a full stop during the period beginning 1 hour after sunset and ending 1 hour before sunrise
+? To meet the recency requirement for carrying passengers at night, landings must be
+= to a full stop, between 1 hour after sunset and 1 hour before sunrise
+- touch-and-go or full stop, any time after sunset
+- to a full stop, any time between sunset and sunrise
+- touch-and-go, between 1 hour after sunset and 1 hour before sunrise
+? Sunset is 1730. Without having met the night recency requirement, a pilot must stop acting as pilot in command with passengers aboard at
+= 1830
+! One hour after sunset (1730) is 1830. From then until 1 hour before sunrise the night rule applies.
+- 1730
+- 1800
+- 1930
+* PA.I.A.K3 | Third-class medical duration
+For private pilot privileges, a third-class medical expires at the end of the 60th month after the month of examination if you were under age 40 on the exam date, and at the end of the 24th month if you were 40 or older.
+> 61.23 | Under age 40 a recreational pilot certificate, a private pilot certificate
+> 61.23 | 60th month after the month of the date of examination shown on the medical certificate
+> 61.23 | Age 40 or older a recreational pilot certificate, a private pilot certificate
+> 61.23 | 24th month after the month of the date of examination shown on the medical certificate
+? A pilot is 51 on the date of a third-class medical examination on May 3 of this year. For private pilot privileges, the certificate expires at the end of
+= May, 24 months later
+! Age 51 is 40 or older, so the 24-month line of the table applies, counted to the end of the month.
+- May, 12 months later
+- May, 60 months later
+- the day of May 3, 24 months later
+? A 36-year-old has a third-class medical examination on October 21. For private pilot privileges, the certificate expires at the end of
+= October, 60 months later
+! Age 36 is under 40, so the 60-month line of the table applies, counted to the end of the month.
+- October, 24 months later
+- October, 36 months later
+- October, 12 months later
+* PA.I.A.K3 | Medical deficiency
+Holding a current medical is not enough. You may not act as a required pilot while you know, or have reason to know, of a condition that would make you unable to meet the medical requirements, or while taking medication with that effect.
+> 61.53 | Knows or has reason to know of any medical condition that would make the person unable to meet the requirements for the medical certificate necessary for the pilot operation
+> 61.53 | Is taking medication or receiving other treatment for a medical condition that results in the person being unable to meet the requirements for the medical certificate
+? A private pilot with a current third-class medical develops a condition that would make the pilot unable to meet the medical certificate requirements. The pilot
+= may not act as pilot in command while the condition exists
+- may fly until the medical certificate expires
+- may fly as pilot in command if no passengers are carried
+- may fly for 60 days, then must be re-examined
+* PA.I.A.K2 | Compensation and hire
+A private pilot may not act as pilot in command carrying passengers or property for compensation or hire. The general exception for business requires that the flight be only incidental to the business and carry no passengers or property for compensation or hire.
+> 61.113 | no person who holds a private pilot certificate may act as pilot in command of an aircraft that is carrying passengers or property for compensation or hire
+> 61.113 | The flight is only incidental to that business or employment
+? In regard to general privileges and limitations, a private pilot may
+= act as pilot in command in connection with a business if the flight is only incidental to that business and no one is carried for hire
+- carry passengers for hire once the pilot has logged 100 hours
+- carry property for hire but not passengers
+- be paid for flying as long as the flight stays within 50 nautical miles
+* PA.I.A.K2 | Sharing expenses
+You may not pay less than your pro rata share of operating expenses with passengers, and only fuel, oil, airport expenditures and rental fees may be shared.
+> 61.113 | may not pay less than the pro rata share of the operating expenses of a flight with passengers, provided the expenses involve only fuel, oil, airport expenditures, or rental fees
+? Which expenses may a private pilot share with passengers?
+= Fuel, oil, airport expenditures, and rental fees
+- Fuel, oil, and an hourly fee for the pilot
+- Rental fees, insurance, and annual inspection costs
+- Any expense the passengers agree to in writing
+? A private pilot and three passengers share the allowable cost of a flight equally. The pilot must pay at least
+= one-fourth of the cost
+! Four people sharing equally: the pilot's pro rata share is one of four parts.
+- none of the cost
+- one-half of the cost
+- all of the cost
+* PA.I.A.K1 | High-performance airplanes
+A high-performance airplane has an engine of more than 200 horsepower. Acting as pilot in command requires ground and flight training plus a one-time logbook endorsement.
+> 61.31 | (an airplane with an engine of more than 200 horsepower
+> 61.31 | Received a one-time endorsement in the pilot's logbook from an authorized instructor who certifies the person is proficient to operate a high-performance airplane
+? What defines a high-performance airplane?
+= An engine of more than 200 horsepower
+- An engine of 180 horsepower or more
+- Retractable gear, flaps, and a controllable-pitch propeller
+- A cruise speed above 200 knots
+* PA.I.A.K1 | Complex airplanes
+A complex airplane has retractable landing gear, flaps and a controllable pitch propeller. It also needs training and a one-time endorsement.
+> 61.1 | Complex airplane means an airplane that has a retractable landing gear, flaps, and a controllable pitch propeller
+> 61.31 | Received a one-time endorsement in the pilot's logbook from an authorized instructor who certifies the person is proficient to operate a complex airplane
+? Which combination makes a land airplane "complex"?
+= Retractable landing gear, flaps, and a controllable pitch propeller
+- More than 200 horsepower and flaps
+- Two engines and retractable landing gear
+- A pressurized cabin and a controllable pitch propeller
+* PA.I.A.K1 | Change of address
+If you change your permanent mailing address without telling the FAA, you may not exercise your pilot privileges after 30 days from the move.
+> 61.60 | who has made a change in permanent mailing address may not, after 30 days from that date, exercise the privileges of the certificate unless the holder has notified
+? A certificated pilot changes permanent mailing address and does not notify the FAA. The pilot may exercise the privileges of the certificate for only
+= 30 days after the move
+- 10 days after the move
+- 60 days after the move
+- 90 days after the move
+* PA.I.A.K1 | Alcohol and drug motor vehicle actions
+A motor vehicle action involving alcohol or drugs must be reported in writing to the FAA not later than 60 days after the action.
+> 61.15 | not later than 60 days after the motor vehicle action
+? How soon must a pilot report an alcohol- or drug-related motor vehicle action to the FAA?
+= Not later than 60 days after the action
+- Not later than 10 days after the action
+- At the next medical examination
+- Not later than 6 months after the action
+* PA.I.A.K5 | BasicMed limits
+BasicMed flights may not go above 18,000 feet MSL or faster than 250 knots indicated. The aircraft may be authorized for no more than 7 occupants, weigh no more than 12,500 pounds at takeoff, and carry no more than 6 passengers.
+> 61.113 | At an altitude that is more than 18,000 feet above mean sea level
+> 61.113 | at an indicated airspeed exceeding 250 knots
+> 61.113 | The aircraft is authorized to carry not more than 7 occupants, has a maximum takeoff weight of not more than 12,500 pounds, is operated with no more than 6 passengers on board
+? What is the highest altitude allowed for a flight conducted under BasicMed?
+= 18,000 feet MSL
+- 10,000 feet MSL
+- 12,500 feet MSL
+- 14,500 feet MSL
+? What is the maximum indicated airspeed for a flight conducted under BasicMed?
+= 250 knots
+- 200 knots
+- 230 knots
+- 288 knots
+? Under BasicMed, the aircraft may be authorized to carry no more than
+= 7 occupants
+- 4 occupants
+- 6 occupants
+- 10 occupants
+* PA.I.A.K5 | BasicMed physical exam
+BasicMed uses a comprehensive medical examination from a State-licensed physician within the previous 48 calendar months, together with a medical education course taken within the previous 24 calendar months.
+> 61.23 | Receive a comprehensive medical examination from a State-licensed physician during the 48 calendar months before acting as pilot in command
+> 61.23 | Complete the medical education course set forth in § 68.3 of this chapter during the 24 calendar months before acting as pilot in command
+? For BasicMed, the comprehensive medical examination must have been received within the preceding
+= 48 calendar months
+- 12 calendar months
+- 24 calendar months
+- 60 calendar months
+* PA.I.A.K1 | Knowledge test basics
+The Private Pilot Airplane (PAR) knowledge test has 60 questions, an allotted time of 2.0 hours and a passing score of 70. The FAA's October 2024 table corrects the 2.5 hours printed in the ACS.
+> ACS | PAR Private Pilot Airplane 60 15 2.5 70
+> KT | Allotted times are incorrect, in the corresponding ACS, for the knowledge tests listed below
+> KT | PAR Private Pilot Airplane 60 15 2.0 4/24/23 70
+* PA.I.A.K1 | Night, as defined
+"Night" is the time between the end of evening civil twilight and the beginning of morning civil twilight. Note that this differs from the passenger-currency window (1 hour after sunset) and from the position-light rule (sunset).
+> 1.1 | Night means the time between the end of evening civil twilight and the beginning of morning civil twilight
+> 61.57 | beginning 1 hour after sunset and ending 1 hour before sunrise
+> 91.209 | During the period from sunset to sunrise
+? How does 14 CFR 1.1 define night?
+= The end of evening civil twilight to the beginning of morning civil twilight
+- Sunset to sunrise
+- 1 hour after sunset to 1 hour before sunrise
+- 30 minutes after sunset to 30 minutes before sunrise
+* PA.I.A.K1 | Category and class of airmen
+For airman certification, category is the broad group (such as airplane, rotorcraft, glider and lighter-than-air). Class is a group within a category with similar operating characteristics (such as single engine, multiengine, land and water).
+> 1.1 | means a broad classification of aircraft. Examples include: airplane; rotorcraft; glider; and lighter-than-air
+> 1.1 | means a classification of aircraft within a category having similar operating characteristics. Examples include: single engine; multiengine; land; water
+? With respect to the certification of airmen, which is a category of aircraft?
+= Airplane, rotorcraft, glider, lighter-than-air
+- Single-engine land and sea, multiengine land and sea
+- Normal, utility, acrobatic, transport
+- Standard, special, experimental, limited
+? With respect to the certification of airmen, which is a class of aircraft?
+= Single-engine land and multiengine sea
+- Airplane and rotorcraft
+- Normal and utility
+- Glider and lighter-than-air
+
+## airworthiness | Airworthiness & maintenance | Certificates, inspections, inoperative equipment
+* PA.I.B.K1e | Who decides the airplane is airworthy?
+The owner or operator is primarily responsible for maintaining the aircraft in an airworthy condition. The pilot in command is responsible for determining whether it is in condition for safe flight.
+> 91.403 | The owner or operator of an aircraft is primarily responsible for maintaining that aircraft in an airworthy condition
+> 91.7 | The pilot in command of a civil aircraft is responsible for determining whether that aircraft is in condition for safe flight
+? Who is primarily responsible for maintaining an aircraft in an airworthy condition?
+= The owner or operator
+- The pilot in command
+- The mechanic who signed the last annual
+- The Flight Standards office
+? Who is responsible for determining whether an aircraft is in condition for safe flight?
+= The pilot in command
+- The certificated mechanic
+- The owner or operator
+- The person who refueled it
+* PA.I.B.K1a | Papers in the airplane
+An aircraft must carry an appropriate, current airworthiness certificate and an effective registration certificate. The airworthiness certificate must be displayed at the cabin or cockpit entrance so passengers or crew can read it.
+> 91.203 | An appropriate and current airworthiness certificate
+> 91.203 | An effective U.S. registration certificate issued to its owner
+> 91.203 | displayed at the cabin or cockpit entrance so that it is legible to passengers or crew
+? Where must an aircraft's airworthiness certificate be?
+= Displayed at the cabin or cockpit entrance, legible to passengers or crew
+- Filed with the aircraft maintenance logbooks
+- In the pilot's possession
+- On file at the nearest Flight Standards office
+* PA.I.B.K1a | How long is it valid?
+A Standard Airworthiness Certificate remains in effect as long as the aircraft receives the required maintenance and is properly registered in the United States.
+> PHAK | A Standard Airworthiness Certificate remains in effect if the aircraft receives the required maintenance and is properly registered in the United States
+? How long does a Standard Airworthiness Certificate remain in effect?
+= As long as the aircraft receives required maintenance and is properly registered
+- For 12 calendar months after issue
+- Until the aircraft is sold
+- For 24 calendar months after the last annual inspection
+* PA.I.B.K1b | Annual inspection
+Within the preceding 12 calendar months the aircraft must have had an annual inspection and been approved for return to service.
+> 91.409 | within the preceding 12 calendar months, it has had— (1) An annual inspection
+? An aircraft's last annual inspection was performed on July 12 of this year. The next annual is due no later than
+= July 31, next year
+! The rule counts calendar months, so an inspection in July stays current through the last day of July 12 calendar months later.
+- July 12, next year
+- July 1, next year
+- December 31, next year
+* PA.I.B.K1b | 100-hour inspection
+The 100-hour inspection applies when carrying persons for hire, or giving flight instruction for hire in an aircraft the instructor provides. It may be overflown by up to 10 hours en route to where the inspection can be done, and that excess counts toward the next 100 hours.
+> 91.409 | no person may operate an aircraft carrying any person (other than a crewmember) for hire, and no person may give flight instruction for hire in an aircraft which that person provides, unless within the preceding 100 hours of time in service
+> 91.409 | may be exceeded by not more than 10 hours while en route to reach a place where the inspection can be done
+> 91.409 | must be included in computing the next 100 hours of time in service
+? A 100-hour inspection was due at 3302.5 hours and was actually done at 3309.5 hours, after a flight to the inspection facility. When is the next one due?
+= 3402.5 hours
+! The 7 hours flown past 3302.5 must be included in the next 100 hours: 3302.5 + 100 = 3402.5.
+- 3309.5 hours
+- 3395.5 hours
+- 3409.5 hours
+? By how much may the 100-hour limitation be exceeded while en route to a place where the inspection can be done?
+= Not more than 10 hours
+- Not more than 5 hours
+- Not more than 25 hours
+- It may never be exceeded
+* PA.I.B.K1b | Transponder inspection
+A transponder may not be used unless it has been tested and inspected within the preceding 24 calendar months.
+> 91.413 | within the preceding 24 calendar months, the ATC transponder has been tested and inspected
+? How often must an ATC transponder be tested and inspected to be used?
+= Every 24 calendar months
+- Every 12 calendar months
+- Every 100 hours
+- Every 36 calendar months
+* PA.IX.D.K1 | ELT inspection and battery
+An ELT must be inspected within 12 calendar months of the last inspection. Its batteries must be replaced or recharged after more than 1 cumulative hour of use, or when 50 percent of their useful life (or of useful life of charge) has expired.
+> 91.207 | must be inspected within 12 calendar months after the last inspection
+> 91.207 | When the transmitter has been in use for more than 1 cumulative hour
+> 91.207 | When 50 percent of their useful life (or, for rechargeable batteries, 50 percent of their useful life of charge) has expired
+? When must an ELT battery be replaced, or recharged if rechargeable?
+= After more than 1 cumulative hour of use, or at 50 percent of useful life
+- After 30 minutes of use, or at 75 percent of useful life
+- At every annual inspection regardless of use
+- Only when it fails a test
+* PA.I.B.K1c | Airworthiness Directives
+Airworthiness directives are legally enforceable rules. Operating a product that does not meet an applicable AD is a violation each time you operate it.
+> 39.3 | FAA's airworthiness directives are legally enforceable rules that apply to the following products: aircraft, aircraft engines, propellers, and appliances
+> 39.9 | If the requirements of an airworthiness directive have not been met, you violate § 39.7 each time you operate the aircraft or use the product
+? Airworthiness directives are
+= legally enforceable rules
+- recommendations from the manufacturer
+- advisory only for Part 91 operators
+- voluntary unless passengers are carried
+* PA.I.B.K1d | Special flight permit
+A special flight permit may be issued for an aircraft that does not currently meet airworthiness requirements but is capable of safe flight, for example to fly it to a base for repairs.
+> 21.197 | may not currently meet applicable airworthiness requirements but is capable of safe flight
+> 21.197 | Flying the aircraft to a base where repairs, alterations, or maintenance are to be performed
+? An aircraft is out of annual but capable of safe flight. What allows it to be flown to a maintenance base?
+= A special flight permit
+- A minimum equipment list
+- A pilot logbook entry
+- An airworthiness directive
+* PA.I.B.K2 | Preventive maintenance by pilots
+The holder of a pilot certificate issued under part 61 (other than sport) may perform preventive maintenance on an aircraft they own or operate that is not used under part 121, 129 or 135. A person with at least a private certificate may approve it for return to service.
+> 43.3 | the holder of a pilot certificate issued under part 61 may perform preventive maintenance on any aircraft owned or operated by that pilot which is not used under part 121, 129, or 135
+> 43.7 | A person holding at least a private pilot certificate may approve an aircraft for return to service after performing preventive maintenance
+? Which is preventive maintenance a private pilot may perform on an airplane the pilot owns?
+= Replenishing hydraulic fluid in the hydraulic reservoir
+- Repairing a wing spar
+- Overhauling a magneto
+- Repairing a propeller blade
+> Appendix A to Part 43 | Replenishing hydraulic fluid in the hydraulic reservoir
+* PA.I.B.K2 | Maintenance record entry
+After preventive maintenance, the record entry needs a description of the work, the completion date, and the signature, certificate number and kind of certificate held by the person approving the work.
+> 43.9 | A description (or reference to data acceptable to the Administrator) of work performed
+> 43.9 | The date of completion of the work performed
+> 43.9 | the signature, certificate number, and kind of certificate held by the person approving the work
+? After a private pilot performs preventive maintenance, the maintenance record must include
+= a description of the work, the date, and the pilot's signature, certificate number and kind of certificate
+- only the pilot's signature and the date
+- the signature of a certificated mechanic
+- a completed FAA Form 337
+* PA.I.B.K1b | After alterations that affect flight
+If maintenance or alteration may have appreciably changed flight characteristics, an appropriately rated pilot with at least a private certificate must fly it, make an operational check and log the flight before passengers are carried.
+> 91.407 | in a manner that may have appreciably changed its flight characteristics or substantially affected its operation in flight until an appropriately rated pilot with at least a private pilot certificate flies the aircraft, makes an operational check of the maintenance performed or alteration made, and logs the flight in the aircraft records
+? An alteration has substantially affected an airplane's operation in flight. Before passengers are carried, it must be
+= flown by an appropriately rated pilot with at least a private certificate, who logs the flight in the aircraft records
+- flown by a certificated mechanic
+- approved by the manufacturer's test pilot
+- flown for 5 hours by a commercial pilot
+* PA.I.B.K3a | Inoperative equipment without an MEL
+Without an MEL, inoperative items that are not required may be removed or deactivated and placarded "Inoperative", and a pilot or mechanic must determine that the item is not a hazard.
+> 91.213 | placarded “Inoperative.”
+> 91.213 | that the inoperative instrument or equipment does not constitute a hazard to the aircraft
+? A non-required instrument fails in an airplane with no MEL. Before flight, among other steps, it must be
+= removed or deactivated and placarded "Inoperative"
+- repaired, because no flight is allowed with any inoperative instrument
+- reported to the nearest Flight Standards office
+- covered so passengers cannot see it
+> 91.213 | Deactivated and placarded “Inoperative.”
+* PA.I.B.K3b | Minimum Equipment List
+An operator needs both an approved MEL and a letter of authorization in the aircraft. Once the LOA is issued, using the MEL becomes mandatory for that aircraft.
+> 91.213 | The aircraft has within it a letter of authorization, issued by the responsible Flight Standards office, authorizing operation of the aircraft under the Minimum Equipment List
+> PHAK | once an operator requests an MEL, and a Letter of Authorization (LOA) is issued by the FAA, then the use of the MEL becomes mandatory for that aircraft
+? To operate under a Minimum Equipment List, the aircraft must also have aboard
+= a letter of authorization issued by the responsible Flight Standards office
+- a special flight permit
+- a mechanic's written release for each flight
+- a supplemental type certificate
+* PA.I.B.K3 | Required for day VFR
+Day VFR equipment includes an airspeed indicator, altimeter, magnetic direction indicator, tachometer, oil pressure gauge, a temperature gauge for each liquid-cooled engine or oil temperature gauge for each air-cooled engine, and a fuel gauge for each tank. An attitude indicator is not on the day VFR list.
+> 91.205 | (1) Airspeed indicator. (2) Altimeter. (3) Magnetic direction indicator. (4) Tachometer for each engine. (5) Oil pressure gauge for each engine using pressure system. (6) Temperature gauge for each liquid-cooled engine. (7) Oil temperature gauge for each air-cooled engine.
+> 91.205 | Fuel gauge indicating the quantity of fuel in each tank
+? Which instrument is required for day VFR flight under 14 CFR 91.205(b)?
+= Magnetic direction indicator
+- Attitude indicator
+- Turn coordinator
+- Vertical speed indicator
+* PA.XI.A.K3 | Extra equipment for night VFR
+Night VFR adds approved position lights, an approved aviation red or white anticollision light system, an adequate source of electrical energy and spare fuses accessible to the pilot. An electric landing light is required if the aircraft is operated for hire.
+> 91.205 | Approved position lights
+> 91.205 | An approved aviation red or aviation white anticollision light system
+> 91.205 | If the aircraft is operated for hire, one electric landing light
+> 91.205 | An adequate source of electrical energy for all installed electrical and radio equipment
+> 91.205 | One spare set of fuses, or three spare fuses of each kind required, that are accessible to the pilot in flight
+? For night VFR, an electric landing light is required
+= if the aircraft is operated for hire
+- on every aircraft
+- only within Class B, C and D airspace
+- only if passengers are carried
